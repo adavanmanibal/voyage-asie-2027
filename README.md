@@ -23,3 +23,5 @@ Dans `trip.js`, le pays `cn` est déjà présent avec `status: "soon"`. Pour l'a
 ## Mise en ligne
 
 GitHub Pages : Settings → Pages → Deploy from a branch → `main` / root.
+
+Après une modification, augmenter le numéro `?v=` dans `index.html` pour que les navigateurs rechargent les fichiers.
