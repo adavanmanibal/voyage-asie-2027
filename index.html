@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asie 2027 · Taïwan, Chine, Hong Kong</title>
+  <meta name="description" content="Carnet de route interactif : Taïwan, Chine et Hong Kong, mars 2027.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏮</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <main class="panel" id="panel">
+      <header class="hero">
+        <p class="eyebrow" id="eyebrow"></p>
+        <h1 id="title"></h1>
+        <p class="subtitle" id="subtitle"></p>
+        <div class="countdown" id="countdown"></div>
+        <nav class="countries" id="countries" aria-label="Pays"></nav>
+      </header>
+
+      <section class="block" id="overview">
+        <h2>Les nuits</h2>
+        <div class="nights" id="nights"></div>
+        <div class="stats" id="stats"></div>
+      </section>
+
+      <section class="block" id="timeline-block">
+        <div class="block-head">
+          <h2>Jour par jour</h2>
+          <button class="ghost" id="show-all" type="button">Voir tout le parcours</button>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </section>
+
+      <section class="block" id="bookings-block">
+        <h2>À réserver</h2>
+        <p class="muted">Cochez au fur et à mesure (enregistré dans ce navigateur).</p>
+        <ul class="bookings" id="bookings"></ul>
+      </section>
+
+      <section class="block" id="next-block">
+        <h2>La suite du voyage</h2>
+        <div class="next" id="next"></div>
+      </section>
+
+      <footer class="foot" id="foot"></footer>
+    </main>
+
+    <aside class="map-wrap">
+      <div id="map" role="region" aria-label="Carte du voyage"></div>
+      <div class="legend" id="legend"></div>
+    </aside>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="trip.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
