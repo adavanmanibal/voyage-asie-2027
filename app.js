@@ -62,16 +62,16 @@
   const countriesNav = $("#countries");
   T.countries.forEach((c) => {
     const chip = el("span", "country" + (c.status === "planned" ? " on" : "") + (c.status === "soon" ? " soon" : ""),
-      `${c.flag} ${esc(c.name)} <small>${c.status === "soon" ? "à venir" : fmt(c.from, { day: "numeric" }) + "–" + fmt(c.to, { day: "numeric", month: "short" })}</small>`);
+      `${esc(c.name)} <small>${c.status === "soon" ? "à venir" : fmt(c.from, { day: "numeric" }) + "–" + fmt(c.to, { day: "numeric", month: "short" })}</small>`);
     countriesNav.appendChild(chip);
   });
 
   // ---------- Map ----------
   const map = L.map("map", { zoomControl: false, scrollWheelZoom: true }).setView([23.7, 120.95], 7);
   L.control.zoom({ position: "topright" }).addTo(map);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-    maxZoom: 19, subdomains: "abcd",
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(map);
 
   const dayLayers = {}; // key -> {markers:[], lines:[], bounds}
@@ -236,10 +236,10 @@
 
   // ---------- Next countries ----------
   T.countries.filter((c) => c.status === "soon").forEach((c) => {
-    $("#next").appendChild(el("div", "next-card", `<div class="flag">${c.flag}</div><h3>${esc(c.name)}</h3>
+    $("#next").appendChild(el("div", "next-card", `<h3>${esc(c.name)}</h3>
       <div class="when">${fmt(c.from, { day: "numeric", month: "long" })} → ${fmt(c.to, { day: "numeric", month: "long" })}</div>
       <p>${esc(c.summary || "")}</p><span class="tag">à venir</span>`));
   });
 
-  $("#foot").innerHTML = `${esc(T.note)}<br>Tracés de trajets indicatifs : utilisez les liens « Itinéraire » pour les horaires réels. Fond de carte © OpenStreetMap, CARTO.`;
+  $("#foot").innerHTML = `${esc(T.note)}<br>Tracés de trajets indicatifs : utilisez les liens « Itinéraire » pour les horaires réels. Fond de carte © OpenStreetMap.`;
 })();
