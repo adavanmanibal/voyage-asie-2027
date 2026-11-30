@@ -69,9 +69,10 @@
   // ---------- Map ----------
   const map = L.map("map", { zoomControl: false, scrollWheelZoom: true }).setView([23.7, 120.95], 7);
   L.control.zoom({ position: "topright" }).addTo(map);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+  // Fond Esri : noms de lieux en caractères latins (OpenStreetMap les affiche en chinois).
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom: 18,
+    attribution: 'Tiles &copy; Esri &mdash; Esri, HERE, Garmin, USGS, OpenStreetMap contributors',
   }).addTo(map);
 
   const dayLayers = {}; // key -> {markers:[], lines:[], bounds}
@@ -241,5 +242,5 @@
       <p>${esc(c.summary || "")}</p><span class="tag">à venir</span>`));
   });
 
-  $("#foot").innerHTML = `${esc(T.note)}<br>Tracés de trajets indicatifs : utilisez les liens « Itinéraire » pour les horaires réels. Fond de carte © OpenStreetMap.`;
+  $("#foot").innerHTML = `${esc(T.note)}<br>Tracés de trajets indicatifs : utilisez les liens « Itinéraire » pour les horaires réels. Fond de carte © Esri.`;
 })();
