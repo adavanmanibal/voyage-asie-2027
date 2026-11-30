@@ -2,41 +2,50 @@
 window.TRIP = {
  "title": "Asie 2027",
  "subtitle": "Taïwan · Chine · Hong Kong",
- "departure": "2027-03-05",
+ "departure": "2027-03-06",
  "returnDate": "2027-03-29",
- "note": "Dates provisoires : arrivée à Taipei supposée le 6 mars. Tout se modifie dans trip.js.",
+ "note": "Vols : Paris → Taipei EVA Air BR88 (sam. 6 mars 11h20 → dim. 7 mars 7h20). Le reste des dates est à confirmer. Tout se modifie dans trip.js.",
  "countries": [
   {
    "id": "tw",
    "name": "Taïwan",
    "flag": "🇹🇼",
    "status": "planned",
-   "from": "2027-03-06",
+   "from": "2027-03-07",
    "to": "2027-03-14",
    "days": [
     {
      "key": "J0",
      "date": "2027-03-06",
-     "title": "Arrivée à Taipei",
-     "summary": "Vol EVA Air depuis Paris, installation à l'hôtel, premier dîner dans le quartier.",
-     "sleep": "Taipei",
+     "title": "Départ de Paris",
+     "summary": "Vol EVA Air BR88, Paris CDG 11h20 → Taipei Taoyuan le lendemain à 7h20 (13 h de vol). Nuit dans l'avion.",
+     "sleep": null,
      "color": "#64748b",
      "stops": [],
      "center": [
-      25.0478,
-      121.517
+      25.0777,
+      121.2325
      ]
     },
     {
      "key": "J1",
      "date": "2027-03-07",
-     "title": "Taipei, vieux quartiers & 101",
-     "summary": "Dihua Street, temple Longshan, friches de Huashan, coucher de soleil sur Taipei 101 et marché de nuit de Raohe.",
+     "title": "Arrivée & Taipei, vieux quartiers",
+     "summary": "Atterrissage à 7h20, bagages à l'hôtel, puis Dihua Street, temple Longshan, coucher de soleil sur Taipei 101 et marché de nuit de Raohe. Rythme léger, décalage horaire oblige.",
      "sleep": "Taipei",
      "color": "#c2410c",
      "stops": [
       {
        "order": 1,
+       "name": "Arrivée à l'aéroport de Taoyuan",
+       "time": "7h20",
+       "info": "Vol BR88. MRT express de l'aéroport jusqu'à Taipei Main Station (~40 min). Déposer les bagages à l'hôtel (demander un check-in anticipé, ou réserver la nuit du 6 pour avoir la chambre dès l'arrivée). Journée à rythme tranquille à cause du décalage horaire.",
+       "address": "桃園國際機場第二航廈",
+       "lat": 25.0777,
+       "lng": 121.2325
+      },
+      {
+       "order": 2,
        "name": "Dadaocheng & Dihua Street",
        "time": "Matin",
        "info": "Vieux quartier marchand : herboristeries, fruits secs, maisons de thé. MRT Beimen ou Daqiaotou.",
@@ -45,7 +54,7 @@ window.TRIP = {
        "lng": 121.50998
       },
       {
-       "order": 2,
+       "order": 3,
        "name": "Temple Longshan",
        "time": "Midi",
        "info": "Temple le plus vivant de Taipei, fidèles et encens toute la journée. Entrée gratuite. MRT Longshan Temple.",
@@ -54,7 +63,7 @@ window.TRIP = {
        "lng": 121.49987
       },
       {
-       "order": 3,
+       "order": 4,
        "name": "Bopiliao (rue historique)",
        "time": "Midi",
        "info": "Rue de maisons en brique de l'époque Qing/japonaise, à 3 min du temple. Gratuit.",
@@ -63,7 +72,7 @@ window.TRIP = {
        "lng": 121.50216
       },
       {
-       "order": 4,
+       "order": 5,
        "name": "Huashan 1914 Creative Park",
        "time": "Après-midi",
        "info": "Ancienne distillerie reconvertie : expos, design, cafés.",
@@ -72,7 +81,7 @@ window.TRIP = {
        "lng": 121.52936
       },
       {
-       "order": 5,
+       "order": 6,
        "name": "Elephant Mountain (Xiangshan)",
        "time": "Fin d'après-midi",
        "info": "~20 min de marches raides jusqu'au point de vue sur Taipei 101. Y être 30 min avant le coucher du soleil. MRT Xiangshan.",
@@ -81,7 +90,7 @@ window.TRIP = {
        "lng": 121.57926
       },
       {
-       "order": 6,
+       "order": 7,
        "name": "Marché de nuit de Raohe",
        "time": "Soir",
        "info": "Hujiao bing (pain au poivre cuit au four tandoor) à l'entrée côté temple Ciyou. MRT Songshan.",
@@ -771,7 +780,7 @@ window.TRIP = {
    "nights": [
     [
      "Taipei",
-     2
+     1
     ],
     [
      "Lac Sun Moon",
@@ -791,6 +800,19 @@ window.TRIP = {
     ]
    ],
    "bookings": [
+    {
+     "id": "flight-out",
+     "what": "Vol Paris → Taipei, EVA Air BR88 (6 mars 11h20)",
+     "when": "Réservé",
+     "where": "EVA Air",
+     "booked": true
+    },
+    {
+     "id": "hotel-arrival",
+     "what": "Hôtel Taipei : check-in anticipé le 7 au matin (ou nuit du 6 réservée)",
+     "when": "À demander à la réservation",
+     "where": "Hôtel"
+    },
     {
      "id": "hsr1",
      "what": "TGV Taipei → Taichung (J2)",

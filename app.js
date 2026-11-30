@@ -127,9 +127,10 @@
   const nightColors = {};
   tw.days.forEach((d) => { if (d.sleep && d.stops.length && !nightColors[d.sleep]) nightColors[d.sleep] = d.color; });
   const totalNights = tw.nights.reduce((a, n) => a + n[1], 0);
+  const nightDays = tw.days.filter((d) => d.sleep);
   let dayCursor = 0;
   tw.nights.forEach(([place, n]) => {
-    const firstDay = tw.days[dayCursor];
+    const firstDay = nightDays[dayCursor];
     const seg = el("div", "night", `<b>${esc(place)}</b><span>${n} nuit${n > 1 ? "s" : ""}</span>`);
     seg.style.flex = n;
     seg.style.background = nightColors[place] || "#64748b";
@@ -224,8 +225,9 @@
   // ---------- Bookings ----------
   const done = store.get("asie2027-bookings") || {};
   tw.bookings.forEach((b) => {
-    const li = el("li", "booking" + (done[b.id] ? " done" : ""));
-    li.innerHTML = `<input type="checkbox" id="bk-${b.id}" ${done[b.id] ? "checked" : ""}>
+    const isDone = b.booked || done[b.id];
+    const li = el("li", "booking" + (isDone ? " done" : ""));
+    li.innerHTML = `<input type="checkbox" id="bk-${b.id}" ${isDone ? "checked" : ""} ${b.booked ? "disabled" : ""}>
       <label for="bk-${b.id}"><b>${esc(b.what)}</b><span>${esc(b.when)} · ${esc(b.where)}</span></label>`;
     li.querySelector("input").addEventListener("change", (e) => {
       done[b.id] = e.target.checked;
