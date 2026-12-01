@@ -216,8 +216,8 @@ window.TRIP = {
     {
      "key": "J4",
      "date": "2027-03-10",
-     "title": "Lever de soleil & descente vers Tainan",
-     "summary": "Mer de nuages à Zhushan, descente en train forestier jusqu'à Chiayi, TGV pour Tainan et premier marché de nuit.",
+     "title": "Lever de soleil, Fenqihu & descente vers Tainan",
+     "summary": "Mer de nuages à Zhushan, bus jusqu'au village de montagne de Fenqihu (vieille rue, bento), petit train forestier l'après-midi jusqu'à Chiayi, puis TGV pour Tainan.",
      "sleep": "Tainan",
      "color": "#65a30d",
      "stops": [
@@ -232,33 +232,42 @@ window.TRIP = {
       },
       {
        "order": 2,
-       "name": "Fenqihu (option)",
-       "time": "Matin",
-       "info": "Village de montagne à mi-ligne du train forestier : vieille rue, bento traditionnel. Seulement si l'horaire du train le permet.",
+       "name": "Bus Alishan → Fenqihu",
+       "time": "9h10",
+       "info": "Bus 7322D (la version D passe par Fenqihu), départ d'Alishan vers 9h10, arrivée à Fenqihu vers 10h. Réservable puisqu'il part d'Alishan. Horaires à revérifier quelques semaines avant.",
+       "address": "阿里山轉運站",
+       "lat": 23.51007,
+       "lng": 120.80426
+      },
+      {
+       "order": 3,
+       "name": "Fenqihu",
+       "time": "10h → 13h30",
+       "info": "Vieux village de montagne : vieille rue couverte, bento du train en boîte métal (spécialité), dépôt des locomotives, balade dans la forêt de bambous et de cryptomérias.",
        "address": "奮起湖老街, 嘉義縣竹崎鄉",
        "lat": 23.50512,
        "lng": 120.69494
       },
       {
-       "order": 3,
-       "name": "Train forestier Alishan → Chiayi",
-       "time": "Fin de matinée",
-       "info": "~3h30 de descente en lacets et zigzags. Billets en ligne ouverts 14 jours avant, partent vite. Plan B : bus Alishan → Chiayi.",
-       "address": "阿里山車站, 嘉義縣阿里山鄉",
-       "lat": 23.51007,
-       "lng": 120.80426
+       "order": 4,
+       "name": "Train forestier Fenqihu → Chiayi",
+       "time": "13h29 ou 14h31",
+       "info": "Environ 2h20 de descente en lacets. Billets en ligne (section Chiayi–Fenqihu) dès l'ouverture des ventes, ils partent vite. Plan B : bus Fenqihu → Chiayi.",
+       "address": "奮起湖車站",
+       "lat": 23.5063,
+       "lng": 120.6956
       },
       {
-       "order": 4,
+       "order": 5,
        "name": "Chiayi → Tainan (TGV)",
-       "time": "Après-midi",
-       "info": "BRT ou taxi de la gare de Chiayi à la gare HSR (~30 min), TGV → Tainan (~20 min), puis navette train Shalun → gare de Tainan centre (~25 min). Dormir dans le centre de Tainan.",
+       "time": "Fin d'après-midi",
+       "info": "La gare HSR de Chiayi est loin du centre : BRT ou taxi depuis la gare de Chiayi (~30 min), TGV → Tainan (~20 min), puis navette Shalun → gare de Tainan centre (~25 min). Arrivée vers 18h-19h.",
        "address": "高鐵嘉義站, 嘉義縣太保市",
        "lat": 23.45925,
        "lng": 120.32282
       },
       {
-       "order": 5,
+       "order": 6,
        "name": "Marché de nuit Wusheng",
        "time": "Soir",
        "info": "Mercredi = jour du marché Wusheng (ouvert mer. et sam.). Les marchés de Tainan tournent : Garden (jeu., sam., dim.), Dadong (lun., mar., ven.). À revérifier sur place.",
@@ -599,18 +608,40 @@ window.TRIP = {
     {
      "day": "J4",
      "optional": false,
-     "label": "Train forestier Alishan → Chiayi",
-     "mode": "train",
-     "info": "~3h30, billets ouverts 14 jours avant. Tracé indicatif.",
-     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E9%98%BF%E9%87%8C%E5%B1%B1%E8%BB%8A%E7%AB%99&destination=%E5%98%89%E7%BE%A9%E7%81%AB%E8%BB%8A%E7%AB%99&travelmode=transit",
+     "label": "Bus 7322D Alishan → Fenqihu",
+     "mode": "bus",
+     "info": "~50 min, départ vers 9h10. Tracé indicatif.",
+     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E9%98%BF%E9%87%8C%E5%B1%B1%E8%BD%89%E9%81%8B%E7%AB%99&destination=%E5%A5%AE%E8%B5%B7%E6%B9%96%E8%BB%8A%E7%AB%99&travelmode=transit",
      "path": [
       [
-       23.5108,
-       120.8045
+       23.5101,
+       120.8043
       ],
       [
-       23.5007,
-       120.6942
+       23.5,
+       120.77
+      ],
+      [
+       23.49,
+       120.73
+      ],
+      [
+       23.5063,
+       120.6956
+      ]
+     ]
+    },
+    {
+     "day": "J4",
+     "optional": false,
+     "label": "Train forestier Fenqihu → Chiayi",
+     "mode": "train",
+     "info": "~2h20, départs vers 13h29 et 14h31. Tracé indicatif.",
+     "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E5%A5%AE%E8%B5%B7%E6%B9%96%E8%BB%8A%E7%AB%99&destination=%E5%98%89%E7%BE%A9%E7%81%AB%E8%BB%8A%E7%AB%99&travelmode=transit",
+     "path": [
+      [
+       23.5063,
+       120.6956
       ],
       [
        23.48,
@@ -832,9 +863,15 @@ window.TRIP = {
      "where": "Booking / sites des hôtels"
     },
     {
+     "id": "bus7322",
+     "what": "Bus 7322D Alishan → Fenqihu (J4, ~9h10)",
+     "when": "Réservable car il part d'Alishan",
+     "where": "Taiwan Tourist Shuttle"
+    },
+    {
      "id": "forest",
-     "what": "Train forestier Alishan → Chiayi (J4)",
-     "when": "Ouverture 14 jours avant, part vite",
+     "what": "Train forestier Fenqihu → Chiayi (J4, 13h29 ou 14h31)",
+     "when": "Dès l'ouverture des ventes, part vite",
      "where": "Site du Alishan Forest Railway"
     },
     {
