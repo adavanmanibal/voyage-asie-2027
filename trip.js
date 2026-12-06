@@ -159,7 +159,7 @@ window.TRIP = {
           "key": "J3",
           "date": "2027-03-09",
           "title": "TGV pour Tainan, premier soir dans la vieille capitale",
-          "summary": "Matinée tranquille à Taipei, TGV vers midi, arrivée à Tainan vers 15h. Temple de Confucius, Shennong Street aux lanternes et marché de nuit de Dadong (ouvert le mardi).",
+          "summary": "Grosse valise laissée à l'hôtel de Taipei, TGV vers 12h30, Tainan à 15h. Hayashi et temple de Confucius, marché de nuit de Dadong (ouvert le mardi), Shennong Street aux lanternes.",
           "sleep": "Tainan",
           "color": "#b91c1c",
           "stops": [
@@ -167,7 +167,7 @@ window.TRIP = {
               "order": 1,
               "name": "Matinée libre à Taipei",
               "time": "Matin",
-              "info": "Check-out, on laisse la grosse valise à l'hôtel (vous y revenez le 13) et on part avec un sac pour 4 nuits. Dernier tour à Dihua Street ou Huashan si on ne les a pas faits le 7.",
+              "info": "Check-out en gardant la chambre pour le 12 : on laisse les grandes valises à l'hôtel (même hôtel pour les nuits du 7-8 et du 12-14) et on part avec un sac pour 3 nuits. Le petit train forestier accepte les bagages, mais la place est limitée.",
               "address": "台北車站, 台北市中正區",
               "lat": 25.0478,
               "lng": 121.517
@@ -192,89 +192,6 @@ window.TRIP = {
             },
             {
               "order": 4,
-              "name": "Temple de Confucius",
-              "time": "Fin d'après-midi",
-              "info": "Construit en 1666, le plus ancien de Taïwan. Complexe rouge compact, entrée du site principal gratuite. La rue Fuzhong juste en face pour un premier snack.",
-              "address": "臺南孔子廟, 台南市中西區",
-              "lat": 22.99053,
-              "lng": 120.20404
-            },
-            {
-              "order": 5,
-              "name": "Marché de nuit de Dadong",
-              "time": "Dîner",
-              "info": "Ouvert lundi, mardi et vendredi seulement, donc c'est ce soir. À l'est du centre (taxi/Uber ~10 min). Okonomiyaki, poulet frit taïwanais, boules de patate douce frites.",
-              "address": "大東夜市, 台南市東區林森路一段",
-              "lat": 22.9825,
-              "lng": 120.2265
-            },
-            {
-              "order": 6,
-              "name": "Shennong Street & Den of Thieves",
-              "time": "Soirée",
-              "info": "Rue de l'époque Qing où accostaient les marchands, plus belle la nuit avec les lanternes allumées. Juste à côté, Den of Thieves : bar minuscule caché à l'étage du marché Shuixian. Menu en mandarin, minimum NT$400/pers., cocktail ~NT$380 (essayer gin-pistache).",
-              "address": "神農街, 台南市中西區",
-              "lat": 22.99757,
-              "lng": 120.19655
-            }
-          ],
-          "options": []
-        },
-        {
-          "key": "J4",
-          "date": "2027-03-10",
-          "title": "Tainan : Anping, musées et street food",
-          "summary": "Banyans de l'Anping Tree House dès l'ouverture, fort hollandais, musée d'art et Blueprint l'après-midi, marché de nuit de Wusheng (ouvert le mercredi) puis cocktails.",
-          "sleep": "Tainan",
-          "color": "#d97706",
-          "stops": [
-            {
-              "order": 1,
-              "name": "Soupe de bœuf (petit-déj)",
-              "time": "7h",
-              "info": "La spécialité du matin à Tainan : bœuf cru saisi dans le bouillon, avec un bol de riz. Les bonnes adresses ferment avant midi. Plan B brunch : Peko Peko (cinnamon roll, réserver le week-end).",
-              "address": "阿村第二代牛肉湯, 台南市中西區",
-              "lat": 22.99021,
-              "lng": 120.19658
-            },
-            {
-              "order": 2,
-              "name": "Anping Tree House",
-              "time": "8h30",
-              "info": "Ancien entrepôt de la maison de commerce Tait & Co. envahi par les racines de banyan, passerelles en hauteur et petit musée. Ouvert 8h30-17h, NT$70. Bus ou Uber depuis le centre (~20 min).",
-              "address": "安平樹屋, 台南市安平區",
-              "lat": 23.00385,
-              "lng": 120.1598
-            },
-            {
-              "order": 3,
-              "name": "Anping Fort & vieille rue",
-              "time": "Matin",
-              "info": "Fort de l'époque hollandaise. La vieille rue d'Anping est très touristique (stands et souvenirs) : on la traverse sans s'attarder, Shennong est plus jolie.",
-              "address": "安平古堡, 台南市安平區",
-              "lat": 23.00151,
-              "lng": 120.16062
-            },
-            {
-              "order": 4,
-              "name": "Guohua Street ou Walami (déjeuner)",
-              "time": "Midi",
-              "info": "Guohua : street food (rouleaux de printemps, danzai noodles). Walami : nouilles sèches ou en soupe au fond d'une ruelle pleine de plantes, menu en chinois, un golden retriever à l'accueil ; prendre les « white lava » dry noodles, attention les wontons sont très épicés.",
-              "address": "國華街, 台南市中西區",
-              "lat": 22.99655,
-              "lng": 120.19854
-            },
-            {
-              "order": 5,
-              "name": "Musée d'art de Tainan (bâtiment 2)",
-              "time": "Après-midi",
-              "info": "Grand bâtiment moderne, expos contemporaines sur plusieurs étages, café Umber. NT$200, mar.-dim. 10h-18h. Prévoir 2-3 h. Parfait s'il pleut. Le bâtiment 1 est un ancien commissariat Art déco.",
-              "address": "臺南市美術館二館, 台南市中西區",
-              "lat": 22.9905,
-              "lng": 120.2012
-            },
-            {
-              "order": 6,
               "name": "Hayashi Department Store",
               "time": "Après-midi",
               "info": "Grand magasin de 1932 restauré, design taïwanais et terrasse sur le toit, à 2 min du musée.",
@@ -283,42 +200,117 @@ window.TRIP = {
               "lng": 120.20252
             },
             {
-              "order": 7,
-              "name": "Blueprint Culture & Creative Park",
+              "order": 5,
+              "name": "Temple de Confucius",
               "time": "Fin d'après-midi",
-              "info": "Ancien dortoir de prison reconverti : galeries, ateliers d'argent, de teinture à l'indigo et de céramique, boutique-café Cheer For.",
-              "address": "藍晒圖文創園區, 台南市南區西門路一段",
-              "lat": 22.9868,
-              "lng": 120.1985
+              "info": "Construit en 1666, le plus ancien de Taïwan. Complexe rouge compact, entrée du site principal gratuite. La rue Fuzhong juste en face pour un premier snack.",
+              "address": "臺南孔子廟, 台南市中西區",
+              "lat": 22.99053,
+              "lng": 120.20404
             },
             {
-              "order": 8,
-              "name": "Marché de nuit de Wusheng",
+              "order": 6,
+              "name": "Marché de nuit de Dadong",
               "time": "Dîner",
-              "info": "Ouvert mercredi, vendredi et samedi : c'est ce soir. Au centre. Alternative plus chic : Kira Bistro à Anping (risotto aux huîtres, réserver, espèces uniquement, min. NT$400/pers.).",
-              "address": "武聖夜市, 台南市中西區",
-              "lat": 23.0006,
-              "lng": 120.1913
+              "info": "Ouvert lundi, mardi et vendredi seulement, donc c'est ce soir. À l'est du centre (taxi/Uber ~10 min). Okonomiyaki, poulet frit taïwanais, boules de patate douce frites.",
+              "address": "大東夜市, 台南市東區林森路一段",
+              "lat": 22.9825,
+              "lng": 120.2265
             },
             {
-              "order": 9,
-              "name": "Chihkan Tower, puis cocktails",
+              "order": 7,
+              "name": "Shennong Street & Den of Thieves",
               "time": "Soirée",
-              "info": "Ancien fort hollandais devenu pavillons chinois, joli éclairé le soir. Ensuite un bar (petits, minimum de consommation, réserver) : Chikan Pharmacy Bar, speakeasy dans une ancienne pharmacie aux cocktails autour des odeurs (min. NT$500/pers.), ou Bar Home (velours rouge, cocktails insolites à la câpre ou au chou-fleur).",
-              "address": "赤崁樓, 台南市中西區",
-              "lat": 22.99748,
-              "lng": 120.20254
+              "info": "Rue de l'époque Qing où accostaient les marchands, plus belle la nuit avec les lanternes allumées. Juste à côté, Den of Thieves : bar minuscule caché à l'étage du marché Shuixian. Menu en mandarin, minimum NT$400/pers., cocktail ~NT$380 (essayer gin-pistache).",
+              "address": "神農街, 台南市中西區",
+              "lat": 22.99757,
+              "lng": 120.19655
             }
           ],
           "options": [
             {
+              "order": 2,
+              "name": "Anping Tree House",
+              "time": "Option fin d'après-midi",
+              "info": "Si on arrive tôt : l'entrepôt envahi par les banyans (ouvert jusqu'à 17h, NT$70) puis le fort d'Anping. Uber ~20 min depuis le centre.",
+              "address": "安平樹屋, 台南市安平區",
+              "lat": 23.00385,
+              "lng": 120.1598
+            }
+          ]
+        },
+        {
+          "key": "J4",
+          "date": "2027-03-10",
+          "title": "Journée à Kaohsiung",
+          "sleep": "Tainan",
+          "color": "#0369a1",
+          "summary": "Train pour Kaohsiung (~40 min) : pagodes du Dragon et du Tigre, street art de Pier-2, ferry pour Cijin et coucher de soleil sur la mer, dîner au port, retour à Tainan le soir.",
+          "stops": [
+            {
               "order": 1,
-              "name": "Sicao Green Tunnel (radeau dans la mangrove)",
-              "time": "Option matin",
-              "info": "À ~20 min de voiture du centre, dans le parc national de Taijiang, près d'Anping. Radeau de bambou sous un tunnel de mangrove, plusieurs circuits : vérifier le parcours avant d'acheter (sur place ou GetYourGuide). Se combine avec Anping.",
-              "address": "四草綠色隧道, 台南市安南區",
-              "lat": 23.0185,
-              "lng": 120.1365
+              "name": "Petit-déj à Tainan + train",
+              "time": "~8h30",
+              "info": "Soupe de bœuf (ou Peko Peko) puis train TRA de la gare de Tainan. Descendre à Xinzuoying (~40 min) pour le Lotus Pond. Pas de réservation nécessaire, carte EasyCard acceptée.",
+              "address": "台南車站, 台南市東區",
+              "lat": 22.9971,
+              "lng": 120.2127
+            },
+            {
+              "order": 2,
+              "name": "Lotus Pond, pagodes du Dragon et du Tigre",
+              "time": "Matin",
+              "info": "On entre par la gueule du dragon et on ressort par celle du tigre. Temples tout autour du lac. À ~15 min à pied ou en taxi de la gare de Xinzuoying.",
+              "address": "蓮池潭龍虎塔, 高雄市左營區",
+              "lat": 22.6812,
+              "lng": 120.2948
+            },
+            {
+              "order": 3,
+              "name": "Pier-2 Art Center",
+              "time": "Midi",
+              "info": "Anciens entrepôts portuaires : street art, expos, boutiques de créateurs, déjeuner dans le coin. MRT jusqu'à Yanchengpu. Location de vélos le long des quais.",
+              "address": "駁二藝術特區, 高雄市鹽埕區",
+              "lat": 22.62,
+              "lng": 120.2815
+            },
+            {
+              "order": 4,
+              "name": "Ferry pour Cijin",
+              "time": "Après-midi",
+              "info": "Ferry depuis l'embarcadère de Gushan (~5-10 min, carte EasyCard). Sur l'île : rue des fruits de mer, phare, fort et plage de sable noir.",
+              "address": "旗津渡輪站, 高雄市旗津區",
+              "lat": 22.61407,
+              "lng": 120.26967
+            },
+            {
+              "order": 5,
+              "name": "Coucher de soleil à Cijin",
+              "time": "Coucher de soleil",
+              "info": "Vue sur le port et la skyline depuis la plage ou le phare. Le meilleur moment de Kaohsiung.",
+              "address": "旗津海水浴場, 高雄市旗津區",
+              "lat": 22.6105,
+              "lng": 120.2668
+            },
+            {
+              "order": 6,
+              "name": "Dîner : port ou marché de nuit de Liuhe",
+              "time": "Soir",
+              "info": "Retour en ferry, bars et restos le long du port et de la Love River, ou marché de nuit de Liuhe (MRT Formosa Boulevard). Train de retour vers Tainan depuis la gare de Kaohsiung (~40 min-1h), il y en a jusque tard.",
+              "address": "六合夜市, 高雄市新興區",
+              "lat": 22.6326,
+              "lng": 120.2995
+            }
+          ],
+          "options": [
+            {
+              "order": 0,
+              "name": "Fo Guang Shan (monastère)",
+              "time": "Option à la place de Lotus Pond",
+              "info": "Immense monastère bouddhiste et Bouddha géant, à ~40 min de bus de la gare HSR de Zuoying. Ça prend une demi-journée : à faire seulement si on préfère ça au Lotus Pond et à Pier-2.",
+              "address": "佛光山, 高雄市大樹區",
+              "lat": 22.7559,
+              "lng": 120.4427
             }
           ]
         },
@@ -334,7 +326,7 @@ window.TRIP = {
               "order": 1,
               "name": "Train Tainan → Chiayi",
               "time": "~8h",
-              "info": "Train classique TRA depuis la gare de Tainan (Tze-Chiang ~1h, réservable sur l'appli Taiwan Railway). Ne pas prendre le TGV : la gare HSR de Chiayi est à 14 km du centre. Viser 9h à Chiayi pour avoir de la marge.",
+              "info": "Soupe de bœuf à 7h pour finir Tainan, puis train classique TRA depuis la gare de Tainan (Tze-Chiang ~1h, réservable sur l'appli Taiwan Railway). Il arrive directement à la gare de Chiayi d'où part le petit train forestier : pas besoin du TGV. Viser 9h à Chiayi.",
               "address": "台南車站, 台南市東區",
               "lat": 22.9971,
               "lng": 120.2127
@@ -386,9 +378,9 @@ window.TRIP = {
             },
             {
               "order": 7,
-              "name": "Premiers cerisiers & coucher de soleil",
+              "name": "Étangs des Sœurs, cerisiers & coucher de soleil",
               "time": "Fin de journée",
-              "info": "Mi-mars = début de la saison des cerisiers autour de la gare. Coucher de soleil depuis la plateforme d'Ogasawara. Il fait froid le soir (proche de 0 °C) : doudoune, et il y a souvent du brouillard.",
+              "info": "Une seule nuit, donc on enchaîne : balade jusqu'aux étangs des Sœurs à pied depuis la gare (dernier petit train pour Zhaoping vers 15h30), cerisiers autour de la gare (début de saison mi-mars), coucher de soleil à Ogasawara. Froid le soir (proche de 0 °C), souvent du brouillard : doudoune.",
               "address": "小笠原山觀景台, 嘉義縣阿里山鄉",
               "lat": 23.50613,
               "lng": 120.8238
@@ -409,10 +401,10 @@ window.TRIP = {
         {
           "key": "J6",
           "date": "2027-03-12",
-          "title": "Alishan : lever de soleil et forêt de géants",
-          "summary": "Mer de nuages au lever du soleil à Zhushan, puis la boucle des arbres géants de Zhaoping à Shenmu (étangs des Sœurs, Trois Frères). Après-midi libre : sentier de Tashan, cerisiers.",
-          "sleep": "Alishan",
+          "title": "Lever de soleil, arbres géants, retour à Taipei",
+          "sleep": "Taipei",
           "color": "#0f766e",
+          "summary": "Mer de nuages au lever du soleil à Zhushan, sentier des arbres géants jusqu'à Shenmu, puis bus pour Chiayi, riz à la dinde et TGV. Taipei le soir.",
           "stops": [
             {
               "order": 1,
@@ -425,99 +417,33 @@ window.TRIP = {
             },
             {
               "order": 2,
-              "name": "Petit-déj + train pour Zhaoping",
-              "time": "Matin",
-              "info": "Retour, petit-déj à l'hôtel, puis petite ligne Alishan → Zhaoping (6 min, NT$100, billets à la gare, rarement complet). Le mercredi, de vieux wagons en cyprès circulent sur cette ligne.",
-              "address": "沼平車站, 嘉義縣阿里山鄉",
-              "lat": 23.5141,
-              "lng": 120.8077
-            },
-            {
-              "order": 3,
-              "name": "Étangs des Sœurs",
-              "time": "Matin",
-              "info": "Sur la boucle à pied de Zhaoping à Shenmu (50 min annoncées, compter le double avec les photos) : sentier de Tashan au départ, puis les étangs des sœurs aînée et cadette, souvent dans la brume.",
-              "address": "姊妹潭, 嘉義縣阿里山鄉",
-              "lat": 23.51893,
-              "lng": 120.81418
-            },
-            {
-              "order": 4,
               "name": "Sentier des arbres géants",
               "time": "Matin",
-              "info": "Passerelles entre des cyprès rouges millénaires : les Trois Frères, les Quatre Sœurs, la souche en forme de cochon, le temple Shouzhen, le pont Shenmu.",
+              "info": "Petite ligne Alishan → Zhaoping (6 min, NT$100), puis la boucle à pied jusqu'à Shenmu (50 min annoncées, compter le double) : Trois Frères, Quatre Sœurs, cyprès rouges millénaires, temple Shouzhen. Retour en petit train depuis Shenmu (7 min, NT$100).",
               "address": "阿里山巨木群棧道, 嘉義縣阿里山鄉",
               "lat": 23.51674,
               "lng": 120.80961
             },
             {
-              "order": 5,
-              "name": "Shenmu & cascade",
-              "time": "Midi",
-              "info": "Fin de la boucle à la gare de Shenmu et la cascade, l'une des « 8 merveilles d'Alishan ». Retour à Alishan par la petite ligne (7 min, NT$100). Dernier train Shenmu → Alishan vers 16h30.",
-              "address": "神木車站, 嘉義縣阿里山鄉",
-              "lat": 23.5163,
-              "lng": 120.8058
-            },
-            {
-              "order": 6,
-              "name": "Après-midi libre",
-              "time": "Après-midi",
-              "info": "Sentier de Tashan pour la vue sur les falaises, ou flâner sous les cerisiers près de la gare. Coucher de soleil à Ogasawara si on ne l'a pas vu la veille.",
-              "address": "塔山步道, 嘉義縣阿里山鄉",
-              "lat": 23.5115,
-              "lng": 120.7985
-            }
-          ],
-          "options": [
-            {
-              "order": 1,
-              "name": "Mianyue Line (randonnée)",
-              "time": "Option journée",
-              "info": "Ancienne voie ferrée devenue sentier, tunnels et ponts en forêt. Très beau mais il faut un permis à demander à l'avance : à décider avant le départ.",
-              "address": "眠月線, 嘉義縣阿里山鄉",
-              "lat": 23.525,
-              "lng": 120.8175
-            }
-          ]
-        },
-        {
-          "key": "J7",
-          "date": "2027-03-13",
-          "title": "Descente, riz à la dinde à Chiayi, retour à Taipei",
-          "summary": "Bus d'Alishan à Chiayi en matinée, déjeuner de riz à la dinde (la spécialité de Chiayi), navette gratuite jusqu'au TGV, Taipei en fin d'après-midi.",
-          "sleep": "Taipei",
-          "color": "#7c3aed",
-          "stops": [
-            {
-              "order": 1,
-              "name": "2e lever de soleil (facultatif)",
-              "time": "~5h",
-              "info": "Si le premier était bouché : de nouveau Zhushan (billets la veille), sinon on dort.",
-              "address": "祝山車站, 嘉義縣阿里山鄉",
-              "lat": 23.51035,
-              "lng": 120.8231
-            },
-            {
-              "order": 2,
-              "name": "Bus Alishan → gare de Chiayi",
-              "time": "~9h-10h",
-              "info": "Départs observés : 7302 à 9h00, 7322 vers 9h58 (puis 14h58, 17h00), à revérifier sur place. Environ 2h30 de route. Les groupes de voyages organisés montent en premier : arriver tôt. Alternative directe : bus 7329 jusqu'à la gare TGV de Chiayi.",
+              "order": 3,
+              "name": "Bus Alishan → Chiayi",
+              "time": "Début d'après-midi",
+              "info": "Bus 7322 vers la gare de Chiayi (départ observé vers 14h58, aussi 9h00/9h58 le matin) ou bus 7329 direct jusqu'à la gare TGV de Chiayi. ~2h30. Horaires à revérifier sur place à l'arrivée. Les groupes montent en premier : arriver tôt. Alternative plus jolie : petit train n°8 Alishan 11h50 → Chiayi 15h45 (à réserver).",
               "address": "阿里山轉運站, 嘉義縣阿里山鄉",
               "lat": 23.51007,
               "lng": 120.80426
             },
             {
-              "order": 3,
+              "order": 4,
               "name": "Riz à la dinde (火雞肉飯)",
-              "time": "Déjeuner",
+              "time": "Fin d'après-midi",
               "info": "La spécialité de Chiayi, ~NT$30 le bol. Deux adresses face à face : A-Lou Shi (阿樓師, version traditionnelle) et A-Hong Shi (阿宏師, plus moderne). Le marché de nuit de la rue Wenhua est juste à côté. Consignes à bagages à la gare de Chiayi si besoin.",
               "address": "文化路夜市, 嘉義市東區",
               "lat": 23.4802,
               "lng": 120.4501
             },
             {
-              "order": 4,
+              "order": 5,
               "name": "Navette 7211 → gare TGV de Chiayi",
               "time": "Début d'après-midi",
               "info": "Navette gratuite sur présentation du billet TGV, toutes les 20-30 min, ~20 min. Elle part de l'arrière de la gare de Chiayi. Demander au chauffeur pour confirmer.",
@@ -526,33 +452,24 @@ window.TRIP = {
               "lng": 120.32282
             },
             {
-              "order": 5,
+              "order": 6,
               "name": "TGV Chiayi → Taipei",
-              "time": "Après-midi",
-              "info": "Environ 1h20-1h30. Retour au même hôtel qu'au début, on récupère la valise.",
+              "time": "Soir",
+              "info": "Environ 1h20-1h30. Retour au même hôtel, on récupère les valises. Dîner simple près de l'hôtel.",
               "address": "台北車站, 台北市中正區",
               "lat": 25.0478,
               "lng": 121.517
-            },
-            {
-              "order": 6,
-              "name": "Marché de nuit de Ningxia",
-              "time": "Soir",
-              "info": "Petit marché très orienté nourriture, plus local que Shilin. Omelette aux huîtres, boules de taro. Soirée tranquille après une longue journée.",
-              "address": "寧夏夜市, 台北市大同區",
-              "lat": 25.05668,
-              "lng": 121.51536
             }
           ],
           "options": []
         },
         {
-          "key": "J8",
-          "date": "2027-03-14",
-          "title": "Dimanche libre à Taipei",
-          "summary": "Journée entière sans transport : sources chaudes de Beitou ou thé à Maokong, ce qu'on n'a pas eu le temps de voir, dernier marché de nuit.",
+          "key": "J7",
+          "date": "2027-03-13",
+          "title": "Taipei : sources chaudes et thé",
           "sleep": "Taipei",
-          "color": "#0891b2",
+          "color": "#7c3aed",
+          "summary": "Journée à Taipei : bains de Beitou le matin, téléphérique de Maokong et maisons de thé au coucher du soleil, marché de nuit de Ningxia.",
           "stops": [
             {
               "order": 1,
@@ -574,13 +491,24 @@ window.TRIP = {
             },
             {
               "order": 3,
-              "name": "Maokong (alternative à Beitou)",
-              "time": "Après-midi",
+              "name": "Maokong (téléphérique & thé)",
+              "time": "Fin d'après-midi",
               "info": "Téléphérique depuis le zoo de Taipei au-dessus des collines, maisons de thé avec vue sur la ville au coucher du soleil. Fermé certains lundis pour maintenance, vérifier.",
               "address": "貓空纜車貓空站, 台北市文山區",
               "lat": 24.99595,
               "lng": 121.57633
             },
+            {
+              "order": 4,
+              "name": "Marché de nuit de Ningxia",
+              "time": "Soir",
+              "info": "Petit marché très orienté nourriture, plus local que Shilin. Omelette aux huîtres, boules de taro. Soirée tranquille après une longue journée.",
+              "address": "寧夏夜市, 台北市大同區",
+              "lat": 25.05668,
+              "lng": 121.51536
+            }
+          ],
+          "options": [
             {
               "order": 4,
               "name": "Musée national du Palais",
@@ -589,18 +517,74 @@ window.TRIP = {
               "address": "國立故宮博物院, 台北市士林區",
               "lat": 25.1024,
               "lng": 121.5485
+            }
+          ]
+        },
+        {
+          "key": "J8",
+          "date": "2027-03-14",
+          "title": "Excursion depuis Taipei : Keelung & côte nord",
+          "sleep": "Taipei",
+          "color": "#0891b2",
+          "summary": "Côte nord-est : falaises et rochers sculptés de l'île Heping à Keelung, marché de nuit de Miaokou. Alternatives : Yangmingshan ou Wulai.",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Bus/train Taipei → Keelung",
+              "time": "Matin",
+              "info": "Bus depuis la gare de bus de Taipei ou train TRA (~45 min-1h). Puis bus ou taxi jusqu'à l'île Heping.",
+              "address": "基隆車站, 基隆市仁愛區",
+              "lat": 25.1318,
+              "lng": 121.7397
             },
             {
-              "order": 5,
-              "name": "Marché de nuit de Shilin ou Raohe",
+              "order": 2,
+              "name": "Heping Island Park",
+              "time": "Matin-midi",
+              "info": "Parc géologique au bord de l'océan : rochers érodés, piscine d'eau de mer, sentiers sur les falaises. Entrée payante.",
+              "address": "和平島公園, 基隆市中正區",
+              "lat": 25.1609,
+              "lng": 121.7633
+            },
+            {
+              "order": 3,
+              "name": "Port de Keelung & Zhengbin",
+              "time": "Après-midi",
+              "info": "Maisons colorées du port de Zhengbin, balade sur le front de mer.",
+              "address": "正濱漁港, 基隆市中正區",
+              "lat": 25.1515,
+              "lng": 121.7718
+            },
+            {
+              "order": 4,
+              "name": "Marché de nuit de Miaokou",
               "time": "Soir",
-              "info": "Shilin est le plus grand (et le plus touristique) ; sinon retour à Raohe si on a aimé le premier soir.",
-              "address": "士林夜市, 台北市士林區",
-              "lat": 25.088,
-              "lng": 121.5241
+              "info": "L'un des meilleurs marchés de nuit de Taïwan, surtout pour les fruits de mer, autour d'un temple. Puis retour à Taipei (~1h).",
+              "address": "基隆廟口夜市, 基隆市仁愛區",
+              "lat": 25.1283,
+              "lng": 121.7434
             }
           ],
-          "options": []
+          "options": [
+            {
+              "order": 0,
+              "name": "Yangmingshan (alternative)",
+              "time": "Option journée",
+              "info": "Parc national volcanique au nord de Taipei : fumerolles de Xiaoyoukeng, randonnée du Qixingshan, prairies de Qingtiangang. Bus depuis le MRT Jiantan.",
+              "address": "小油坑, 台北市北投區",
+              "lat": 25.1755,
+              "lng": 121.5466
+            },
+            {
+              "order": 0,
+              "name": "Wulai (alternative)",
+              "time": "Option journée",
+              "info": "Village aborigène atayal dans les montagnes au sud de Taipei : vieille rue, cascade, petit train et sources chaudes. Bus 849 depuis le MRT Xindian (~40 min).",
+              "address": "烏來老街, 新北市烏來區",
+              "lat": 24.8656,
+              "lng": 121.5509
+            }
+          ]
         },
         {
           "key": "J9",
@@ -720,6 +704,36 @@ window.TRIP = {
           ]
         },
         {
+          "day": "J4",
+          "optional": false,
+          "label": "Train TRA Tainan ↔ Kaohsiung (aller-retour)",
+          "mode": "train",
+          "info": "~40 min, trains fréquents, sans réservation.",
+          "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E8%BB%8A%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E8%BB%8A%E7%AB%99&travelmode=transit",
+          "path": [
+            [
+              22.9971,
+              120.2127
+            ],
+            [
+              22.9,
+              120.24
+            ],
+            [
+              22.8,
+              120.27
+            ],
+            [
+              22.6871,
+              120.3076
+            ],
+            [
+              22.6394,
+              120.3025
+            ]
+          ]
+        },
+        {
           "day": "J5",
           "optional": false,
           "label": "Train TRA Tainan → Chiayi",
@@ -780,11 +794,11 @@ window.TRIP = {
           ]
         },
         {
-          "day": "J7",
+          "day": "J6",
           "optional": false,
-          "label": "Bus Alishan → gare de Chiayi",
+          "label": "Bus Alishan → Chiayi",
           "mode": "bus",
-          "info": "7302 (9h00) ou 7322 (~9h58), ~2h30. Tracé indicatif.",
+          "info": "7322 vers la gare de Chiayi ou 7329 vers la gare TGV, ~2h30. Tracé indicatif.",
           "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E9%98%BF%E9%87%8C%E5%B1%B1%E8%BD%89%E9%81%8B%E7%AB%99&destination=%E5%98%89%E7%BE%A9%E8%BB%8A%E7%AB%99&travelmode=transit",
           "path": [
             [
@@ -810,7 +824,7 @@ window.TRIP = {
           ]
         },
         {
-          "day": "J7",
+          "day": "J6",
           "optional": false,
           "label": "Navette 7211 + TGV Chiayi → Taipei",
           "mode": "hsr",
@@ -854,6 +868,32 @@ window.TRIP = {
               121.517
             ]
           ]
+        },
+        {
+          "day": "J8",
+          "optional": false,
+          "label": "Taipei ↔ Keelung",
+          "mode": "train",
+          "info": "Train TRA ou bus, ~45 min-1h.",
+          "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8C%97%E8%BB%8A%E7%AB%99&destination=%E5%9F%BA%E9%9A%86%E8%BB%8A%E7%AB%99&travelmode=transit",
+          "path": [
+            [
+              25.0478,
+              121.517
+            ],
+            [
+              25.06,
+              121.6
+            ],
+            [
+              25.08,
+              121.68
+            ],
+            [
+              25.1318,
+              121.7397
+            ]
+          ]
         }
       ],
       "nights": [
@@ -867,11 +907,11 @@ window.TRIP = {
         ],
         [
           "Alishan",
-          2
+          1
         ],
         [
           "Taipei",
-          2
+          3
         ]
       ],
       "bookings": [
@@ -885,32 +925,32 @@ window.TRIP = {
         {
           "id": "flight-ctu",
           "what": "Vol Taipei → Chengdu, EVA Air (lun. 15 mars 14h20)",
-          "when": "À décider avec Chloé",
+          "when": "À décider",
           "where": "EVA Air"
         },
         {
-          "id": "taipei-hotel",
-          "what": "Hôtel Taipei, nuits du 7, 8, 13 et 14 (même hôtel, bagagerie du 9 au 13, check-in tôt le 7)",
-          "when": "Dès que possible",
-          "where": "Booking / hôtel"
-        },
-        {
           "id": "alishan-hotel",
-          "what": "Hôtel dans le parc d'Alishan, nuits du 11 et 12",
-          "when": "Très tôt : peu d'hôtels et saison des cerisiers",
+          "what": "Hôtel dans le parc d'Alishan, nuit du jeu. 11",
+          "when": "Maintenant (saison des cerisiers), avec annulation gratuite si possible",
           "where": "Booking / sites des hôtels"
         },
         {
-          "id": "forest",
-          "what": "Train forestier n°5 Chiayi 10h00 → Alishan (jeu. 11 mars)",
-          "when": "Klook / Trip.com / EasyGo : ventes ~60 j avant (vers le 10 janv.). Site officiel : 14 j avant à 6h heure de Taïwan (24 févr. 23h, heure de Paris), part en quelques secondes",
-          "where": "Klook, Trip.com, Alishan EasyGo ou afrts.forest.gov.tw"
+          "id": "taipei-hotel",
+          "what": "Hôtel Taipei, nuits du 7, 8, 12, 13 et 14 (même hôtel, valises gardées du 9 au 12, check-in tôt le 7)",
+          "when": "Dès que possible",
+          "where": "Booking / hôtel"
         },
         {
           "id": "tainan-hotel",
           "what": "Hôtel à Tainan (West Central District), nuits du 9 et 10",
           "when": "Tôt, peu de choix",
           "where": "Booking"
+        },
+        {
+          "id": "forest",
+          "what": "Train forestier n°5 Chiayi 10h00 → Alishan (jeu. 11 mars)",
+          "when": "Klook / Trip.com / EasyGo : ventes ~60 j avant (vers le 10 janv.). Site officiel : 14 j avant à 6h heure de Taïwan (24 févr. 23h, heure de Paris), part en quelques secondes",
+          "where": "Klook, Trip.com, Alishan EasyGo ou afrts.forest.gov.tw"
         },
         {
           "id": "hsr1",
@@ -932,15 +972,9 @@ window.TRIP = {
         },
         {
           "id": "hsr2",
-          "what": "TGV Chiayi → Taipei (sam. 13, début d'après-midi)",
+          "what": "TGV Chiayi → Taipei (ven. 12, fin d'après-midi)",
           "when": "Ouverture ~28 jours avant",
           "where": "thsrc.com.tw / appli T Express"
-        },
-        {
-          "id": "mianyue",
-          "what": "Option : permis pour la randonnée Mianyue Line",
-          "when": "À l'avance si on la fait",
-          "where": "Site du parc d'Alishan"
         }
       ]
     },
