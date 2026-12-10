@@ -3,7 +3,7 @@ window.TRIP = {
   "subtitle": "Taïwan · Chine · Hong Kong",
   "departure": "2027-03-06",
   "returnDate": "2027-03-29",
-  "note": "Vols : Paris → Taipei EVA Air BR88 (sam. 6 mars 11h20 → dim. 7 mars 7h20). Taipei → Chengdu EVA Air lun. 15 mars 14h20 (à confirmer). Tout se modifie dans trip.js.",
+  "note": "Vols : Paris → Taipei EVA Air BR88 (sam. 6 mars 11h20 → dim. 7 mars 7h20). Taipei → Chengdu EVA Air lun. 15 mars 14h20 (à confirmer). Hong Kong → Paris EVA Air dim. 28 mars 19h. Horaires de trains chinois tirés des grilles 2024-2025 : à revérifier à l'ouverture des ventes. Conseils Yunnan : truechinatravel.com. Tout se modifie dans trip.js.",
   "countries": [
     {
       "id": "tw",
@@ -585,19 +585,6 @@ window.TRIP = {
               "lng": 121.5509
             }
           ]
-        },
-        {
-          "key": "J9",
-          "date": "2027-03-15",
-          "title": "Vol pour Chengdu",
-          "summary": "EVA Air Taipei Taoyuan 14h20 → Chengdu 18h05 (pas encore réservé). Bagages à déposer à l'enregistrement en ville A1 de Taipei Main Station avant 11h20, puis MRT express (~35 min).",
-          "color": "#64748b",
-          "center": [
-            25.0777,
-            121.2325
-          ],
-          "stops": [],
-          "options": []
         }
       ],
       "legs": [
@@ -982,19 +969,1198 @@ window.TRIP = {
       "id": "cn",
       "name": "Chine",
       "flag": "🇨🇳",
-      "status": "soon",
+      "status": "planned",
       "from": "2027-03-15",
       "to": "2027-03-26",
-      "summary": "Chengdu (avec une journée à Chongqing), Guilin/Yangshuo… à venir."
+      "summary": "Chengdu, Leshan, Dali, Lijiang, Guangzhou, Shenzhen, en train.",
+      "days": [
+        {
+          "key": "J9",
+          "date": "2027-03-15",
+          "title": "Vol pour Chengdu, premier hotpot",
+          "summary": "EVA Air Taipei 14h20 → Chengdu ~18h05 (pas encore réservé). Métro ou taxi jusqu'à l'hôtel dans le centre, puis premier hotpot sichuanais.",
+          "sleep": "Chengdu",
+          "color": "#ca8a04",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Enregistrement en ville à Taipei Main Station",
+              "time": "Avant 11h20",
+              "info": "Dépôt des bagages au comptoir A1 de Taipei Main Station, puis MRT express jusqu'à Taoyuan (~35 min).",
+              "address": "台北車站, 台北市中正區",
+              "lat": 25.0478,
+              "lng": 121.517
+            },
+            {
+              "order": 2,
+              "name": "Arrivée à Chengdu",
+              "time": "~18h05",
+              "info": "Vérifier sur le billet l'aéroport d'arrivée : Tianfu (TFU, loin au sud-est, ~1h de métro ligne 18 ou de taxi) ou Shuangliu (CTU, ~30 min). Passeport à présenter partout en Chine : hôtels, trains, sites.",
+              "address": "成都天府国际机场",
+              "lat": 30.3192,
+              "lng": 104.445
+            },
+            {
+              "order": 3,
+              "name": "Hôtel + hotpot",
+              "time": "Soir",
+              "info": "Loger vers Chunxi Road / Taikoo Li : central, métro, tout à pied. Hotpot dans une chaîne réputée (Shu Daxia, Xiaolongkan) : demander « wei la » (peu épicé) ou un yuanyang (moitié bouillon clair).",
+              "address": "春熙路, 成都市锦江区",
+              "lat": 30.6556,
+              "lng": 104.0817
+            }
+          ],
+          "options": []
+        },
+        {
+          "key": "J10",
+          "date": "2027-03-16",
+          "title": "Pandas, temple Wenshu et Kuanzhai Xiangzi",
+          "summary": "Pandas tôt le matin (ils dorment l'après-midi), puis le Chengdu des maisons de thé : monastère Wenshu et ruelles de Kuanzhai Xiangzi.",
+          "sleep": "Chengdu",
+          "color": "#15803d",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Base de recherche des pandas géants",
+              "time": "7h30 → 11h",
+              "info": "Y être à l'ouverture : les pandas mangent le matin et dorment ensuite. Billet nominatif à réserver en ligne quelques jours avant avec le passeport (Trip.com ou mini-programme officiel). Taxi/DiDi ~30 min du centre.",
+              "address": "成都大熊猫繁育研究基地",
+              "lat": 30.733,
+              "lng": 104.146
+            },
+            {
+              "order": 2,
+              "name": "Monastère Wenshu",
+              "time": "Début d'après-midi",
+              "info": "Plus grand temple bouddhiste de Chengdu, gratuit. Maison de thé dans l'enceinte et restaurant végétarien. Métro Wenshu Monastery.",
+              "address": "文殊院, 成都市青羊区",
+              "lat": 30.6745,
+              "lng": 104.0727
+            },
+            {
+              "order": 3,
+              "name": "Kuanzhai Xiangzi",
+              "time": "Fin d'après-midi",
+              "info": "Les « ruelles large et étroite » : maisons Qing restaurées, snacks, cours de thé. Touristique mais joli en fin de journée.",
+              "address": "宽窄巷子, 成都市青羊区",
+              "lat": 30.6636,
+              "lng": 104.0532
+            },
+            {
+              "order": 4,
+              "name": "Jiuyan Bridge & rives de la Jinjiang",
+              "time": "Soir",
+              "info": "Ponts illuminés, bars et terrasses au bord de la rivière. Pont Anshun juste à côté.",
+              "address": "九眼桥, 成都市锦江区",
+              "lat": 30.6436,
+              "lng": 104.0896
+            }
+          ],
+          "options": []
+        },
+        {
+          "key": "J11",
+          "date": "2027-03-17",
+          "title": "Excursion au Grand Bouddha de Leshan",
+          "summary": "TGV pour Leshan (~1h), Bouddha de 71 m taillé dans la falaise, descente par l'escalier en lacets, retour à Chengdu pour dîner dans le quartier de Yulin.",
+          "sleep": "Chengdu",
+          "color": "#b45309",
+          "stops": [
+            {
+              "order": 1,
+              "name": "TGV Chengdu → Leshan",
+              "time": "~8h",
+              "info": "Depuis Chengdu Est ou Sud, ~1h. Puis bus ou taxi jusqu'au site (~20 min). Un mercredi : moins de monde que le week-end.",
+              "address": "乐山站, 乐山市市中区",
+              "lat": 29.58,
+              "lng": 103.74
+            },
+            {
+              "order": 2,
+              "name": "Grand Bouddha de Leshan",
+              "time": "Matin → midi",
+              "info": "Entrée par la tête, puis l'escalier des Neuf Virages jusqu'aux pieds (file possible). Billet sur Trip.com la veille. Option : bateau sur la rivière pour voir le Bouddha en entier.",
+              "address": "乐山大佛景区",
+              "lat": 29.5447,
+              "lng": 103.7737
+            },
+            {
+              "order": 3,
+              "name": "Déjeuner à Leshan",
+              "time": "Midi",
+              "info": "Spécialités locales : poulet froid au poivre de Sichuan (bobo ji) et tofu de Xiba.",
+              "address": "乐山市市中区",
+              "lat": 29.5521,
+              "lng": 103.7656
+            },
+            {
+              "order": 4,
+              "name": "Dîner à Yulin",
+              "time": "Soir",
+              "info": "Retour en TGV vers 16-17h. Quartier de Yulin : petites gargotes, chuan chuan (brochettes dans le bouillon), bars.",
+              "address": "玉林路, 成都市武侯区",
+              "lat": 30.6336,
+              "lng": 104.0583
+            }
+          ],
+          "options": []
+        },
+        {
+          "key": "J12",
+          "date": "2027-03-18",
+          "title": "Dernière journée à Chengdu, train de nuit",
+          "summary": "Thé au People's Park, Wuhou et Jinli, Taikoo Li le soir, opéra du Sichuan en option. Bagages gardés à l'hôtel, puis train de nuit de 23h52 vers Kunming.",
+          "sleep": "Train de nuit",
+          "color": "#4338ca",
+          "stops": [
+            {
+              "order": 1,
+              "name": "People's Park & maison de thé Heming",
+              "time": "Matin",
+              "info": "Thé en terrasse au milieu des Chengdouais, curage d'oreilles pour les curieux, marché aux annonces matrimoniales. Gratuit.",
+              "address": "人民公园鹤鸣茶社, 成都市青羊区",
+              "lat": 30.6581,
+              "lng": 104.0592
+            },
+            {
+              "order": 2,
+              "name": "Temple Wuhou & rue Jinli",
+              "time": "Midi",
+              "info": "Temple des Trois Royaumes (payant), puis la rue Jinli juste à côté pour déjeuner de snacks.",
+              "address": "武侯祠, 成都市武侯区",
+              "lat": 30.6461,
+              "lng": 104.0478
+            },
+            {
+              "order": 3,
+              "name": "Taikoo Li, temple Daci & IFS",
+              "time": "Après-midi",
+              "info": "Quartier commerçant moderne autour d'un temple ancien. Le panda géant qui escalade la façade de l'IFS. Check-out tardif ou consigne à l'hôtel.",
+              "address": "成都远洋太古里, 成都市锦江区",
+              "lat": 30.6527,
+              "lng": 104.0836
+            },
+            {
+              "order": 4,
+              "name": "Train de nuit Chengdu → Kunming",
+              "time": "23h52 → 8h15",
+              "info": "~8h20. Prendre la couchette « soft sleeper » (compartiment de 4 avec porte). Vérifier la gare de départ sur le billet. Arriver 45 min avant : contrôle des passeports et des bagages.",
+              "address": "成都站",
+              "lat": 30.6969,
+              "lng": 104.0735
+            }
+          ],
+          "options": [
+            {
+              "order": 0,
+              "name": "Opéra du Sichuan (changement de masques)",
+              "time": "Option 20h",
+              "info": "Spectacle de ~1h30 (Shufeng Yayun, près de Kuanzhai) : changement de visage, ombres chinoises, marionnettes. Fini à temps pour le train.",
+              "address": "蜀风雅韵, 成都市青羊区",
+              "lat": 30.6628,
+              "lng": 104.0478
+            }
+          ]
+        },
+        {
+          "key": "J13",
+          "date": "2027-03-19",
+          "title": "Kunming → Dali, vieille ville et Trois Pagodes",
+          "summary": "Arrivée à Kunming à 8h15, TGV pour Dali (~2h), installation dans la vieille ville et premières balades.",
+          "sleep": "Dali",
+          "color": "#0369a1",
+          "stops": [
+            {
+              "order": 1,
+              "name": "TGV Kunming → Dali",
+              "time": "~9h → 11h",
+              "info": "Environ 2h, ¥80-145. Prendre une place côté droit pour voir les monts Cangshan. Ne pas rester à Kunming. Conseils Yunnan : https://truechinatravel.com/destinations/yunnan/yunnan-3-day-itinerary/",
+              "address": "昆明站",
+              "lat": 25.017,
+              "lng": 102.7208
+            },
+            {
+              "order": 2,
+              "name": "Vieille ville de Dali",
+              "time": "Midi",
+              "info": "Gare de Dali → vieille ville : taxi/DiDi ~20 min, ¥20-30. Loger dans ou juste à côté des remparts. Porte sud, Foreigner Street, cafés.",
+              "address": "大理古城",
+              "lat": 25.6947,
+              "lng": 100.163
+            },
+            {
+              "order": 3,
+              "name": "Trois Pagodes & temple Chongsheng",
+              "time": "Après-midi",
+              "info": "¥75 (pagodes + temple). Compter 2h-2h30. Lumière plus douce en fin de journée (le blog conseille aussi l'ouverture vers 8h).",
+              "address": "崇圣寺三塔, 大理市",
+              "lat": 25.7085,
+              "lng": 100.147
+            },
+            {
+              "order": 4,
+              "name": "Soirée dans la vieille ville",
+              "time": "Soir",
+              "info": "Remparts éclairés, rue Renmin, cuisine bai : poisson de l'Erhai, fromage de chèvre grillé (rubing).",
+              "address": "人民路, 大理古城",
+              "lat": 25.6935,
+              "lng": 100.1605
+            }
+          ],
+          "options": []
+        },
+        {
+          "key": "J14",
+          "date": "2027-03-20",
+          "title": "Tour du lac Erhai et Xizhou",
+          "summary": "Scooter électrique ou vélo le long du lac Erhai par la rive ouest, village bai de Xizhou, téléphérique de Cangshan en option.",
+          "sleep": "Dali",
+          "color": "#0891b2",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Location de scooter ou de vélo",
+              "time": "Matin",
+              "info": "Scooter électrique ¥50-80/jour, vélo ¥20-30/jour. Passeport demandé. Batterie externe pour le téléphone indispensable.",
+              "address": "大理古城",
+              "lat": 25.6947,
+              "lng": 100.163
+            },
+            {
+              "order": 2,
+              "name": "Corridor écologique de l'Erhai (rive ouest)",
+              "time": "Matin",
+              "info": "Piste le long de l'eau entre Longkan et Xizhou : champs, villages, vues sur les Cangshan. Plus calme tôt le matin.",
+              "address": "洱海生态廊道龙龛码头",
+              "lat": 25.7165,
+              "lng": 100.198
+            },
+            {
+              "order": 3,
+              "name": "Xizhou & maison Yan",
+              "time": "Midi",
+              "info": "Village bai le mieux conservé. Maison de la famille Yan (¥30). Goûter le xizhou baba (galette salée ou sucrée).",
+              "address": "喜洲古镇, 大理市",
+              "lat": 25.856,
+              "lng": 100.134
+            },
+            {
+              "order": 4,
+              "name": "Coucher de soleil sur l'Erhai",
+              "time": "Fin de journée",
+              "info": "Retour vers la vieille ville par la rive, arrêt sur un ponton pour le coucher du soleil derrière les montagnes.",
+              "address": "才村码头, 大理市",
+              "lat": 25.7,
+              "lng": 100.19
+            }
+          ],
+          "options": [
+            {
+              "order": 0,
+              "name": "Téléphérique de Cangshan",
+              "time": "Option matin",
+              "info": "¥280 aller-retour, ~20 min, de 2 200 à 3 900 m. Prévoir une veste.",
+              "address": "苍山索道, 大理市",
+              "lat": 25.7195,
+              "lng": 100.1315
+            },
+            {
+              "order": 0,
+              "name": "Shuanglang (rive est)",
+              "time": "Option",
+              "info": "Village de pêcheurs côté est, plus loin (~1h en scooter). Meilleur au lever du soleil.",
+              "address": "双廊古镇, 大理市",
+              "lat": 25.916,
+              "lng": 100.195
+            }
+          ]
+        },
+        {
+          "key": "J15",
+          "date": "2027-03-21",
+          "title": "Dali → Lijiang, vieille ville naxi",
+          "summary": "TGV pour Lijiang (~1h30), palais Mu, vue depuis la colline du Lion, Black Dragon Pool face au Dragon de Jade.",
+          "sleep": "Lijiang",
+          "color": "#7c3aed",
+          "stops": [
+            {
+              "order": 1,
+              "name": "TGV Dali → Lijiang",
+              "time": "Matin",
+              "info": "~1h30, ¥50-80. Gare de Lijiang → vieille ville : taxi/DiDi ~15 min, ¥15-25.",
+              "address": "丽江站",
+              "lat": 26.809,
+              "lng": 100.262
+            },
+            {
+              "order": 2,
+              "name": "Vieille ville de Lijiang (Dayan)",
+              "time": "Midi",
+              "info": "Canaux, ponts de pierre et maisons naxi. Taxe d'entretien de ¥80 parfois demandée (à certains sites). Se perdre dans les ruelles hors de la rue principale.",
+              "address": "丽江古城",
+              "lat": 26.8721,
+              "lng": 100.234
+            },
+            {
+              "order": 3,
+              "name": "Palais Mu",
+              "time": "Après-midi",
+              "info": "¥40, compter 1h30. Ancien palais des chefs naxi, adossé à la colline du Lion (tour Wangu : vue sur les toits).",
+              "address": "木府, 丽江古城",
+              "lat": 26.868,
+              "lng": 100.2335
+            },
+            {
+              "order": 4,
+              "name": "Black Dragon Pool",
+              "time": "Coucher de soleil",
+              "info": "Entrée gratuite (taxe de la vieille ville parfois contrôlée ici). La photo classique : le pont de marbre et le Dragon de Jade dans le reflet.",
+              "address": "黑龙潭公园, 丽江市",
+              "lat": 26.8834,
+              "lng": 100.234
+            }
+          ],
+          "options": [
+            {
+              "order": 0,
+              "name": "Concert de musique ancienne naxi",
+              "time": "Option soir",
+              "info": "¥120-160, ~1h30, salle de concert naxi rue Xinhua.",
+              "address": "纳西古乐会, 丽江古城",
+              "lat": 26.8735,
+              "lng": 100.2365
+            }
+          ]
+        },
+        {
+          "key": "J16",
+          "date": "2027-03-22",
+          "title": "Dragon de Jade, Baisha, train de nuit",
+          "summary": "Téléphérique du glacier jusqu'à 4 506 m, Blue Moon Valley, village de Baisha l'après-midi. Bagages gardés à l'hôtel, train de nuit de 23h pour Kunming.",
+          "sleep": "Train de nuit",
+          "color": "#4f46e5",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Montagne du Dragon de Jade : téléphérique du glacier",
+              "time": "Matin tôt",
+              "info": "Taxi/DiDi ~30 min, ¥40-60. Téléphérique Glacier Park de 3 300 à 4 506 m (~15 min), point de vue à 4 680 m : marcher lentement, bouteilles d'oxygène en vente sur place. Billet + créneau à réserver sur Trip.com, au moins 1-2 jours avant, ça part vite.",
+              "address": "玉龙雪山冰川公园索道",
+              "lat": 27.104,
+              "lng": 100.198
+            },
+            {
+              "order": 2,
+              "name": "Blue Moon Valley",
+              "time": "Midi",
+              "info": "Navette ¥20. Lacs turquoise en terrasses au pied de la montagne.",
+              "address": "蓝月谷, 玉龙雪山",
+              "lat": 27.115,
+              "lng": 100.24
+            },
+            {
+              "order": 3,
+              "name": "Village de Baisha",
+              "time": "Après-midi",
+              "info": "Ancien centre naxi, fresques murales des Ming, beaucoup plus calme que Lijiang. Sur le chemin du retour.",
+              "address": "白沙古镇, 丽江市",
+              "lat": 26.959,
+              "lng": 100.214
+            },
+            {
+              "order": 4,
+              "name": "Train de nuit Lijiang → Kunming",
+              "time": "23h00 → 7h23",
+              "info": "K9608 (horaire 2024). Couchette « soft sleeper ». La gare est à ~10 km de la vieille ville : taxi vers 22h. Arrivée à la gare principale de Kunming.",
+              "address": "丽江站",
+              "lat": 26.809,
+              "lng": 100.262
+            }
+          ],
+          "options": [
+            {
+              "order": 0,
+              "name": "Spectacle Impression Lijiang",
+              "time": "Option 9h, 11h ou 14h",
+              "info": "¥190, ~75 min, en plein air au pied de la montagne. À réserver sur Trip.com 1-2 jours avant.",
+              "address": "印象丽江, 玉龙雪山",
+              "lat": 27.0855,
+              "lng": 100.2295
+            },
+            {
+              "order": 0,
+              "name": "Shuhe",
+              "time": "Option soir",
+              "info": "Petite vieille ville au nord de Lijiang, plus tranquille pour le dîner.",
+              "address": "束河古镇, 丽江市",
+              "lat": 26.922,
+              "lng": 100.205
+            }
+          ]
+        },
+        {
+          "key": "J17",
+          "date": "2027-03-23",
+          "title": "TGV Kunming → Guangzhou, la ville illuminée",
+          "summary": "Changement de gare à Kunming, TGV de ~6h45 jusqu'à Guangzhou, Canton Tower et croisière de nuit sur la rivière des Perles.",
+          "sleep": "Guangzhou",
+          "color": "#be123c",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Transfert Kunming → Kunming Sud",
+              "time": "7h30 → 8h15",
+              "info": "Le train de nuit arrive à la gare principale, les TGV partent de Kunming Sud : navette ferroviaire de ~18 min ou métro. Petit-déjeuner à la gare.",
+              "address": "昆明南站",
+              "lat": 24.8836,
+              "lng": 102.8665
+            },
+            {
+              "order": 2,
+              "name": "TGV Kunming Sud → Guangzhou Sud",
+              "time": "~8h25 → 15h10",
+              "info": "~6h45 (ex. G2938 08:24 → 15:08 ou G410 09:13 → 15:54, grilles 2024). Peu de TGV rapides : réserver dès l'ouverture. Les trains D, plus lents (~8h), passent par Nanning.",
+              "address": "广州南站",
+              "lat": 22.989,
+              "lng": 113.269
+            },
+            {
+              "order": 3,
+              "name": "Hôtel dans le centre",
+              "time": "Fin d'après-midi",
+              "info": "Métro depuis Guangzhou Sud (~40 min). Loger vers Haizhu Square / Beijing Road ou Zhujiang New Town.",
+              "address": "北京路步行街, 广州市越秀区",
+              "lat": 23.1245,
+              "lng": 113.2683
+            },
+            {
+              "order": 4,
+              "name": "Canton Tower & croisière sur la rivière des Perles",
+              "time": "Soir",
+              "info": "Skyline illuminée de Zhujiang New Town, place Huacheng, puis croisière de nuit (~1h, départ du quai de Tianzi ou Dashatou).",
+              "address": "广州塔, 广州市海珠区",
+              "lat": 23.1065,
+              "lng": 113.3245
+            }
+          ],
+          "options": []
+        },
+        {
+          "key": "J18",
+          "date": "2027-03-24",
+          "title": "Guangzhou : dim sum, Liwan et Shamian",
+          "summary": "Dim sum le matin, académie de la famille Chen, ruelles et arcades de Liwan (Enning Road, Yongqingfang), île coloniale de Shamian.",
+          "sleep": "Guangzhou",
+          "color": "#c2410c",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Dim sum (yum cha)",
+              "time": "Matin",
+              "info": "Le petit-déjeuner cantonais par excellence. Adresses historiques : Panxi ou Taotaoju. Arriver tôt, ou c'est la queue.",
+              "address": "泮溪酒家, 广州市荔湾区",
+              "lat": 23.1235,
+              "lng": 113.24
+            },
+            {
+              "order": 2,
+              "name": "Académie de la famille Chen",
+              "time": "Matin",
+              "info": "Temple ancestral de 1894, sculptures sur bois, pierre et céramique. Métro Chen Clan Academy.",
+              "address": "陈家祠, 广州市荔湾区",
+              "lat": 23.1258,
+              "lng": 113.2449
+            },
+            {
+              "order": 3,
+              "name": "Enning Road & Yongqingfang",
+              "time": "Après-midi",
+              "info": "Arcades qilou, ateliers de cuivre, quartier ancien rénové. Desserts : double skin milk (lait caillé) chez Nanxin.",
+              "address": "永庆坊, 广州市荔湾区",
+              "lat": 23.118,
+              "lng": 113.243
+            },
+            {
+              "order": 4,
+              "name": "Île de Shamian",
+              "time": "Fin d'après-midi",
+              "info": "Ancienne concession franco-britannique : bâtiments coloniaux, grands arbres, au bord de la rivière. Très photogénique au coucher du soleil.",
+              "address": "沙面岛, 广州市荔湾区",
+              "lat": 23.107,
+              "lng": 113.243
+            }
+          ],
+          "options": []
+        },
+        {
+          "key": "J19",
+          "date": "2027-03-25",
+          "title": "Shenzhen : électronique, design et skyline",
+          "summary": "Train pour Shenzhen (~30 min), marché d'électronique de Huaqiangbei, OCT Loft, coucher de soleil sur la baie et skyline de Futian.",
+          "sleep": "Shenzhen",
+          "color": "#0f766e",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Train Guangzhou → Shenzhen",
+              "time": "Matin",
+              "info": "Guangzhou Sud → Shenzhen Nord ou Futian, ~30-40 min, trains toutes les quelques minutes. Loger vers Futian : pratique pour le TGV de Hong Kong demain.",
+              "address": "福田站, 深圳市福田区",
+              "lat": 22.539,
+              "lng": 114.056
+            },
+            {
+              "order": 2,
+              "name": "Huaqiangbei",
+              "time": "Fin de matinée",
+              "info": "Le plus grand marché d'électronique du monde : des immeubles entiers de composants, gadgets et téléphones.",
+              "address": "华强北, 深圳市福田区",
+              "lat": 22.545,
+              "lng": 114.087
+            },
+            {
+              "order": 3,
+              "name": "OCT Loft",
+              "time": "Après-midi",
+              "info": "Anciennes usines reconverties : galeries, librairies, cafés, design. Métro Qiaocheng North.",
+              "address": "华侨城创意文化园, 深圳市南山区",
+              "lat": 22.5395,
+              "lng": 113.987
+            },
+            {
+              "order": 4,
+              "name": "Shenzhen Bay Park",
+              "time": "Coucher de soleil",
+              "info": "Longue promenade au bord de la baie, vue sur Hong Kong en face.",
+              "address": "深圳湾公园, 深圳市南山区",
+              "lat": 22.5085,
+              "lng": 113.9535
+            },
+            {
+              "order": 5,
+              "name": "Skyline de Futian",
+              "time": "Soir",
+              "info": "Ping An Finance Centre (observatoire Free Sky, ~600 m) ou spectacle lumineux depuis le parc Lianhuashan.",
+              "address": "平安金融中心, 深圳市福田区",
+              "lat": 22.5335,
+              "lng": 114.055
+            }
+          ],
+          "options": []
+        }
+      ],
+      "legs": [
+        {
+          "day": "J9",
+          "optional": false,
+          "label": "Vol Taipei → Chengdu",
+          "mode": "plane",
+          "info": "EVA Air 14h20 → ~18h05 (à confirmer).",
+          "gmaps": "",
+          "path": [
+            [
+              25.0777,
+              121.2325
+            ],
+            [
+              30.3192,
+              104.445
+            ]
+          ]
+        },
+        {
+          "day": "J11",
+          "optional": false,
+          "label": "TGV Chengdu ↔ Leshan (aller-retour)",
+          "mode": "hsr",
+          "info": "~1h, trains fréquents depuis Chengdu Est ou Sud.",
+          "gmaps": "https://www.trip.com/trains/china/route/chengdu-to-leshan/",
+          "path": [
+            [
+              30.629,
+              104.1415
+            ],
+            [
+              30.05,
+              103.83
+            ],
+            [
+              29.58,
+              103.74
+            ]
+          ]
+        },
+        {
+          "day": "J12",
+          "optional": false,
+          "label": "Train de nuit Chengdu → Kunming",
+          "mode": "night",
+          "info": "23h52 → 8h15, ~8h20, couchette soft sleeper.",
+          "gmaps": "https://www.trip.com/trains/china/route/chengdu-to-kunming/",
+          "path": [
+            [
+              30.6969,
+              104.0735
+            ],
+            [
+              29.6,
+              103.48
+            ],
+            [
+              28.65,
+              102.6
+            ],
+            [
+              27.9,
+              102.26
+            ],
+            [
+              26.58,
+              101.72
+            ],
+            [
+              25.65,
+              102.15
+            ],
+            [
+              25.017,
+              102.7208
+            ]
+          ]
+        },
+        {
+          "day": "J13",
+          "optional": false,
+          "label": "TGV Kunming → Dali",
+          "mode": "hsr",
+          "info": "~2h, ¥80-145, côté droit pour les Cangshan.",
+          "gmaps": "https://www.trip.com/trains/china/route/kunming-to-dali/",
+          "path": [
+            [
+              25.017,
+              102.7208
+            ],
+            [
+              25.03,
+              101.53
+            ],
+            [
+              25.47,
+              100.56
+            ],
+            [
+              25.598,
+              100.245
+            ]
+          ]
+        },
+        {
+          "day": "J15",
+          "optional": false,
+          "label": "TGV Dali → Lijiang",
+          "mode": "hsr",
+          "info": "~1h30, ¥50-80.",
+          "gmaps": "https://www.trip.com/trains/china/route/dali-to-lijiang/",
+          "path": [
+            [
+              25.598,
+              100.245
+            ],
+            [
+              25.85,
+              100.25
+            ],
+            [
+              26.11,
+              100.1
+            ],
+            [
+              26.56,
+              100.2
+            ],
+            [
+              26.809,
+              100.262
+            ]
+          ]
+        },
+        {
+          "day": "J16",
+          "optional": false,
+          "label": "Train de nuit Lijiang → Kunming",
+          "mode": "night",
+          "info": "K9608, 23h00 → 7h23 (grille 2024), couchette soft sleeper.",
+          "gmaps": "https://www.trip.com/trains/china/route/lijiang-to-kunming/",
+          "path": [
+            [
+              26.809,
+              100.262
+            ],
+            [
+              26.56,
+              100.2
+            ],
+            [
+              25.598,
+              100.245
+            ],
+            [
+              25.47,
+              100.56
+            ],
+            [
+              25.03,
+              101.53
+            ],
+            [
+              25.017,
+              102.7208
+            ]
+          ]
+        },
+        {
+          "day": "J17",
+          "optional": false,
+          "label": "TGV Kunming Sud → Guangzhou Sud",
+          "mode": "hsr",
+          "info": "~6h45 via Guiyang et Guilin. Changement de gare à Kunming avant.",
+          "gmaps": "https://www.trip.com/trains/china/route/kunming-to-guangzhou/",
+          "path": [
+            [
+              25.017,
+              102.7208
+            ],
+            [
+              24.8836,
+              102.8665
+            ],
+            [
+              26.25,
+              105.93
+            ],
+            [
+              26.62,
+              106.67
+            ],
+            [
+              25.94,
+              108.52
+            ],
+            [
+              25.25,
+              110.2
+            ],
+            [
+              24.83,
+              110.45
+            ],
+            [
+              24.42,
+              111.55
+            ],
+            [
+              22.989,
+              113.269
+            ]
+          ]
+        },
+        {
+          "day": "J19",
+          "optional": false,
+          "label": "Train Guangzhou → Shenzhen",
+          "mode": "hsr",
+          "info": "~30-40 min, très fréquent.",
+          "gmaps": "https://www.trip.com/trains/china/route/guangzhou-to-shenzhen/",
+          "path": [
+            [
+              22.989,
+              113.269
+            ],
+            [
+              22.84,
+              113.67
+            ],
+            [
+              22.6095,
+              114.029
+            ],
+            [
+              22.539,
+              114.056
+            ]
+          ]
+        }
+      ],
+      "nights": [
+        [
+          "Chengdu",
+          3
+        ],
+        [
+          "Train de nuit",
+          1
+        ],
+        [
+          "Dali",
+          2
+        ],
+        [
+          "Lijiang",
+          1
+        ],
+        [
+          "Train de nuit",
+          1
+        ],
+        [
+          "Guangzhou",
+          2
+        ],
+        [
+          "Shenzhen",
+          1
+        ]
+      ],
+      "bookings": [
+        {
+          "id": "cn-apps",
+          "what": "Préparer la Chine : Alipay + carte bancaire, eSIM avec accès Google/WhatsApp, applis Trip.com et DiDi (via Alipay), cartes hors ligne (Apple Maps / Maps.me), batterie externe",
+          "when": "Avant le départ",
+          "where": "Alipay, Trip.com, fournisseur eSIM"
+        },
+        {
+          "id": "cn-hotel-ctu",
+          "what": "Hôtel Chengdu (Chunxi Road / Taikoo Li), nuits du 15, 16 et 17 + consigne ou check-out tardif le 18",
+          "when": "Dès que possible",
+          "where": "Trip.com / Booking"
+        },
+        {
+          "id": "cn-panda",
+          "what": "Base des pandas (mar. 16, ouverture 7h30), billet nominatif avec passeport",
+          "when": "Quelques jours avant",
+          "where": "Trip.com / mini-programme officiel"
+        },
+        {
+          "id": "cn-leshan",
+          "what": "TGV Chengdu ↔ Leshan aller-retour (mer. 17) + billet du Grand Bouddha",
+          "when": "Train : ouverture ~15 j avant (vers le 3 mars). Site : la veille",
+          "where": "Trip.com / 12306"
+        },
+        {
+          "id": "cn-night1",
+          "what": "Train de nuit Chengdu → Kunming, 23h52 (jeu. 18), soft sleeper",
+          "when": "Ouverture ~15 j avant (vers le 4 mars, on sera à Taïwan) : pré-réserver sur Trip.com",
+          "where": "Trip.com / 12306"
+        },
+        {
+          "id": "cn-dali-train",
+          "what": "TGV Kunming → Dali (ven. 19, ~9h)",
+          "when": "Ouverture ~15 j avant (vers le 5 mars)",
+          "where": "Trip.com / 12306"
+        },
+        {
+          "id": "cn-hotel-dali",
+          "what": "Hôtel dans la vieille ville de Dali, nuits du 19 et 20",
+          "when": "Tôt, surtout le samedi",
+          "where": "Trip.com / Booking"
+        },
+        {
+          "id": "cn-lijiang-train",
+          "what": "TGV Dali → Lijiang (dim. 21, matin)",
+          "when": "Ouverture ~15 j avant (vers le 7 mars)",
+          "where": "Trip.com / 12306"
+        },
+        {
+          "id": "cn-hotel-lijiang",
+          "what": "Hôtel dans la vieille ville de Lijiang, nuit du 21 + consigne le 22",
+          "when": "Tôt",
+          "where": "Trip.com / Booking"
+        },
+        {
+          "id": "cn-jade",
+          "what": "Montagne du Dragon de Jade : entrée + téléphérique du glacier (lun. 22), créneau du matin",
+          "when": "Au moins 1-2 jours avant, ça part vite (dès que la vente ouvre)",
+          "where": "Trip.com"
+        },
+        {
+          "id": "cn-impression",
+          "what": "Option : spectacle Impression Lijiang (lun. 22, ¥190)",
+          "when": "1-2 jours avant",
+          "where": "Trip.com"
+        },
+        {
+          "id": "cn-night2",
+          "what": "Train de nuit K9608 Lijiang → Kunming, 23h00 (lun. 22), soft sleeper",
+          "when": "Ouverture ~15 j avant (vers le 8 mars)",
+          "where": "Trip.com / 12306"
+        },
+        {
+          "id": "cn-gz-train",
+          "what": "TGV Kunming Sud → Guangzhou Sud (mar. 23, départ ~8h30-9h15)",
+          "when": "Dès l'ouverture (~9 mars), peu de trains rapides",
+          "where": "Trip.com / 12306"
+        },
+        {
+          "id": "cn-hotel-gz",
+          "what": "Hôtel Guangzhou, nuits du 23 et 24",
+          "when": "Quelques semaines avant",
+          "where": "Trip.com / Booking"
+        },
+        {
+          "id": "cn-hotel-sz",
+          "what": "Hôtel Shenzhen (Futian), nuit du 25",
+          "when": "Quelques semaines avant",
+          "where": "Trip.com / Booking"
+        },
+        {
+          "id": "cn-sz-train",
+          "what": "Train Guangzhou → Shenzhen (jeu. 25)",
+          "when": "Quelques jours avant",
+          "where": "Trip.com / 12306"
+        }
+      ]
     },
     {
       "id": "hk",
       "name": "Hong Kong",
       "flag": "🇭🇰",
-      "status": "soon",
+      "status": "planned",
       "from": "2027-03-26",
-      "to": "2027-03-29",
-      "summary": "Hong Kong / Shenzhen, puis vol retour EVA Air vers Paris."
+      "to": "2027-03-28",
+      "summary": "Kowloon, Victoria Peak, Sheung Wan, puis vol retour.",
+      "days": [
+        {
+          "key": "J20",
+          "date": "2027-03-26",
+          "title": "Arrivée à Hong Kong : Kowloon et Star Ferry",
+          "summary": "TGV de Futian à West Kowloon (~15-20 min), promenade de Tsim Sha Tsui, Star Ferry, marché de nuit de Temple Street.",
+          "sleep": "Hong Kong",
+          "color": "#b91c1c",
+          "stops": [
+            {
+              "order": 1,
+              "name": "TGV Shenzhen Futian → West Kowloon",
+              "time": "Matin",
+              "info": "~15-20 min. Contrôles chinois et hongkongais au même endroit à West Kowloon. Alternative : MTR via les postes frontières de Futian / Lok Ma Chau.",
+              "address": "西九龍站, 香港",
+              "lat": 22.304,
+              "lng": 114.166
+            },
+            {
+              "order": 2,
+              "name": "Tsim Sha Tsui & Avenue of Stars",
+              "time": "Après-midi",
+              "info": "Promenade face à l'île de Hong Kong, tour de l'horloge. Symphony of Lights à 20h.",
+              "address": "尖沙咀海濱長廊, 香港",
+              "lat": 22.2935,
+              "lng": 114.1725
+            },
+            {
+              "order": 3,
+              "name": "Star Ferry vers Central",
+              "time": "Fin d'après-midi",
+              "info": "La traversée la plus belle (et la moins chère) de Hong Kong, ~10 min. Carte Octopus ou paiement sans contact.",
+              "address": "天星小輪尖沙咀碼頭, 香港",
+              "lat": 22.2938,
+              "lng": 114.1686
+            },
+            {
+              "order": 4,
+              "name": "Temple Street & Mong Kok",
+              "time": "Soir",
+              "info": "Marché de nuit, dai pai dong (cuisine de rue), néons de Mong Kok.",
+              "address": "廟街夜市, 香港",
+              "lat": 22.306,
+              "lng": 114.17
+            }
+          ],
+          "options": []
+        },
+        {
+          "key": "J21",
+          "date": "2027-03-27",
+          "title": "Victoria Peak, Central et Sheung Wan",
+          "summary": "Le Peak tôt le matin, escalators de Mid-Levels, galeries et temple Man Mo à Sheung Wan, soirée à Soho.",
+          "sleep": "Hong Kong",
+          "color": "#db2777",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Victoria Peak",
+              "time": "Matin",
+              "info": "Peak Tram tôt (file énorme après 10h) ou bus 15 depuis Central. Boucle de Lugard Road (~1h, plate) : la plus belle vue sur la baie.",
+              "address": "山頂, 香港",
+              "lat": 22.271,
+              "lng": 114.15
+            },
+            {
+              "order": 2,
+              "name": "Escalators de Mid-Levels",
+              "time": "Midi",
+              "info": "Le plus long escalator couvert du monde, à travers Soho. Dim sum ou roast goose pour le déjeuner.",
+              "address": "中環至半山自動扶梯, 香港",
+              "lat": 22.282,
+              "lng": 114.155
+            },
+            {
+              "order": 3,
+              "name": "Sheung Wan : temple Man Mo & PMQ",
+              "time": "Après-midi",
+              "info": "Temple enfumé aux spirales d'encens, rue des antiquaires (Cat Street), PMQ (créateurs locaux).",
+              "address": "文武廟, 香港上環",
+              "lat": 22.2839,
+              "lng": 114.1503
+            },
+            {
+              "order": 4,
+              "name": "Soirée à Soho / Lan Kwai Fong",
+              "time": "Soir",
+              "info": "Bars et restos. Ou tram « Ding Ding » le long de l'île pour la dernière soirée.",
+              "address": "蘭桂坊, 香港",
+              "lat": 22.281,
+              "lng": 114.1555
+            }
+          ],
+          "options": [
+            {
+              "order": 0,
+              "name": "Randonnée Dragon's Back",
+              "time": "Option demi-journée",
+              "info": "Crête au-dessus de la mer, ~2h, finit à la plage de Big Wave Bay. Bus depuis Shau Kei Wan.",
+              "address": "龍脊, 香港",
+              "lat": 22.245,
+              "lng": 114.244
+            },
+            {
+              "order": 0,
+              "name": "Lantau : Grand Bouddha & Tai O",
+              "time": "Option journée",
+              "info": "Téléphérique Ngong Ping 360 et village de pêcheurs sur pilotis. Prend une journée entière.",
+              "address": "天壇大佛, 香港大嶼山",
+              "lat": 22.254,
+              "lng": 113.905
+            }
+          ]
+        },
+        {
+          "key": "J22",
+          "date": "2027-03-28",
+          "title": "Dernière matinée, vol retour",
+          "summary": "Dernier dim sum, balade, puis Airport Express. Vol EVA Air Hong Kong 19h → Paris le 29 mars.",
+          "color": "#64748b",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Dernier dim sum",
+              "time": "Matin",
+              "info": "Tim Ho Wan (dim sum étoilé bon marché) ou une maison de thé à l'ancienne. Puis dernière balade.",
+              "address": "添好運, 香港",
+              "lat": 22.2852,
+              "lng": 114.158
+            },
+            {
+              "order": 2,
+              "name": "Airport Express",
+              "time": "~16h",
+              "info": "Depuis Hong Kong Station ou Kowloon Station, 24 min. Y être 3h avant le vol.",
+              "address": "香港站, 香港",
+              "lat": 22.285,
+              "lng": 114.158
+            },
+            {
+              "order": 3,
+              "name": "Vol Hong Kong → Paris",
+              "time": "19h",
+              "info": "EVA Air. Arrivée le lundi de Pâques 29 mars.",
+              "address": "香港國際機場",
+              "lat": 22.308,
+              "lng": 113.9185
+            }
+          ],
+          "options": []
+        }
+      ],
+      "legs": [
+        {
+          "day": "J20",
+          "optional": false,
+          "label": "TGV Shenzhen Futian → Hong Kong West Kowloon",
+          "mode": "hsr",
+          "info": "~15-20 min, contrôles à l'arrivée.",
+          "gmaps": "https://www.trip.com/trains/china/route/shenzhen-to-hong-kong/",
+          "path": [
+            [
+              22.539,
+              114.056
+            ],
+            [
+              22.43,
+              114.1
+            ],
+            [
+              22.304,
+              114.166
+            ]
+          ]
+        },
+        {
+          "day": "J22",
+          "optional": false,
+          "label": "Airport Express Hong Kong → aéroport",
+          "mode": "train",
+          "info": "24 min, toutes les 10 min.",
+          "gmaps": "https://www.google.com/maps/dir/?api=1&origin=Hong+Kong+Station&destination=Hong+Kong+International+Airport&travelmode=transit",
+          "path": [
+            [
+              22.285,
+              114.158
+            ],
+            [
+              22.3045,
+              114.1615
+            ],
+            [
+              22.3585,
+              114.108
+            ],
+            [
+              22.32,
+              114.0
+            ],
+            [
+              22.308,
+              113.9185
+            ]
+          ]
+        }
+      ],
+      "nights": [
+        [
+          "Hong Kong",
+          2
+        ]
+      ],
+      "bookings": [
+        {
+          "id": "hk-train",
+          "what": "TGV Shenzhen Futian → Hong Kong West Kowloon (ven. 26)",
+          "when": "Quelques jours avant",
+          "where": "Trip.com / 12306"
+        },
+        {
+          "id": "hk-hotel",
+          "what": "Hôtel à Hong Kong (Kowloon ou Sheung Wan), nuits du 26 et 27",
+          "when": "Dès que possible, c'est cher",
+          "where": "Booking / hôtel"
+        },
+        {
+          "id": "hk-flight",
+          "what": "Vol retour Hong Kong → Paris, EVA Air (dim. 28, 19h)",
+          "when": "Vérifier qu'il est bien réservé avec l'aller",
+          "where": "EVA Air"
+        }
+      ]
     }
   ]
 };

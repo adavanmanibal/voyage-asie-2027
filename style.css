@@ -8,6 +8,8 @@
   --hsr: #b91c1c;
   --bus: #0e7490;
   --train: #a16207;
+  --night: #4338ca;
+  --plane: #64748b;
   --radius: 16px;
   --display: "Fraunces", Georgia, serif;
   --body: "Inter", system-ui, -apple-system, sans-serif;
@@ -88,6 +90,11 @@ button.ghost:hover { background: var(--paper-2); }
   color: #fff; min-width: 0; cursor: pointer; transition: filter .2s;
 }
 .night:hover { filter: brightness(1.08); }
+.night + .night { border-left: 1px solid #fff4; }
+.nights-row + .nights-row { margin-top: 12px; }
+.nights-label { font: 600 13px var(--body); margin: 0 0 6px; }
+.nights-label span { font-weight: 400; color: var(--ink-2); margin-left: 4px; }
+@media (max-width: 560px) { .night { padding: 0 6px; } .night b { font-size: 11px; } }
 .night b { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .night span { font-size: 12px; opacity: .85; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }

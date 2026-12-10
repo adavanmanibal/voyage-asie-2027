@@ -16,7 +16,10 @@
     hsr: { label: "TGV", icon: "🚄", color: getCss("--hsr") },
     bus: { label: "Bus", icon: "🚌", color: getCss("--bus") },
     train: { label: "Train", icon: "🚂", color: getCss("--train") },
+    night: { label: "Train de nuit", icon: "🌙", color: getCss("--night") },
+    plane: { label: "Avion", icon: "✈️", color: getCss("--plane") },
   };
+  const legLink = (g, text) => g.gmaps ? `<a href="${g.gmaps}" target="_blank" rel="noopener">${text}</a>` : "";
   function getCss(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
   const gmapsPlace = (s) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(s.address || s.name);
 
@@ -111,7 +114,7 @@
       color: mode.color, weight: 4, opacity: g.optional ? 0.45 : 0.85, dashArray: g.mode === "hsr" ? null : "8 8", lineCap: "round",
     }).bindPopup(`<div class="pop"><div class="pop-day">${mode.icon} ${mode.label}${g.optional ? " · option" : ""}</div>
         <div class="pop-name">${esc(g.label)}</div><p class="pop-info">${esc(g.info)}<br><em>Tracé indicatif.</em></p>
-        <a href="${g.gmaps}" target="_blank" rel="noopener">Itinéraire réel ↗</a></div>`).addTo(map);
+        ${legLink(g, "Itinéraire réel ↗")}</div>`).addTo(map);
     const lay = dayLayers[g.day];
     if (lay) { lay.lines.push(line); g.path.forEach((p) => lay.bounds.extend(p)); }
     g.path.forEach((p) => allBounds.extend(p));
@@ -128,17 +131,28 @@
   tw.days.forEach((d) => { if (d.sleep && d.stops.length && !nightColors[d.sleep]) nightColors[d.sleep] = d.color; });
   const totalNights = tw.nights.reduce((a, n) => a + n[1], 0);
   const nightDays = tw.days.filter((d) => d.sleep);
+  // Une ligne par pays, sinon les segments d'une nuit deviennent illisibles.
   let dayCursor = 0;
-  tw.nights.forEach(([place, n]) => {
-    const firstDay = nightDays[dayCursor];
-    const seg = el("div", "night", `<b>${esc(place)}</b><span>${n} nuit${n > 1 ? "s" : ""}</span>`);
-    seg.style.flex = n;
-    seg.style.background = nightColors[place] || "#64748b";
-    seg.title = place + " · " + n + " nuit(s)";
-    const key = firstDay && firstDay.key;
-    seg.addEventListener("click", () => key && setActive(key, true));
-    $("#nights").appendChild(seg);
-    dayCursor += n;
+  planned.forEach((c) => {
+    const cNights = c.nights || [];
+    if (!cNights.length) return;
+    const total = cNights.reduce((a, n) => a + n[1], 0);
+    const row = el("div", "nights-row", `<div class="nights-label">${esc(c.flag || "")} ${esc(c.name)} <span>${total} nuit${total > 1 ? "s" : ""}</span></div>`);
+    const bar = el("div", "nights");
+    cNights.forEach(([place, n]) => {
+      const firstDay = nightDays[dayCursor];
+      const label = place === "Train de nuit" ? "🌙 Train" : place;
+      const seg = el("div", "night", `<b>${esc(label)}</b><span>${n} nuit${n > 1 ? "s" : ""}</span>`);
+      seg.style.flex = n;
+      seg.style.background = nightColors[place] || "#64748b";
+      seg.title = place + " · " + n + " nuit(s)";
+      const key = firstDay && firstDay.key;
+      seg.addEventListener("click", () => key && setActive(key, true));
+      bar.appendChild(seg);
+      dayCursor += n;
+    });
+    row.appendChild(bar);
+    $("#nights").appendChild(row);
   });
   const nStops = tw.days.reduce((a, d) => a + d.stops.length, 0);
   const nLegs = tw.legs.filter((g) => !g.optional).length;
@@ -167,7 +181,7 @@
     const legs = tw.legs.filter((g) => g.day === d.key).map((g) => `
       <div class="leg${g.optional ? " optional" : ""}"><div class="leg-ico">${MODES[g.mode].icon}</div>
         <div><b>${esc(g.label)}${g.optional ? " (option)" : ""}</b><span>${esc(g.info)}</span><br>
-        <a href="${g.gmaps}" target="_blank" rel="noopener">Itinéraire et horaires ↗</a></div></div>`).join("");
+        ${legLink(g, "Itinéraire et horaires ↗")}</div></div>`).join("");
     const opts = (d.options || []).length ? `<div class="options"><h4>En option</h4><ul class="stops" style="display:block">${d.options.map((s) => `
       <li class="stop" data-lat="${s.lat}" data-lng="${s.lng}"><div class="stop-num opt">+</div>
         <div><span class="stop-name">${esc(s.name)}</span><span class="stop-time">${esc(s.time)}</span>
@@ -175,7 +189,7 @@
     li.innerHTML = `${badge}
       <div class="card">
         <div class="card-top"><span class="date">${esc(d.key)} · ${fmt(d.date, { weekday: "long", day: "numeric", month: "long" })}</span>
-          ${d.sleep ? `<span class="sleep">🛏 ${esc(d.sleep)}</span>` : `<span class="sleep">✈️ En route</span>`}</div>
+          ${d.sleep ? `<span class="sleep">${d.sleep === "Train de nuit" ? "🌙" : "🛏"} ${esc(d.sleep)}</span>` : `<span class="sleep">✈️ En route</span>`}</div>
         <h3>${esc(d.title)}</h3>
         <p class="sum">${esc(d.summary)}</p>
         ${d.stops.length ? `<span class="expand-hint">${d.stops.length} étapes · voir le détail</span>` : ""}
@@ -238,7 +252,9 @@
   });
 
   // ---------- Next countries ----------
-  T.countries.filter((c) => c.status === "soon").forEach((c) => {
+  const soon = T.countries.filter((c) => c.status === "soon");
+  if (!soon.length) $("#next-block").hidden = true;
+  soon.forEach((c) => {
     $("#next").appendChild(el("div", "next-card", `<h3>${esc(c.name)}</h3>
       <div class="when">${fmt(c.from, { day: "numeric", month: "long" })} → ${fmt(c.to, { day: "numeric", month: "long" })}</div>
       <p>${esc(c.summary || "")}</p><span class="tag">à venir</span>`));

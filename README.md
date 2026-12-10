@@ -11,14 +11,12 @@ Site statique (HTML/CSS/JS + Leaflet) qui présente le voyage jour par jour : ca
 
 ## Modifier les dates
 
-Dans `trip.js`, changer `date` sur chaque jour (`J0` à `J8`) ainsi que `departure`, `returnDate`, et `from` / `to` des pays.
+Dans `trip.js`, changer `date` sur chaque jour (`J0` à `J22`) ainsi que `departure`, `returnDate`, et `from` / `to` des pays.
 
-## Ajouter la Chine
+## Pays
 
-Dans `trip.js`, le pays `cn` est déjà présent avec `status: "soon"`. Pour l'activer :
-
-1. Passer `status` à `"planned"`.
-2. Ajouter `days`, `legs`, `nights` et `bookings` sur le modèle de Taïwan (`tw`).
+Taïwan (`tw`), Chine (`cn`) et Hong Kong (`hk`) sont tous en `status: "planned"`. Un pays en `"soon"` s'affiche dans « La suite du voyage ».
+Modes de trajet : `hsr` (TGV), `train`, `night` (train de nuit), `bus`, `plane`. Pour une nuit en train, mettre `"sleep": "Train de nuit"`.
 
 ## Mise en ligne
 
