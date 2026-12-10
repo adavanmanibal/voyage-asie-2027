@@ -158,9 +158,9 @@ window.TRIP = {
         {
           "key": "J3",
           "date": "2027-03-09",
-          "title": "TGV pour Tainan, premier soir dans la vieille capitale",
-          "summary": "Grosse valise laissée à l'hôtel de Taipei, TGV vers 12h30, Tainan à 15h. Hayashi et temple de Confucius, marché de nuit de Dadong (ouvert le mardi), Shennong Street aux lanternes.",
-          "sleep": "Tainan",
+          "title": "TGV pour Kaohsiung, pagodes et marché de nuit",
+          "summary": "Grosse valise laissée à l'hôtel de Taipei, TGV vers 12h30 jusqu'à Zuoying (Kaohsiung). Les pagodes du Dragon et du Tigre juste à côté de la gare, Dôme de lumière, marché de nuit de Ruifeng.",
+          "sleep": "Kaohsiung",
           "color": "#b91c1c",
           "stops": [
             {
@@ -174,108 +174,107 @@ window.TRIP = {
             },
             {
               "order": 2,
-              "name": "TGV Taipei → Tainan",
+              "name": "TGV Taipei → Zuoying (Kaohsiung)",
               "time": "~12h30",
-              "info": "Environ 1h45 de TGV, puis train navette Shalun de la gare HSR de Tainan à la gare du centre (~25 min). Réduction « early bird » (jusqu'à -35 %) en réservant tôt sur l'appli T Express.",
-              "address": "高鐵台南站, 台南市歸仁區",
-              "lat": 22.92464,
-              "lng": 120.28566
+              "info": "~1h35 en train direct. Réduction « early bird » (jusqu'à -35 %) en réservant tôt sur l'appli T Express. La gare HSR de Zuoying est reliée au MRT (station Zuoying).",
+              "address": "高鐵左營站, 高雄市左營區",
+              "lat": 22.6871,
+              "lng": 120.3076
             },
             {
               "order": 3,
-              "name": "Hôtel dans West Central District",
-              "time": "~15h",
-              "info": "Le meilleur quartier pour loger : centre ancien, tout à ~20 min à pied. Peu d'hôtels et plus chers qu'ailleurs en Asie, donc réserver tôt. Idées : Provintia Hotel (déco mid-century), Loku. Tainan (quartier animé), The Retro Tai-Pan (style japonais minimaliste), Laile (maison traditionnelle). Vérifier qu'il y a une fenêtre.",
-              "address": "台南市中西區",
-              "lat": 22.9935,
+              "name": "Lotus Pond, pagodes du Dragon et du Tigre",
+              "time": "~14h30",
+              "info": "À ~15 min à pied ou en taxi de la gare de Zuoying : on y passe en arrivant. On entre par la gueule du dragon et on ressort par celle du tigre.",
+              "address": "蓮池潭龍虎塔, 高雄市左營區",
+              "lat": 22.6812,
+              "lng": 120.2948
+            },
+            {
+              "order": 4,
+              "name": "Hôtel vers la Love River / Yancheng",
+              "time": "Fin d'après-midi",
+              "info": "Quartier central, proche de Pier-2, du ferry de Cijin et du MRT. Depuis Zuoying : MRT ligne rouge (~20 min).",
+              "address": "愛河, 高雄市前金區",
+              "lat": 22.6255,
+              "lng": 120.288
+            },
+            {
+              "order": 5,
+              "name": "Dôme de lumière (MRT Formosa Boulevard)",
+              "time": "Début de soirée",
+              "info": "Plafond de verre géant dans la station de métro, gratuit, sur le chemin du dîner.",
+              "address": "美麗島站, 高雄市新興區",
+              "lat": 22.6315,
+              "lng": 120.302
+            },
+            {
+              "order": 6,
+              "name": "Marché de nuit de Ruifeng",
+              "time": "Dîner",
+              "info": "Le marché préféré des locaux, ouvert le mardi (fermé lundi et mercredi, à revérifier). Sinon Liuhe, ouvert tous les soirs mais plus touristique. MRT Kaohsiung Arena.",
+              "address": "瑞豐夜市, 高雄市鼓山區",
+              "lat": 22.666,
+              "lng": 120.2995
+            }
+          ],
+          "options": []
+        },
+        {
+          "key": "J4",
+          "date": "2027-03-10",
+          "title": "Petit-déj express à Tainan, puis Kaohsiung",
+          "sleep": "Kaohsiung",
+          "color": "#0369a1",
+          "summary": "Train tôt pour Tainan (~40 min) : soupe de bœuf, temple de Confucius et Hayashi, retour à Kaohsiung vers midi. Pier-2, ferry pour Cijin et coucher de soleil sur la mer, dîner au port.",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Train Kaohsiung → Tainan",
+              "time": "~7h",
+              "info": "TRA depuis la gare de Kaohsiung (~40 min-1h), sans réservation, carte EasyCard acceptée.",
+              "address": "高雄車站, 高雄市三民區",
+              "lat": 22.6394,
+              "lng": 120.3025
+            },
+            {
+              "order": 2,
+              "name": "Soupe de bœuf à Tainan",
+              "time": "~8h",
+              "info": "LE petit-déjeuner de Tainan : bœuf cru découpé à la commande et ébouillanté au bouillon. A-Cun (阿村) ouvre avant l'aube. Ensuite, pour grignoter : riz au porc braisé, pain-cercueil, tofu pudding.",
+              "address": "阿村第二代牛肉湯, 台南市中西區",
+              "lat": 22.9878,
               "lng": 120.1985
+            },
+            {
+              "order": 3,
+              "name": "Temple de Confucius & rue Fuzhong",
+              "time": "~9h30",
+              "info": "Construit en 1666, le plus ancien de Taïwan, entrée du site principal gratuite. La rue Fuzhong en face pour un dernier snack.",
+              "address": "臺南孔子廟, 台南市中西區",
+              "lat": 22.99053,
+              "lng": 120.20404
             },
             {
               "order": 4,
               "name": "Hayashi Department Store",
-              "time": "Après-midi",
-              "info": "Grand magasin de 1932 restauré, design taïwanais et terrasse sur le toit, à 2 min du musée.",
+              "time": "~11h",
+              "info": "Grand magasin de 1932 restauré (ouvre vers 11h), design taïwanais et terrasse sur le toit. Puis train de retour vers Kaohsiung.",
               "address": "林百貨, 台南市中西區",
               "lat": 22.99179,
               "lng": 120.20252
             },
             {
               "order": 5,
-              "name": "Temple de Confucius",
-              "time": "Fin d'après-midi",
-              "info": "Construit en 1666, le plus ancien de Taïwan. Complexe rouge compact, entrée du site principal gratuite. La rue Fuzhong juste en face pour un premier snack.",
-              "address": "臺南孔子廟, 台南市中西區",
-              "lat": 22.99053,
-              "lng": 120.20404
-            },
-            {
-              "order": 6,
-              "name": "Marché de nuit de Dadong",
-              "time": "Dîner",
-              "info": "Ouvert lundi, mardi et vendredi seulement, donc c'est ce soir. À l'est du centre (taxi/Uber ~10 min). Okonomiyaki, poulet frit taïwanais, boules de patate douce frites.",
-              "address": "大東夜市, 台南市東區林森路一段",
-              "lat": 22.9825,
-              "lng": 120.2265
-            },
-            {
-              "order": 7,
-              "name": "Shennong Street & Den of Thieves",
-              "time": "Soirée",
-              "info": "Rue de l'époque Qing où accostaient les marchands, plus belle la nuit avec les lanternes allumées. Juste à côté, Den of Thieves : bar minuscule caché à l'étage du marché Shuixian. Menu en mandarin, minimum NT$400/pers., cocktail ~NT$380 (essayer gin-pistache).",
-              "address": "神農街, 台南市中西區",
-              "lat": 22.99757,
-              "lng": 120.19655
-            }
-          ],
-          "options": [
-            {
-              "order": 2,
-              "name": "Anping Tree House",
-              "time": "Option fin d'après-midi",
-              "info": "Si on arrive tôt : l'entrepôt envahi par les banyans (ouvert jusqu'à 17h, NT$70) puis le fort d'Anping. Uber ~20 min depuis le centre.",
-              "address": "安平樹屋, 台南市安平區",
-              "lat": 23.00385,
-              "lng": 120.1598
-            }
-          ]
-        },
-        {
-          "key": "J4",
-          "date": "2027-03-10",
-          "title": "Journée à Kaohsiung",
-          "sleep": "Tainan",
-          "color": "#0369a1",
-          "summary": "Train pour Kaohsiung (~40 min) : pagodes du Dragon et du Tigre, street art de Pier-2, ferry pour Cijin et coucher de soleil sur la mer, dîner au port, retour à Tainan le soir.",
-          "stops": [
-            {
-              "order": 1,
-              "name": "Petit-déj à Tainan + train",
-              "time": "~8h30",
-              "info": "Soupe de bœuf (ou Peko Peko) puis train TRA de la gare de Tainan. Descendre à Xinzuoying (~40 min) pour le Lotus Pond. Pas de réservation nécessaire, carte EasyCard acceptée.",
-              "address": "台南車站, 台南市東區",
-              "lat": 22.9971,
-              "lng": 120.2127
-            },
-            {
-              "order": 2,
-              "name": "Lotus Pond, pagodes du Dragon et du Tigre",
-              "time": "Matin",
-              "info": "On entre par la gueule du dragon et on ressort par celle du tigre. Temples tout autour du lac. À ~15 min à pied ou en taxi de la gare de Xinzuoying.",
-              "address": "蓮池潭龍虎塔, 高雄市左營區",
-              "lat": 22.6812,
-              "lng": 120.2948
-            },
-            {
-              "order": 3,
               "name": "Pier-2 Art Center",
-              "time": "Midi",
-              "info": "Anciens entrepôts portuaires : street art, expos, boutiques de créateurs, déjeuner dans le coin. MRT jusqu'à Yanchengpu. Location de vélos le long des quais.",
+              "time": "Début d'après-midi",
+              "info": "Anciens entrepôts portuaires : street art, expos, boutiques de créateurs. MRT Yanchengpu ou tram léger. Location de vélos le long des quais.",
               "address": "駁二藝術特區, 高雄市鹽埕區",
               "lat": 22.62,
               "lng": 120.2815
             },
             {
-              "order": 4,
+              "order": 6,
               "name": "Ferry pour Cijin",
               "time": "Après-midi",
               "info": "Ferry depuis l'embarcadère de Gushan (~5-10 min, carte EasyCard). Sur l'île : rue des fruits de mer, phare, fort et plage de sable noir.",
@@ -284,7 +283,7 @@ window.TRIP = {
               "lng": 120.26967
             },
             {
-              "order": 5,
+              "order": 7,
               "name": "Coucher de soleil à Cijin",
               "time": "Coucher de soleil",
               "info": "Vue sur le port et la skyline depuis la plage ou le phare. Le meilleur moment de Kaohsiung.",
@@ -293,10 +292,10 @@ window.TRIP = {
               "lng": 120.2668
             },
             {
-              "order": 6,
-              "name": "Dîner : port ou marché de nuit de Liuhe",
+              "order": 8,
+              "name": "Dîner au port ou marché de Liuhe",
               "time": "Soir",
-              "info": "Retour en ferry, bars et restos le long du port et de la Love River, ou marché de nuit de Liuhe (MRT Formosa Boulevard). Train de retour vers Tainan depuis la gare de Kaohsiung (~40 min-1h), il y en a jusque tard.",
+              "info": "Retour en ferry, bars et restos le long du port et de la Love River, ou marché de nuit de Liuhe (MRT Formosa Boulevard).",
               "address": "六合夜市, 高雄市新興區",
               "lat": 22.6326,
               "lng": 120.2995
@@ -306,8 +305,8 @@ window.TRIP = {
             {
               "order": 0,
               "name": "Fo Guang Shan (monastère)",
-              "time": "Option à la place de Lotus Pond",
-              "info": "Immense monastère bouddhiste et Bouddha géant, à ~40 min de bus de la gare HSR de Zuoying. Ça prend une demi-journée : à faire seulement si on préfère ça au Lotus Pond et à Pier-2.",
+              "time": "Option à la place de Tainan",
+              "info": "Immense monastère bouddhiste et Bouddha géant, à ~40 min de bus de la gare HSR de Zuoying. Une demi-journée : seulement si on préfère ça au passage à Tainan.",
               "address": "佛光山, 高雄市大樹區",
               "lat": 22.7559,
               "lng": 120.4427
@@ -318,18 +317,18 @@ window.TRIP = {
           "key": "J5",
           "date": "2027-03-11",
           "title": "Petit train forestier jusqu'à Alishan",
-          "summary": "Train pour Chiayi tôt le matin, puis le train forestier d'Alishan (n°5, 10h) : 5 h de montée en lacets avec 1 h d'arrêt à Fenqihu pour le fameux bento. Arrivée à 2 200 m vers 15h.",
+          "summary": "Train pour Chiayi tôt le matin depuis Kaohsiung, puis le train forestier d'Alishan (n°5, 10h) : 5 h de montée en lacets avec 1 h d'arrêt à Fenqihu pour le fameux bento. Arrivée à 2 200 m vers 15h.",
           "sleep": "Alishan",
           "color": "#15803d",
           "stops": [
             {
               "order": 1,
-              "name": "Train Tainan → Chiayi",
-              "time": "~8h",
-              "info": "Soupe de bœuf à 7h pour finir Tainan, puis train classique TRA depuis la gare de Tainan (Tze-Chiang ~1h, réservable sur l'appli Taiwan Railway). Il arrive directement à la gare de Chiayi d'où part le petit train forestier : pas besoin du TGV. Viser 9h à Chiayi.",
-              "address": "台南車站, 台南市東區",
-              "lat": 22.9971,
-              "lng": 120.2127
+              "name": "Train Kaohsiung → Chiayi",
+              "time": "~7h30",
+              "info": "Train classique TRA Tze-Chiang depuis la gare de Kaohsiung (~1h20-1h30, réservable sur l'appli Taiwan Railway). Il arrive directement à la gare de Chiayi d'où part le petit train forestier. Viser 9h-9h15 à Chiayi. Plus rapide mais avec un changement : TGV Zuoying → Chiayi (~30 min) puis navette 7211 (~20 min).",
+              "address": "高雄車站, 高雄市三民區",
+              "lat": 22.6394,
+              "lng": 120.3025
             },
             {
               "order": 2,
@@ -643,10 +642,10 @@ window.TRIP = {
         {
           "day": "J3",
           "optional": false,
-          "label": "TGV Taipei → Tainan + navette Shalun",
+          "label": "TGV Taipei → Zuoying (Kaohsiung)",
           "mode": "hsr",
-          "info": "TGV ~1h45, puis train Shalun jusqu'à la gare de Tainan (~25 min).",
-          "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8C%97%E8%BB%8A%E7%AB%99&destination=%E5%8F%B0%E5%8D%97%E8%BB%8A%E7%AB%99&travelmode=transit",
+          "info": "TGV ~1h35, puis MRT ligne rouge vers le centre.",
+          "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8C%97%E8%BB%8A%E7%AB%99&destination=%E9%AB%98%E9%90%B5%E5%B7%A6%E7%87%9F%E7%AB%99&travelmode=transit",
           "path": [
             [
               25.0478,
@@ -685,49 +684,61 @@ window.TRIP = {
               120.2856
             ],
             [
-              22.9971,
-              120.2127
+              22.6871,
+              120.3076
             ]
           ]
         },
         {
           "day": "J4",
           "optional": false,
-          "label": "Train TRA Tainan ↔ Kaohsiung (aller-retour)",
+          "label": "Train TRA Kaohsiung ↔ Tainan (aller-retour)",
           "mode": "train",
-          "info": "~40 min, trains fréquents, sans réservation.",
-          "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E8%BB%8A%E7%AB%99&destination=%E9%AB%98%E9%9B%84%E8%BB%8A%E7%AB%99&travelmode=transit",
+          "info": "~40 min-1h, trains fréquents, sans réservation.",
+          "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E8%BB%8A%E7%AB%99&destination=%E5%8F%B0%E5%8D%97%E8%BB%8A%E7%AB%99&travelmode=transit",
           "path": [
             [
-              22.9971,
-              120.2127
-            ],
-            [
-              22.9,
-              120.24
-            ],
-            [
-              22.8,
-              120.27
+              22.6394,
+              120.3025
             ],
             [
               22.6871,
               120.3076
             ],
             [
-              22.6394,
-              120.3025
+              22.8,
+              120.27
+            ],
+            [
+              22.9,
+              120.24
+            ],
+            [
+              22.9971,
+              120.2127
             ]
           ]
         },
         {
           "day": "J5",
           "optional": false,
-          "label": "Train TRA Tainan → Chiayi",
+          "label": "Train TRA Kaohsiung → Chiayi",
           "mode": "train",
-          "info": "Tze-Chiang ~1h. Partir vers 8h.",
-          "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E8%BB%8A%E7%AB%99&destination=%E5%98%89%E7%BE%A9%E8%BB%8A%E7%AB%99&travelmode=transit",
+          "info": "Tze-Chiang ~1h20-1h30. Partir vers 7h30.",
+          "gmaps": "https://www.google.com/maps/dir/?api=1&origin=%E9%AB%98%E9%9B%84%E8%BB%8A%E7%AB%99&destination=%E5%98%89%E7%BE%A9%E8%BB%8A%E7%AB%99&travelmode=transit",
           "path": [
+            [
+              22.6394,
+              120.3025
+            ],
+            [
+              22.6871,
+              120.3076
+            ],
+            [
+              22.8,
+              120.27
+            ],
             [
               22.9971,
               120.2127
@@ -889,7 +900,7 @@ window.TRIP = {
           2
         ],
         [
-          "Tainan",
+          "Kaohsiung",
           2
         ],
         [
@@ -928,9 +939,9 @@ window.TRIP = {
           "where": "Booking / hôtel"
         },
         {
-          "id": "tainan-hotel",
-          "what": "Hôtel à Tainan (West Central District), nuits du 9 et 10",
-          "when": "Tôt, peu de choix",
+          "id": "kaohsiung-hotel",
+          "what": "Hôtel à Kaohsiung (Love River / Yancheng), nuits du 9 et 10",
+          "when": "Dès que possible",
           "where": "Booking"
         },
         {
@@ -941,13 +952,13 @@ window.TRIP = {
         },
         {
           "id": "hsr1",
-          "what": "TGV Taipei → Tainan (mar. 9 mars, ~12h30)",
+          "what": "TGV Taipei → Zuoying, Kaohsiung (mar. 9 mars, ~12h30)",
           "when": "Ouverture ~28 jours avant, tarifs early bird",
           "where": "thsrc.com.tw / appli T Express"
         },
         {
           "id": "tra",
-          "what": "Train TRA Tainan → Chiayi (jeu. 11, ~8h)",
+          "what": "Train TRA Kaohsiung → Chiayi (jeu. 11, ~7h30)",
           "when": "Quelques jours avant",
           "where": "Appli Taiwan Railway"
         },
