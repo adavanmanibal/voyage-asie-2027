@@ -44,6 +44,15 @@ window.TRIP = {
             },
             {
               "order": 2,
+              "name": "Via Hotel Taipei Station (réservé)",
+              "time": "~9h",
+              "info": "Déposer les valises (check-in tôt demandé). No. 60, Section 1, Chongqing South Road, Zhongzheng. Tél. +886 2 2314 2121. À 5 min à pied de Taipei Main Station.",
+              "address": "台北市中正區重慶南路一段60號",
+              "lat": 25.0441,
+              "lng": 121.5124
+            },
+            {
+              "order": 3,
               "name": "Dadaocheng & Dihua Street",
               "time": "Matin",
               "info": "Vieux quartier marchand : herboristeries, fruits secs, maisons de thé. MRT Beimen ou Daqiaotou.",
@@ -52,7 +61,7 @@ window.TRIP = {
               "lng": 121.50998
             },
             {
-              "order": 3,
+              "order": 4,
               "name": "Temple Longshan",
               "time": "Midi",
               "info": "Temple le plus vivant de Taipei, fidèles et encens toute la journée. Entrée gratuite. MRT Longshan Temple.",
@@ -61,7 +70,7 @@ window.TRIP = {
               "lng": 121.49987
             },
             {
-              "order": 4,
+              "order": 5,
               "name": "Bopiliao (rue historique)",
               "time": "Midi",
               "info": "Rue de maisons en brique de l'époque Qing/japonaise, à 3 min du temple. Gratuit.",
@@ -70,7 +79,7 @@ window.TRIP = {
               "lng": 121.50216
             },
             {
-              "order": 5,
+              "order": 6,
               "name": "Huashan 1914 Creative Park",
               "time": "Après-midi",
               "info": "Ancienne distillerie reconvertie : expos, design, cafés.",
@@ -79,7 +88,7 @@ window.TRIP = {
               "lng": 121.52936
             },
             {
-              "order": 6,
+              "order": 7,
               "name": "Elephant Mountain (Xiangshan)",
               "time": "Fin d'après-midi",
               "info": "~20 min de marches raides jusqu'au point de vue sur Taipei 101. Y être 30 min avant le coucher du soleil. MRT Xiangshan.",
@@ -88,7 +97,7 @@ window.TRIP = {
               "lng": 121.57926
             },
             {
-              "order": 7,
+              "order": 8,
               "name": "Marché de nuit de Raohe",
               "time": "Soir",
               "info": "Hujiao bing (pain au poivre cuit au four tandoor) à l'entrée côté temple Ciyou. MRT Songshan.",
@@ -97,7 +106,17 @@ window.TRIP = {
               "lng": 121.57749
             }
           ],
-          "options": []
+          "options": [
+            {
+              "order": 0,
+              "name": "Mémorial Chiang Kai-shek (cerisiers)",
+              "time": "Option",
+              "info": "Cerisiers en fleur dans les jardins en février-mars, sans quitter le centre. Relève de la garde toutes les heures. MRT Chiang Kai-shek Memorial Hall.",
+              "address": "中正紀念堂, 台北市中正區",
+              "lat": 25.0347,
+              "lng": 121.5218
+            }
+          ]
         },
         {
           "key": "J2",
@@ -192,12 +211,12 @@ window.TRIP = {
             },
             {
               "order": 4,
-              "name": "Hôtel vers la Love River / Yancheng",
+              "name": "Legend Hotel Pier 2 (réservé)",
               "time": "Fin d'après-midi",
-              "info": "Quartier central, proche de Pier-2, du ferry de Cijin et du MRT. Depuis Zuoying : MRT ligne rouge (~20 min).",
-              "address": "愛河, 高雄市前金區",
-              "lat": 22.6255,
-              "lng": 120.288
+              "info": "No. 67 Wufu 4th Road, Yancheng. Tél. +886 7 521 9666. Juste à côté de Pier-2 et de la Love River. Depuis Zuoying : MRT ligne rouge jusqu'à Formosa Boulevard, puis ligne orange jusqu'à Yanchengpu (~30 min).",
+              "address": "高雄市鹽埕區五福四路67號",
+              "lat": 22.6247,
+              "lng": 120.2846
             },
             {
               "order": 5,
@@ -377,6 +396,15 @@ window.TRIP = {
             },
             {
               "order": 7,
+              "name": "Dafeng Hotel (réservé)",
+              "time": "~15h30",
+              "info": "No. 46, East Alishan, Alishan Township. Tél. +886 5 267 9769. Dans le village d'Alishan, à quelques minutes à pied de la gare. Le numéro de réservation et le code PIN sont dans votre doc.",
+              "address": "No.46, E. Alishan, Alishan Township, Chiayi County",
+              "lat": 23.5103,
+              "lng": 120.8052
+            },
+            {
+              "order": 8,
               "name": "Étangs des Sœurs, cerisiers & coucher de soleil",
               "time": "Fin de journée",
               "info": "Une seule nuit, donc on enchaîne : balade jusqu'aux étangs des Sœurs à pied depuis la gare (dernier petit train pour Zhaoping vers 15h30), cerisiers autour de la gare (début de saison mi-mars), coucher de soleil à Ogasawara. Froid le soir (proche de 0 °C), souvent du brouillard : doudoune.",
@@ -465,13 +493,22 @@ window.TRIP = {
         {
           "key": "J7",
           "date": "2027-03-13",
-          "title": "Taipei : sources chaudes et thé",
+          "title": "Cerisiers à Tamsui, sources chaudes à Beitou",
           "sleep": "Taipei",
           "color": "#7c3aed",
-          "summary": "Journée à Taipei : bains de Beitou le matin, téléphérique de Maokong et maisons de thé au coucher du soleil, marché de nuit de Ningxia.",
+          "summary": "Temple Wuji Tianyuan et ses cerisiers le matin, Beitou l'après-midi (vallée thermale et bain), marché de nuit de Ningxia le soir.",
           "stops": [
             {
               "order": 1,
+              "name": "Temple Wuji Tianyuan (Tamsui), cerisiers",
+              "time": "Matin",
+              "info": "Pagode entourée de cerisiers, réputée jusqu'à fin mars. MRT ligne rouge jusqu'à Tamsui, puis bus ou taxi (~20 min). Ensuite retour vers Beitou, sur la même ligne.",
+              "address": "淡水無極天元宮, 新北市淡水區",
+              "lat": 25.1987,
+              "lng": 121.48
+            },
+            {
+              "order": 2,
               "name": "Beitou Thermal Valley",
               "time": "Après-midi",
               "info": "Lac thermal fumant, gratuit (fermé le lundi). MRT Xinbeitou.",
@@ -480,22 +517,13 @@ window.TRIP = {
               "lng": 121.51189
             },
             {
-              "order": 2,
+              "order": 3,
               "name": "Bain thermal à Beitou",
               "time": "Après-midi",
               "info": "Musée des sources chaudes (gratuit, fermé le lundi) puis bain public Millennium Hot Spring ou onsen privé dans un hôtel (réservation à l'heure).",
               "address": "北投溫泉博物館, 台北市北投區",
               "lat": 25.13657,
               "lng": 121.50715
-            },
-            {
-              "order": 3,
-              "name": "Maokong (téléphérique & thé)",
-              "time": "Fin d'après-midi",
-              "info": "Téléphérique depuis le zoo de Taipei au-dessus des collines, maisons de thé avec vue sur la ville au coucher du soleil. Fermé certains lundis pour maintenance, vérifier.",
-              "address": "貓空纜車貓空站, 台北市文山區",
-              "lat": 24.99595,
-              "lng": 121.57633
             },
             {
               "order": 4,
@@ -508,6 +536,24 @@ window.TRIP = {
             }
           ],
           "options": [
+            {
+              "order": 0,
+              "name": "Maokong (téléphérique & thé)",
+              "time": "Option",
+              "info": "Trop loin de Tamsui et Beitou pour la même journée : à garder si vous sautez les cerisiers. Téléphérique depuis le zoo de Taipei au-dessus des collines, maisons de thé avec vue sur la ville au coucher du soleil. Fermé certains lundis pour maintenance, vérifier.",
+              "address": "貓空纜車貓空站, 台北市文山區",
+              "lat": 24.99595,
+              "lng": 121.57633
+            },
+            {
+              "order": 0,
+              "name": "Yangmingshan : cerisiers et sources",
+              "time": "Option (à la place de Tamsui)",
+              "info": "Floraison souvent entre fin février et mi-mars selon l'hiver. Parc Yangming (陽明公園) pour les cerisiers, juste au-dessus de Beitou : bus depuis la MRT Jiantan ou Beitou.",
+              "address": "陽明公園, 台北市士林區",
+              "lat": 25.1609,
+              "lng": 121.5402
+            },
             {
               "order": 4,
               "name": "Musée national du Palais",
@@ -928,21 +974,24 @@ window.TRIP = {
         },
         {
           "id": "alishan-hotel",
-          "what": "Hôtel dans le parc d'Alishan, nuit du jeu. 11",
-          "when": "Maintenant (saison des cerisiers), avec annulation gratuite si possible",
-          "where": "Booking / sites des hôtels"
+          "what": "Dafeng Hotel, Alishan, nuit du 11",
+          "when": "Réservé",
+          "where": "Trip.com",
+          "booked": true
         },
         {
           "id": "taipei-hotel",
-          "what": "Hôtel Taipei, nuits du 7, 8, 12, 13 et 14 (même hôtel, valises gardées du 9 au 12, check-in tôt le 7)",
-          "when": "Dès que possible",
-          "where": "Booking / hôtel"
+          "what": "Via Hotel Taipei Station, nuits du 7, 8, 12, 13 et 14 (valises gardées du 9 au 12, check-in tôt le 7)",
+          "when": "Réservé",
+          "where": "Trip.com",
+          "booked": true
         },
         {
           "id": "kaohsiung-hotel",
-          "what": "Hôtel à Kaohsiung (Love River / Yancheng), nuits du 9 et 10",
-          "when": "Dès que possible",
-          "where": "Booking"
+          "what": "Legend Hotel Pier 2, Kaohsiung, nuits du 9 et 10",
+          "when": "Réservé",
+          "where": "Trip.com",
+          "booked": true
         },
         {
           "id": "forest",
@@ -983,7 +1032,7 @@ window.TRIP = {
       "status": "planned",
       "from": "2027-03-15",
       "to": "2027-03-26",
-      "summary": "Chengdu, Leshan, Lijiang, Dali, Shenzhen, Guangzhou : en train, avec un vol Kunming → Shenzhen.",
+      "summary": "Chengdu, Leshan, Lijiang, Dali, Shenzhen (Guangzhou en option) : en train, avec un vol Kunming → Shenzhen.",
       "days": [
         {
           "key": "J9",
@@ -1026,8 +1075,8 @@ window.TRIP = {
         {
           "key": "J10",
           "date": "2027-03-16",
-          "title": "Pandas, temple Wenshu et Kuanzhai Xiangzi",
-          "summary": "Pandas tôt le matin (ils dorment l'après-midi), puis le Chengdu des maisons de thé : monastère Wenshu et ruelles de Kuanzhai Xiangzi.",
+          "title": "Pandas, temple Wenshu et rives de la Jinjiang",
+          "summary": "Pandas tôt le matin (ils dorment l'après-midi), monastère Wenshu et sa maison de thé, puis soirée au bord de la rivière autour des ponts Anshun et Jiuyan.",
           "sleep": "Chengdu",
           "color": "#15803d",
           "stops": [
@@ -1051,15 +1100,6 @@ window.TRIP = {
             },
             {
               "order": 3,
-              "name": "Kuanzhai Xiangzi",
-              "time": "Fin d'après-midi",
-              "info": "Les « ruelles large et étroite » : maisons Qing restaurées, snacks, cours de thé. Touristique mais joli en fin de journée.",
-              "address": "宽窄巷子, 成都市青羊区",
-              "lat": 30.6636,
-              "lng": 104.0532
-            },
-            {
-              "order": 4,
               "name": "Jiuyan Bridge & rives de la Jinjiang",
               "time": "Soir",
               "info": "Ponts illuminés, bars et terrasses au bord de la rivière. Pont Anshun juste à côté.",
@@ -1068,7 +1108,17 @@ window.TRIP = {
               "lng": 104.0896
             }
           ],
-          "options": []
+          "options": [
+            {
+              "order": 0,
+              "name": "Kuanzhai Xiangzi",
+              "time": "Option",
+              "info": "À sauter si Jinli (J12) vous suffit : beaucoup de guides la jugent redondante avec les autres vieilles rues. Les « ruelles large et étroite » : maisons Qing restaurées, snacks, cours de thé. Touristique mais joli en fin de journée.",
+              "address": "宽窄巷子, 成都市青羊区",
+              "lat": 30.6636,
+              "lng": 104.0532
+            }
+          ]
         },
         {
           "key": "J11",
@@ -1195,7 +1245,7 @@ window.TRIP = {
               "order": 2,
               "name": "Vieille ville de Lijiang (Dayan)",
               "time": "Après-midi",
-              "info": "Canaux, ponts de pierre et maisons naxi. Taxe d'entretien de ¥80 parfois demandée (à certains sites). Se perdre dans les ruelles hors de la rue principale.",
+              "info": "Très commerciale, de l'avis de la plupart des voyageurs : un tour court suffit, en évitant la rue principale et Sifang Street. Baisha (samedi) et Shuhe sont plus calmes. Taxe d'entretien de ¥80 parfois demandée.",
               "address": "丽江古城",
               "lat": 26.8721,
               "lng": 100.234
@@ -1405,7 +1455,7 @@ window.TRIP = {
           "key": "J17",
           "date": "2027-03-23",
           "title": "Dali → Kunming en train, vol pour Shenzhen",
-          "summary": "Train tôt pour Kunming (~2h), vol Kunming → Shenzhen vers midi (~2h30), hôtel à Futian, coucher de soleil sur la baie et skyline illuminée.",
+          "summary": "Train tôt pour Kunming (~2h), vol Kunming → Shenzhen vers midi (~2h30), hôtel à Futian, coucher de soleil à Shenzhen Bay Park puis Talent Park illuminé.",
           "sleep": "Shenzhen",
           "color": "#0f766e",
           "stops": [
@@ -1440,25 +1490,63 @@ window.TRIP = {
               "order": 4,
               "name": "Hôtel à Futian",
               "time": "~16h",
-              "info": "Métro ligne 11 depuis l'aéroport (~40 min) ou taxi. Futian est pratique : centre-ville, Huaqiangbei à côté, TGV pour Guangzhou demain.",
+              "info": "Métro ligne 11 depuis l'aéroport (~40 min) ou taxi. Futian est pratique pour les 3 nuits : centre-ville, Huaqiangbei, Upper Hills, TGV pour Hong Kong et Guangzhou.",
               "address": "福田站, 深圳市福田区",
               "lat": 22.539,
               "lng": 114.056
             },
             {
               "order": 5,
-              "name": "Shenzhen Bay Park",
-              "time": "Coucher de soleil",
-              "info": "Longue promenade au bord de la baie, vue sur Hong Kong en face.",
-              "address": "深圳湾公园, 深圳市南山区",
-              "lat": 22.5085,
-              "lng": 113.9535
+              "name": "Shenzhen Bay Park & Talent Park",
+              "time": "Coucher de soleil → soir",
+              "info": "Promenade au bord de la baie avec vue sur Hong Kong, puis Talent Park et ses tours illuminées. La « place des AirPods » de vos notes devrait être dans ce coin, à vérifier sur place. Rester pour Talent Park illuminé à la nuit tombée.",
+              "address": "人才公园, 深圳市南山区",
+              "lat": 22.5141,
+              "lng": 113.9461
+            }
+          ],
+          "options": []
+        },
+        {
+          "key": "J18",
+          "date": "2027-03-24",
+          "title": "Shenzhen : robots, skyline et électronique",
+          "summary": "Upper Hills et ses spectacles de robots, vue sur la skyline depuis le parc Lianhuashan, marché d'électronique de Huaqiangbei, coucher de soleil depuis le Ping An Finance Centre.",
+          "sleep": "Shenzhen",
+          "color": "#0e7490",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Upper Hills",
+              "time": "Matin",
+              "info": "Quartier commerçant haut de gamme et techno, avec des démonstrations de robots (horaires à vérifier sur place ou sur Dianping). Pour le « petit show de robots » de vos notes, c'est la meilleure piste.",
+              "address": "深业上城, 深圳市福田区",
+              "lat": 22.5615,
+              "lng": 114.065
             },
             {
-              "order": 6,
-              "name": "Skyline de Futian",
-              "time": "Soir",
-              "info": "Ping An Finance Centre (observatoire Free Sky, ~600 m) ou spectacle lumineux depuis le parc Lianhuashan.",
+              "order": 2,
+              "name": "Parc Lianhuashan, vue sur la skyline",
+              "time": "Fin de matinée",
+              "info": "Montée facile (~20 min) jusqu'au sommet : la plus belle vue sur Futian et l'axe central de Shenzhen. Juste à côté d'Upper Hills.",
+              "address": "莲花山公园, 深圳市福田区",
+              "lat": 22.556,
+              "lng": 114.053
+            },
+            {
+              "order": 3,
+              "name": "Huaqiangbei",
+              "time": "Après-midi",
+              "info": "Le plus grand marché d'électronique du monde : des immeubles entiers de composants, gadgets et téléphones. On peut y passer des heures, se fixer une heure de sortie.",
+              "address": "华强北, 深圳市福田区",
+              "lat": 22.545,
+              "lng": 114.087
+            },
+            {
+              "order": 4,
+              "name": "Ping An Finance Centre (Free Sky)",
+              "time": "Coucher de soleil",
+              "info": "Observatoire à ~550 m. Y aller une heure avant le coucher du soleil pour voir la ville de jour puis illuminée.",
               "address": "平安金融中心, 深圳市福田区",
               "lat": 22.5335,
               "lng": 114.055
@@ -1467,107 +1555,79 @@ window.TRIP = {
           "options": []
         },
         {
-          "key": "J18",
-          "date": "2027-03-24",
-          "title": "Huaqiangbei et OCT Loft, puis Guangzhou",
-          "summary": "Marché d'électronique de Huaqiangbei et OCT Loft le matin, train pour Guangzhou (~30-40 min), Canton Tower et croisière de nuit sur la rivière des Perles.",
-          "sleep": "Guangzhou",
-          "color": "#be123c",
+          "key": "J19",
+          "date": "2027-03-25",
+          "title": "Journée libre : bord de mer et OCT, ou Guangzhou",
+          "summary": "Au choix : plage de Dameisha (calme en semaine) puis OCT Loft, ou un aller-retour à Guangzhou (~30-40 min de train) si vous avez envie de voir la ville.",
+          "sleep": "Shenzhen",
+          "color": "#b45309",
           "stops": [
             {
               "order": 1,
-              "name": "Huaqiangbei",
-              "time": "~10h",
-              "info": "Le plus grand marché d'électronique du monde : des immeubles entiers de composants, gadgets et téléphones. Ouvre vers 10h.",
-              "address": "华强北, 深圳市福田区",
-              "lat": 22.545,
-              "lng": 114.087
+              "name": "Dameisha Seaside Park",
+              "time": "Matin",
+              "info": "Grande plage à l'est de Shenzhen (~1h en métro ligne 8 ou ~45 min en taxi). Promenade en bord de mer, plus calme en semaine.",
+              "address": "大梅沙海滨公园, 深圳市盐田区",
+              "lat": 22.5947,
+              "lng": 114.306
             },
             {
               "order": 2,
               "name": "OCT Loft",
-              "time": "Fin de matinée",
-              "info": "Anciennes usines reconverties : galeries, librairies, cafés, design. Métro Qiaocheng North. Déjeuner sur place.",
+              "time": "Après-midi",
+              "info": "Anciennes usines reconverties : galeries, librairies, cafés, design. Métro Qiaocheng North.",
               "address": "华侨城创意文化园, 深圳市南山区",
               "lat": 22.5395,
               "lng": 113.987
+            }
+          ],
+          "options": [
+            {
+              "order": 0,
+              "name": "MixC World",
+              "time": "Option, soir",
+              "info": "Un grand centre commercial : à garder seulement si vous avez envie de shopping ou d'un dîner dans le coin. Grand complexe commercial à ciel ouvert à Nanshan, très animé le soir, beaucoup de restos.",
+              "address": "万象天地, 深圳市南山区",
+              "lat": 22.5413,
+              "lng": 113.953
             },
             {
-              "order": 3,
-              "name": "Train Shenzhen → Guangzhou",
-              "time": "Début d'après-midi",
-              "info": "Futian ou Shenzhen Nord → Guangzhou Sud, ~30-40 min, trains toutes les quelques minutes. Puis métro vers le centre (~40 min). Loger vers Haizhu Square / Beijing Road.",
+              "order": 0,
+              "name": "Guangzhou : train depuis Shenzhen",
+              "time": "Option journée",
+              "info": "Futian ou Shenzhen Nord → Guangzhou Sud, ~30-40 min, trains toutes les quelques minutes. Puis métro vers le centre (~40 min).",
               "address": "广州南站",
               "lat": 22.989,
               "lng": 113.269
             },
             {
-              "order": 4,
-              "name": "Canton Tower & croisière sur la rivière des Perles",
-              "time": "Soir",
-              "info": "Skyline illuminée de Zhujiang New Town, place Huacheng, puis croisière de nuit (~1h, départ du quai de Tianzi ou Dashatou).",
-              "address": "广州塔, 广州市海珠区",
-              "lat": 23.1065,
-              "lng": 113.3245
-            }
-          ],
-          "options": []
-        },
-        {
-          "key": "J19",
-          "date": "2027-03-25",
-          "title": "Guangzhou : dim sum, Liwan et Shamian",
-          "summary": "Dim sum le matin, académie de la famille Chen, ruelles et arcades de Liwan (Enning Road, Yongqingfang), île coloniale de Shamian, rue piétonne de Beijing Road le soir.",
-          "sleep": "Guangzhou",
-          "color": "#c2410c",
-          "stops": [
-            {
-              "order": 1,
-              "name": "Dim sum (yum cha)",
-              "time": "Matin",
-              "info": "Le petit-déjeuner cantonais par excellence. Adresses historiques : Panxi ou Taotaoju. Arriver tôt, ou c'est la queue.",
-              "address": "泮溪酒家, 广州市荔湾区",
-              "lat": 23.1235,
-              "lng": 113.24
-            },
-            {
-              "order": 2,
-              "name": "Académie de la famille Chen",
-              "time": "Matin",
-              "info": "Temple ancestral de 1894, sculptures sur bois, pierre et céramique. Métro Chen Clan Academy.",
+              "order": 0,
+              "name": "Guangzhou : dim sum & académie de la famille Chen",
+              "time": "Option",
+              "info": "Dim sum chez Panxi, puis le temple ancestral de 1894 et ses sculptures. Métro Chen Clan Academy.",
               "address": "陈家祠, 广州市荔湾区",
               "lat": 23.1258,
               "lng": 113.2449
             },
             {
-              "order": 3,
-              "name": "Enning Road & Yongqingfang",
-              "time": "Après-midi",
-              "info": "Arcades qilou, ateliers de cuivre, quartier ancien rénové. Desserts : double skin milk (lait caillé) chez Nanxin.",
-              "address": "永庆坊, 广州市荔湾区",
-              "lat": 23.118,
-              "lng": 113.243
-            },
-            {
-              "order": 4,
-              "name": "Île de Shamian",
-              "time": "Fin d'après-midi",
-              "info": "Ancienne concession franco-britannique : bâtiments coloniaux, grands arbres, au bord de la rivière. Très photogénique au coucher du soleil.",
+              "order": 0,
+              "name": "Guangzhou : île de Shamian",
+              "time": "Option",
+              "info": "Ancienne concession franco-britannique au bord de la rivière, bâtiments coloniaux et grands arbres.",
               "address": "沙面岛, 广州市荔湾区",
               "lat": 23.107,
               "lng": 113.243
             },
             {
-              "order": 5,
-              "name": "Beijing Road",
-              "time": "Soir",
-              "info": "Rue piétonne commerçante, vestiges de chaussées anciennes sous verre, street food cantonaise autour.",
-              "address": "北京路步行街, 广州市越秀区",
-              "lat": 23.1245,
-              "lng": 113.2683
+              "order": 0,
+              "name": "Guangzhou : Canton Tower",
+              "time": "Option, soir",
+              "info": "Skyline illuminée et croisière sur la rivière des Perles avant le train du retour.",
+              "address": "广州塔, 广州市海珠区",
+              "lat": 23.1065,
+              "lng": 113.3245
             }
-          ],
-          "options": []
+          ]
         }
       ],
       "legs": [
@@ -1766,9 +1826,9 @@ window.TRIP = {
           ]
         },
         {
-          "day": "J18",
-          "optional": false,
-          "label": "Train Shenzhen → Guangzhou",
+          "day": "J19",
+          "optional": true,
+          "label": "Train Shenzhen ↔ Guangzhou (si journée à Guangzhou)",
           "mode": "hsr",
           "info": "~30-40 min, très fréquent.",
           "gmaps": "https://www.trip.com/trains/china/route/shenzhen-to-guangzhou/",
@@ -1811,11 +1871,7 @@ window.TRIP = {
         ],
         [
           "Shenzhen",
-          1
-        ],
-        [
-          "Guangzhou",
-          2
+          3
         ]
       ],
       "bookings": [
@@ -1899,21 +1955,15 @@ window.TRIP = {
         },
         {
           "id": "cn-hotel-sz",
-          "what": "Hôtel Shenzhen (Futian), nuit du 23",
+          "what": "Hôtel Shenzhen (Futian), nuits du 23, 24 et 25",
           "when": "Quelques semaines avant",
           "where": "Trip.com / Booking"
         },
         {
-          "id": "cn-gz-train-sz",
-          "what": "Train Shenzhen → Guangzhou (mer. 24, début d'après-midi)",
-          "when": "Quelques jours avant",
+          "id": "cn-gz-option",
+          "what": "Option : train Shenzhen ↔ Guangzhou (jeu. 25), seulement si journée à Guangzhou",
+          "when": "La veille suffit",
           "where": "Trip.com / 12306"
-        },
-        {
-          "id": "cn-hotel-gz",
-          "what": "Hôtel Guangzhou (Haizhu Square / Beijing Road), nuits du 24 et 25",
-          "when": "Quelques semaines avant",
-          "where": "Trip.com / Booking"
         }
       ]
     },
@@ -1929,40 +1979,58 @@ window.TRIP = {
         {
           "key": "J20",
           "date": "2027-03-26",
-          "title": "Arrivée à Hong Kong : Kowloon et Star Ferry",
-          "summary": "TGV direct de Guangzhou Sud à West Kowloon (~50 min-1h15), promenade de Tsim Sha Tsui, Star Ferry, marché de nuit de Temple Street.",
+          "title": "Shenzhen → Hong Kong : temples, Kowloon et Temple Street",
+          "summary": "TGV de Futian à West Kowloon (~15-20 min), temple Wong Tai Sin, Chi Lin et jardin Nan Lian, puis Tsim Sha Tsui, K11 Musea, Star Ferry et marché de nuit de Temple Street.",
           "sleep": "Hong Kong",
           "color": "#b91c1c",
           "stops": [
             {
               "order": 1,
-              "name": "TGV Guangzhou Sud → Hong Kong West Kowloon",
+              "name": "TGV Shenzhen Futian → Hong Kong West Kowloon",
               "time": "Matin",
-              "info": "Direct, ~50 min à 1h15 selon les arrêts. Contrôles chinois et hongkongais au même endroit à West Kowloon. Arriver 45 min avant.",
+              "info": "~15-20 min, contrôles chinois et hongkongais au même endroit à West Kowloon. Alternative : MTR via les postes frontières de Futian / Lok Ma Chau. Déposer les valises à l'hôtel.",
               "address": "西九龍站, 香港",
               "lat": 22.304,
               "lng": 114.166
             },
             {
               "order": 2,
-              "name": "Tsim Sha Tsui & Avenue of Stars",
-              "time": "Après-midi",
-              "info": "Promenade face à l'île de Hong Kong, tour de l'horloge. Symphony of Lights à 20h.",
-              "address": "尖沙咀海濱長廊, 香港",
-              "lat": 22.2935,
-              "lng": 114.1725
+              "name": "Temple Wong Tai Sin",
+              "time": "Fin de matinée",
+              "info": "Temple taoïste très fréquenté, encens et diseurs de bonne aventure. MTR Wong Tai Sin.",
+              "address": "黃大仙祠, 香港",
+              "lat": 22.3424,
+              "lng": 114.1936
             },
             {
               "order": 3,
-              "name": "Star Ferry vers Central",
-              "time": "Fin d'après-midi",
-              "info": "La traversée la plus belle (et la moins chère) de Hong Kong, ~10 min. Carte Octopus ou paiement sans contact.",
+              "name": "Couvent Chi Lin & jardin Nan Lian",
+              "time": "Midi",
+              "info": "Monastère en bois sans un seul clou et jardin classique de style Tang, juste à côté (MTR Diamond Hill). Gratuit.",
+              "address": "南蓮園池, 香港",
+              "lat": 22.339,
+              "lng": 114.2046
+            },
+            {
+              "order": 4,
+              "name": "Tsim Sha Tsui, Avenue of Stars & K11 Musea",
+              "time": "Après-midi",
+              "info": "Promenade face à l'île de Hong Kong, statue de Bruce Lee sur l'Avenue of Stars, et K11 Musea, l'un des plus beaux centres commerciaux du monde, juste derrière.",
+              "address": "K11 MUSEA, 香港尖沙咀",
+              "lat": 22.2946,
+              "lng": 114.1747
+            },
+            {
+              "order": 5,
+              "name": "Star Ferry & Symphony of Lights",
+              "time": "Coucher de soleil → 20h",
+              "info": "Traversée vers Central et retour (~10 min, carte Octopus). Spectacle de lumières sur la baie à 20h, vu depuis la promenade de Tsim Sha Tsui.",
               "address": "天星小輪尖沙咀碼頭, 香港",
               "lat": 22.2938,
               "lng": 114.1686
             },
             {
-              "order": 4,
+              "order": 6,
               "name": "Temple Street & Mong Kok",
               "time": "Soir",
               "info": "Marché de nuit, dai pai dong (cuisine de rue), néons de Mong Kok.",
@@ -1976,8 +2044,8 @@ window.TRIP = {
         {
           "key": "J21",
           "date": "2027-03-27",
-          "title": "Victoria Peak, Central et Sheung Wan",
-          "summary": "Le Peak tôt le matin, escalators de Mid-Levels, galeries et temple Man Mo à Sheung Wan, soirée à Soho.",
+          "title": "Victoria Peak, Central, Sheung Wan et Causeway Bay",
+          "summary": "Le Peak tôt le matin, escalators de Mid-Levels, temple Man Mo à Sheung Wan, tram « Ding Ding » jusqu'à Causeway Bay, soirée à Soho.",
           "sleep": "Hong Kong",
           "color": "#db2777",
           "stops": [
@@ -1985,7 +2053,7 @@ window.TRIP = {
               "order": 1,
               "name": "Victoria Peak",
               "time": "Matin",
-              "info": "Peak Tram tôt (file énorme après 10h) ou bus 15 depuis Central. Boucle de Lugard Road (~1h, plate) : la plus belle vue sur la baie.",
+              "info": "Peak Tram tôt le matin (file énorme après 10h ; billet en ligne ou carte Octopus) ou bus 15 depuis Central, moins cher et sans attente. Boucle de Lugard Road (~1h, plate) : la plus belle vue sur la baie.",
               "address": "山頂, 香港",
               "lat": 22.271,
               "lng": 114.15
@@ -2010,6 +2078,15 @@ window.TRIP = {
             },
             {
               "order": 4,
+              "name": "Tram « Ding Ding » jusqu'à Causeway Bay",
+              "time": "Fin d'après-midi",
+              "info": "Le vieux tram à étage traverse l'île depuis Sheung Wan (Western Market) : s'asseoir à l'étage, devant. Paiement avec la carte Octopus. Causeway Bay : rues commerçantes et Times Square.",
+              "address": "銅鑼灣, 香港",
+              "lat": 22.28,
+              "lng": 114.184
+            },
+            {
+              "order": 5,
               "name": "Soirée à Soho / Lan Kwai Fong",
               "time": "Soir",
               "info": "Bars et restos. Ou tram « Ding Ding » le long de l'île pour la dernière soirée.",
@@ -2081,23 +2158,11 @@ window.TRIP = {
         {
           "day": "J20",
           "optional": false,
-          "label": "TGV Guangzhou Sud → Hong Kong West Kowloon",
+          "label": "TGV Shenzhen Futian → Hong Kong West Kowloon",
           "mode": "hsr",
-          "info": "Direct, ~50 min-1h15, contrôles à West Kowloon.",
-          "gmaps": "https://www.trip.com/trains/china/route/guangzhou-to-hong-kong/",
+          "info": "~15-20 min, contrôles à West Kowloon.",
+          "gmaps": "https://www.trip.com/trains/china/route/shenzhen-to-hong-kong/",
           "path": [
-            [
-              22.989,
-              113.269
-            ],
-            [
-              22.84,
-              113.67
-            ],
-            [
-              22.6095,
-              114.029
-            ],
             [
               22.539,
               114.056
@@ -2152,7 +2217,7 @@ window.TRIP = {
       "bookings": [
         {
           "id": "hk-train",
-          "what": "TGV Guangzhou Sud → Hong Kong West Kowloon (ven. 26)",
+          "what": "TGV Shenzhen Futian → Hong Kong West Kowloon (ven. 26)",
           "when": "Quelques jours avant",
           "where": "Trip.com / 12306"
         },

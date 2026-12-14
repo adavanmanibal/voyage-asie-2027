@@ -1,8 +1,8 @@
 // Garde le carnet lisible sans réseau (train, métro, Chine sans VPN).
 // Réseau d'abord pour avoir la dernière version, cache en secours.
-const CACHE = "asie2027-v12";
+const CACHE = "asie2027-v13";
 const CORE = [
-  "./", "index.html", "style.css?v=12", "app.js?v=12", "trip.js?v=12", "leaflet.js?v=12", "leaflet.css?v=12",
+  "./", "index.html", "style.css?v=13", "app.js?v=13", "trip.js?v=13", "leaflet.js?v=13", "leaflet.css?v=13",
   "barlow-400.woff2", "barlow-500.woff2", "barlow-600.woff2", "barlow-700.woff2", "barlow-sc-600.woff2", "barlow-sc-700.woff2",
 ];
 
