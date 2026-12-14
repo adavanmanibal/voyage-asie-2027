@@ -2,63 +2,74 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Asie 2027 · Taïwan, Chine, Hong Kong</title>
-  <meta name="description" content="Carnet de route interactif : Taïwan, Chine et Hong Kong, mars 2027.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏮</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-  <link rel="stylesheet" href="style.css?v=11">
+  <meta name="description" content="Carnet de route : Taïwan, Chine et Hong Kong, mars 2027.">
+  <meta name="theme-color" content="#eef1f0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='0' y='13' width='32' height='6' fill='%23c8102e'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23fff' stroke='%23101417' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preload" href="barlow-sc-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="leaflet.css?v=12">
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
-<body>
-  <div class="layout">
+<body data-view="days">
+  <div class="app">
     <main class="panel" id="panel">
-      <header class="hero">
-        <p class="eyebrow" id="eyebrow"></p>
-        <h1 id="title"></h1>
-        <p class="subtitle" id="subtitle"></p>
-        <div class="countdown" id="countdown"></div>
-        <nav class="countries" id="countries" aria-label="Pays"></nav>
-      </header>
+      <section class="view" id="view-days" data-view="days" aria-labelledby="title">
+        <header class="masthead">
+          <h1 id="title">Asie 2027</h1>
+          <p class="lines" id="lines"></p>
+          <p class="dates" id="dates"></p>
+        </header>
 
-      <section class="block" id="overview">
-        <h2>Les nuits</h2>
-        <div class="nights-wrap" id="nights"></div>
-        <div class="stats" id="stats"></div>
+        <figure class="strip" aria-label="Le parcours, de station en station">
+          <svg id="strip" role="group" aria-label="Plan de ligne du voyage"></svg>
+        </figure>
+
+        <div class="status" id="status" aria-live="polite"></div>
+
+        <div class="countries" id="countries"></div>
       </section>
 
-      <section class="block" id="timeline-block">
-        <div class="block-head">
-          <h2>Jour par jour</h2>
-          <button class="ghost" id="show-all" type="button">Voir tout le parcours</button>
+      <section class="view" id="view-bookings" data-view="bookings" aria-labelledby="bk-title">
+        <div class="section-head">
+          <h2 id="bk-title">À réserver</h2>
+          <p class="bk-count" id="bk-count"></p>
         </div>
-        <ol class="timeline" id="timeline"></ol>
-      </section>
-
-      <section class="block" id="bookings-block">
-        <h2>À réserver</h2>
-        <p class="muted">Cochez au fur et à mesure (enregistré dans ce navigateur).</p>
-        <ul class="bookings" id="bookings"></ul>
-      </section>
-
-      <section class="block" id="next-block">
-        <h2>La suite du voyage</h2>
-        <div class="next" id="next"></div>
+        <label class="toggle"><input type="checkbox" id="hide-done"> Masquer ce qui est fait</label>
+        <div id="bookings"></div>
+        <p class="hint">Les cases cochées sont enregistrées sur cet appareil.</p>
       </section>
 
       <footer class="foot" id="foot"></footer>
     </main>
 
-    <aside class="map-wrap">
-      <div id="map" role="region" aria-label="Carte du voyage"></div>
-      <div class="legend" id="legend"></div>
+    <aside class="map-pane view" data-view="map" aria-label="Carte du voyage">
+      <div id="map"></div>
+      <div class="map-bar">
+        <div class="legend" id="legend"></div>
+        <button class="btn-plain" id="show-all" type="button"></button>
+      </div>
     </aside>
   </div>
 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="trip.js?v=11"></script>
-  <script src="app.js?v=11"></script>
+  <nav class="tabbar" aria-label="Vues">
+    <button type="button" data-go="days" aria-current="page"></button>
+    <button type="button" data-go="map"></button>
+    <button type="button" data-go="bookings"></button>
+  </nav>
+
+  <dialog class="driver" id="driver" aria-labelledby="drv-addr">
+    <form method="dialog" class="driver-inner">
+      <p class="drv-hint">Montrez cet écran au chauffeur</p>
+      <p class="drv-addr" id="drv-addr" lang="zh"></p>
+      <p class="drv-name" id="drv-name"></p>
+      <button class="drv-close" value="close" id="drv-close"></button>
+    </form>
+  </dialog>
+
+  <script src="leaflet.js?v=12"></script>
+  <script src="trip.js?v=12"></script>
+  <script src="app.js?v=12"></script>
 </body>
 </html>

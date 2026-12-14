@@ -5,9 +5,11 @@ Site statique (HTML/CSS/JS + Leaflet) qui présente le voyage jour par jour : ca
 ## Fichiers
 
 - `index.html` : la page
-- `style.css` : le style
-- `app.js` : la logique (carte, frise, réservations)
+- `style.css` : le style (voir `DESIGN.md` pour les couleurs, les polices et les composants)
+- `app.js` : la logique (plan de ligne, jours, carte, écran chauffeur, réservations)
 - `trip.js` : **toutes les données du voyage** — c'est le seul fichier à modifier
+- `sw.js` : garde le site consultable sans réseau
+- `leaflet.js`, `leaflet.css`, `barlow-*.woff2` : carte et polices hébergées ici, car Google Fonts et unpkg sont bloqués en Chine
 
 ## Modifier les dates
 
@@ -15,11 +17,14 @@ Dans `trip.js`, changer `date` sur chaque jour (`J0` à `J22`) ainsi que `depart
 
 ## Pays
 
-Taïwan (`tw`), Chine (`cn`) et Hong Kong (`hk`) sont tous en `status: "planned"`. Un pays en `"soon"` s'affiche dans « La suite du voyage ».
+Taïwan (`tw`), Chine (`cn`) et Hong Kong (`hk`) sont tous en `status: "planned"`. Chaque pays a sa couleur de ligne (`--tw`, `--cn`, `--hk` dans `style.css`).
+Le bouton « Montrer au chauffeur » apparaît sur chaque étape dont l'`address` contient des caractères chinois.
 Modes de trajet : `hsr` (TGV), `train`, `night` (train de nuit), `bus`, `plane`. Pour une nuit en train, mettre `"sleep": "Train de nuit"`.
 
 ## Mise en ligne
 
 GitHub Pages : Settings → Pages → Deploy from a branch → `main` / root.
 
-Après une modification, augmenter le numéro `?v=` dans `index.html` pour que les navigateurs rechargent les fichiers.
+Après une modification, augmenter le numéro `?v=` dans `index.html` **et** dans `sw.js` (ainsi que `CACHE`) pour que les téléphones rechargent les fichiers.
+
+Pour tester un jour précis du voyage : ajouter `?date=2027-03-20` à l'adresse.
