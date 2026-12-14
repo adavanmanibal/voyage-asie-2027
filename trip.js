@@ -3,7 +3,7 @@ window.TRIP = {
   "subtitle": "Taïwan · Chine · Hong Kong",
   "departure": "2027-03-06",
   "returnDate": "2027-03-29",
-  "note": "Vols : Paris → Taipei EVA Air BR88 (sam. 6 mars 11h20 → dim. 7 mars 7h20). Taipei → Chengdu EVA Air lun. 15 mars 14h20 (à confirmer). Hong Kong → Paris EVA Air dim. 28 mars 19h. Horaires de trains chinois tirés des grilles 2024-2025 : à revérifier à l'ouverture des ventes. Conseils Yunnan : truechinatravel.com. Tout se modifie dans trip.js.",
+  "note": "Vols : Paris → Taipei EVA Air BR88 (sam. 6 mars 11h20 → dim. 7 mars 7h20). Taipei → Chengdu EVA Air lun. 15 mars 14h20 (à confirmer). Hong Kong → Paris EVA Air dim. 28 mars 19h. Vol Lijiang → Shenzhen le 23 mars. Horaires de trains et de vols chinois tirés des grilles 2024-2025 : à revérifier à l'ouverture des ventes. Conseils Yunnan : truechinatravel.com. Tout se modifie dans trip.js.",
   "countries": [
     {
       "id": "tw",
@@ -983,7 +983,7 @@ window.TRIP = {
       "status": "planned",
       "from": "2027-03-15",
       "to": "2027-03-26",
-      "summary": "Chengdu, Leshan, Dali, Lijiang, Guangzhou, Shenzhen, en train.",
+      "summary": "Chengdu, Leshan, Dali, Lijiang, Shenzhen, Guangzhou : en train, avec un vol Lijiang → Shenzhen.",
       "days": [
         {
           "key": "J9",
@@ -1347,9 +1347,9 @@ window.TRIP = {
         {
           "key": "J16",
           "date": "2027-03-22",
-          "title": "Dragon de Jade, Baisha, train de nuit",
-          "summary": "Téléphérique du glacier jusqu'à 4 506 m, Blue Moon Valley, village de Baisha l'après-midi. Bagages gardés à l'hôtel, train de nuit de 23h pour Kunming.",
-          "sleep": "Train de nuit",
+          "title": "Dragon de Jade, Baisha et Shuhe",
+          "summary": "Téléphérique du glacier jusqu'à 4 506 m, Blue Moon Valley, village de Baisha l'après-midi, dîner à Shuhe. Deuxième nuit à Lijiang.",
+          "sleep": "Lijiang",
           "color": "#4f46e5",
           "stops": [
             {
@@ -1381,12 +1381,12 @@ window.TRIP = {
             },
             {
               "order": 4,
-              "name": "Train de nuit Lijiang → Kunming",
-              "time": "23h00 → 7h23",
-              "info": "K9608 (horaire 2024). Couchette « soft sleeper ». La gare est à ~10 km de la vieille ville : taxi vers 22h. Arrivée à la gare principale de Kunming.",
-              "address": "丽江站",
-              "lat": 26.809,
-              "lng": 100.262
+              "name": "Dîner à Shuhe",
+              "time": "Soir",
+              "info": "Petite vieille ville au nord de Lijiang, plus calme que Dayan. Sur le chemin du retour de Baisha.",
+              "address": "束河古镇, 丽江市",
+              "lat": 26.922,
+              "lng": 100.205
             }
           ],
           "options": [
@@ -1398,52 +1398,108 @@ window.TRIP = {
               "address": "印象丽江, 玉龙雪山",
               "lat": 27.0855,
               "lng": 100.2295
-            },
-            {
-              "order": 0,
-              "name": "Shuhe",
-              "time": "Option soir",
-              "info": "Petite vieille ville au nord de Lijiang, plus tranquille pour le dîner.",
-              "address": "束河古镇, 丽江市",
-              "lat": 26.922,
-              "lng": 100.205
             }
           ]
         },
         {
           "key": "J17",
           "date": "2027-03-23",
-          "title": "TGV Kunming → Guangzhou, la ville illuminée",
-          "summary": "Changement de gare à Kunming, TGV de ~6h45 jusqu'à Guangzhou, Canton Tower et croisière de nuit sur la rivière des Perles.",
+          "title": "Vol Lijiang → Shenzhen, la baie au coucher du soleil",
+          "summary": "Matinée tranquille à Lijiang, vol de midi pour Shenzhen (~2h35). Hôtel à Futian, coucher de soleil sur la baie de Shenzhen et skyline illuminée.",
+          "sleep": "Shenzhen",
+          "color": "#0f766e",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Matinée à Lijiang",
+              "time": "Matin",
+              "info": "Dernière balade dans la vieille ville au calme, avant l'arrivée des groupes : colline du Lion ou petit-déjeuner naxi (galette baba de Lijiang).",
+              "address": "丽江古城",
+              "lat": 26.8721,
+              "lng": 100.234
+            },
+            {
+              "order": 2,
+              "name": "Aéroport de Lijiang Sanyi",
+              "time": "~10h15",
+              "info": "À ~30 km au sud de la vieille ville : taxi/DiDi ~40 min. Être à l'aéroport 1h30 avant pour un vol intérieur, passeport demandé.",
+              "address": "丽江三义国际机场",
+              "lat": 26.6797,
+              "lng": 100.2457
+            },
+            {
+              "order": 3,
+              "name": "Vol Lijiang → Shenzhen",
+              "time": "12h15 → ~14h50",
+              "info": "Par exemple China Southern CZ8582 (horaire 2026, à revérifier pour mars 2027). Autres compagnies : Shenzhen Airlines, Juneyao. Éviter le dernier vol du soir : les retards sont fréquents en Chine.",
+              "address": "深圳宝安国际机场",
+              "lat": 22.6393,
+              "lng": 113.8107
+            },
+            {
+              "order": 4,
+              "name": "Hôtel à Futian",
+              "time": "~16h",
+              "info": "Métro ligne 11 depuis l'aéroport (~40 min) ou taxi. Futian est pratique : centre-ville, Huaqiangbei à côté, TGV pour Guangzhou demain.",
+              "address": "福田站, 深圳市福田区",
+              "lat": 22.539,
+              "lng": 114.056
+            },
+            {
+              "order": 5,
+              "name": "Shenzhen Bay Park",
+              "time": "Coucher de soleil",
+              "info": "Longue promenade au bord de la baie, vue sur Hong Kong en face.",
+              "address": "深圳湾公园, 深圳市南山区",
+              "lat": 22.5085,
+              "lng": 113.9535
+            },
+            {
+              "order": 6,
+              "name": "Skyline de Futian",
+              "time": "Soir",
+              "info": "Ping An Finance Centre (observatoire Free Sky, ~600 m) ou spectacle lumineux depuis le parc Lianhuashan.",
+              "address": "平安金融中心, 深圳市福田区",
+              "lat": 22.5335,
+              "lng": 114.055
+            }
+          ],
+          "options": []
+        },
+        {
+          "key": "J18",
+          "date": "2027-03-24",
+          "title": "Huaqiangbei et OCT Loft, puis Guangzhou",
+          "summary": "Marché d'électronique de Huaqiangbei et OCT Loft le matin, train pour Guangzhou (~30-40 min), Canton Tower et croisière de nuit sur la rivière des Perles.",
           "sleep": "Guangzhou",
           "color": "#be123c",
           "stops": [
             {
               "order": 1,
-              "name": "Transfert Kunming → Kunming Sud",
-              "time": "7h30 → 8h15",
-              "info": "Le train de nuit arrive à la gare principale, les TGV partent de Kunming Sud : navette ferroviaire de ~18 min ou métro. Petit-déjeuner à la gare.",
-              "address": "昆明南站",
-              "lat": 24.8836,
-              "lng": 102.8665
+              "name": "Huaqiangbei",
+              "time": "~10h",
+              "info": "Le plus grand marché d'électronique du monde : des immeubles entiers de composants, gadgets et téléphones. Ouvre vers 10h.",
+              "address": "华强北, 深圳市福田区",
+              "lat": 22.545,
+              "lng": 114.087
             },
             {
               "order": 2,
-              "name": "TGV Kunming Sud → Guangzhou Sud",
-              "time": "~8h25 → 15h10",
-              "info": "~6h45 (ex. G2938 08:24 → 15:08 ou G410 09:13 → 15:54, grilles 2024). Peu de TGV rapides : réserver dès l'ouverture. Les trains D, plus lents (~8h), passent par Nanning.",
-              "address": "广州南站",
-              "lat": 22.989,
-              "lng": 113.269
+              "name": "OCT Loft",
+              "time": "Fin de matinée",
+              "info": "Anciennes usines reconverties : galeries, librairies, cafés, design. Métro Qiaocheng North. Déjeuner sur place.",
+              "address": "华侨城创意文化园, 深圳市南山区",
+              "lat": 22.5395,
+              "lng": 113.987
             },
             {
               "order": 3,
-              "name": "Hôtel dans le centre",
-              "time": "Fin d'après-midi",
-              "info": "Métro depuis Guangzhou Sud (~40 min). Loger vers Haizhu Square / Beijing Road ou Zhujiang New Town.",
-              "address": "北京路步行街, 广州市越秀区",
-              "lat": 23.1245,
-              "lng": 113.2683
+              "name": "Train Shenzhen → Guangzhou",
+              "time": "Début d'après-midi",
+              "info": "Futian ou Shenzhen Nord → Guangzhou Sud, ~30-40 min, trains toutes les quelques minutes. Puis métro vers le centre (~40 min). Loger vers Haizhu Square / Beijing Road.",
+              "address": "广州南站",
+              "lat": 22.989,
+              "lng": 113.269
             },
             {
               "order": 4,
@@ -1458,10 +1514,10 @@ window.TRIP = {
           "options": []
         },
         {
-          "key": "J18",
-          "date": "2027-03-24",
+          "key": "J19",
+          "date": "2027-03-25",
           "title": "Guangzhou : dim sum, Liwan et Shamian",
-          "summary": "Dim sum le matin, académie de la famille Chen, ruelles et arcades de Liwan (Enning Road, Yongqingfang), île coloniale de Shamian.",
+          "summary": "Dim sum le matin, académie de la famille Chen, ruelles et arcades de Liwan (Enning Road, Yongqingfang), île coloniale de Shamian, rue piétonne de Beijing Road le soir.",
           "sleep": "Guangzhou",
           "color": "#c2410c",
           "stops": [
@@ -1500,62 +1556,15 @@ window.TRIP = {
               "address": "沙面岛, 广州市荔湾区",
               "lat": 23.107,
               "lng": 113.243
-            }
-          ],
-          "options": []
-        },
-        {
-          "key": "J19",
-          "date": "2027-03-25",
-          "title": "Shenzhen : électronique, design et skyline",
-          "summary": "Train pour Shenzhen (~30 min), marché d'électronique de Huaqiangbei, OCT Loft, coucher de soleil sur la baie et skyline de Futian.",
-          "sleep": "Shenzhen",
-          "color": "#0f766e",
-          "stops": [
-            {
-              "order": 1,
-              "name": "Train Guangzhou → Shenzhen",
-              "time": "Matin",
-              "info": "Guangzhou Sud → Shenzhen Nord ou Futian, ~30-40 min, trains toutes les quelques minutes. Loger vers Futian : pratique pour le TGV de Hong Kong demain.",
-              "address": "福田站, 深圳市福田区",
-              "lat": 22.539,
-              "lng": 114.056
-            },
-            {
-              "order": 2,
-              "name": "Huaqiangbei",
-              "time": "Fin de matinée",
-              "info": "Le plus grand marché d'électronique du monde : des immeubles entiers de composants, gadgets et téléphones.",
-              "address": "华强北, 深圳市福田区",
-              "lat": 22.545,
-              "lng": 114.087
-            },
-            {
-              "order": 3,
-              "name": "OCT Loft",
-              "time": "Après-midi",
-              "info": "Anciennes usines reconverties : galeries, librairies, cafés, design. Métro Qiaocheng North.",
-              "address": "华侨城创意文化园, 深圳市南山区",
-              "lat": 22.5395,
-              "lng": 113.987
-            },
-            {
-              "order": 4,
-              "name": "Shenzhen Bay Park",
-              "time": "Coucher de soleil",
-              "info": "Longue promenade au bord de la baie, vue sur Hong Kong en face.",
-              "address": "深圳湾公园, 深圳市南山区",
-              "lat": 22.5085,
-              "lng": 113.9535
             },
             {
               "order": 5,
-              "name": "Skyline de Futian",
+              "name": "Beijing Road",
               "time": "Soir",
-              "info": "Ping An Finance Centre (observatoire Free Sky, ~600 m) ou spectacle lumineux depuis le parc Lianhuashan.",
-              "address": "平安金融中心, 深圳市福田区",
-              "lat": 22.5335,
-              "lng": 114.055
+              "info": "Rue piétonne commerçante, vestiges de chaussées anciennes sous verre, street food cantonaise autour.",
+              "address": "北京路步行街, 广州市越秀区",
+              "lat": 23.1245,
+              "lng": 113.2683
             }
           ],
           "options": []
@@ -1697,108 +1706,46 @@ window.TRIP = {
           ]
         },
         {
-          "day": "J16",
-          "optional": false,
-          "label": "Train de nuit Lijiang → Kunming",
-          "mode": "night",
-          "info": "K9608, 23h00 → 7h23 (grille 2024), couchette soft sleeper.",
-          "gmaps": "https://www.trip.com/trains/china/route/lijiang-to-kunming/",
-          "path": [
-            [
-              26.809,
-              100.262
-            ],
-            [
-              26.56,
-              100.2
-            ],
-            [
-              25.598,
-              100.245
-            ],
-            [
-              25.47,
-              100.56
-            ],
-            [
-              25.03,
-              101.53
-            ],
-            [
-              25.017,
-              102.7208
-            ]
-          ]
-        },
-        {
           "day": "J17",
           "optional": false,
-          "label": "TGV Kunming Sud → Guangzhou Sud",
-          "mode": "hsr",
-          "info": "~6h45 via Guiyang et Guilin. Changement de gare à Kunming avant.",
-          "gmaps": "https://www.trip.com/trains/china/route/kunming-to-guangzhou/",
+          "label": "Vol Lijiang → Shenzhen",
+          "mode": "plane",
+          "info": "~2h35, vol de midi (ex. CZ8582 12h15, horaire 2026).",
+          "gmaps": "",
           "path": [
             [
-              25.017,
-              102.7208
+              26.6797,
+              100.2457
             ],
             [
-              24.8836,
-              102.8665
-            ],
-            [
-              26.25,
-              105.93
-            ],
-            [
-              26.62,
-              106.67
-            ],
-            [
-              25.94,
-              108.52
-            ],
-            [
-              25.25,
-              110.2
-            ],
-            [
-              24.83,
-              110.45
-            ],
-            [
-              24.42,
-              111.55
-            ],
-            [
-              22.989,
-              113.269
+              22.6393,
+              113.8107
             ]
           ]
         },
         {
-          "day": "J19",
+          "day": "J18",
           "optional": false,
-          "label": "Train Guangzhou → Shenzhen",
+          "label": "Train Shenzhen → Guangzhou",
           "mode": "hsr",
           "info": "~30-40 min, très fréquent.",
-          "gmaps": "https://www.trip.com/trains/china/route/guangzhou-to-shenzhen/",
+          "gmaps": "https://www.trip.com/trains/china/route/shenzhen-to-guangzhou/",
           "path": [
             [
-              22.989,
-              113.269
-            ],
-            [
-              22.84,
-              113.67
+              22.539,
+              114.056
             ],
             [
               22.6095,
               114.029
             ],
             [
-              22.539,
-              114.056
+              22.84,
+              113.67
+            ],
+            [
+              22.989,
+              113.269
             ]
           ]
         }
@@ -1818,19 +1765,15 @@ window.TRIP = {
         ],
         [
           "Lijiang",
-          1
-        ],
-        [
-          "Train de nuit",
-          1
-        ],
-        [
-          "Guangzhou",
           2
         ],
         [
           "Shenzhen",
           1
+        ],
+        [
+          "Guangzhou",
+          2
         ]
       ],
       "bookings": [
@@ -1884,7 +1827,7 @@ window.TRIP = {
         },
         {
           "id": "cn-hotel-lijiang",
-          "what": "Hôtel dans la vieille ville de Lijiang, nuit du 21 + consigne le 22",
+          "what": "Hôtel dans la vieille ville de Lijiang, nuits du 21 et 22",
           "when": "Tôt",
           "where": "Trip.com / Booking"
         },
@@ -1901,32 +1844,26 @@ window.TRIP = {
           "where": "Trip.com"
         },
         {
-          "id": "cn-night2",
-          "what": "Train de nuit K9608 Lijiang → Kunming, 23h00 (lun. 22), soft sleeper",
-          "when": "Ouverture ~15 j avant (vers le 8 mars)",
-          "where": "Trip.com / 12306"
-        },
-        {
-          "id": "cn-gz-train",
-          "what": "TGV Kunming Sud → Guangzhou Sud (mar. 23, départ ~8h30-9h15)",
-          "when": "Dès l'ouverture (~9 mars), peu de trains rapides",
-          "where": "Trip.com / 12306"
+          "id": "cn-flight-ljg-szx",
+          "what": "Vol Lijiang → Shenzhen (mar. 23, vers midi), vérifier la franchise bagage",
+          "when": "Dès que les horaires de mars sont publiés",
+          "where": "Trip.com / compagnie"
         },
         {
           "id": "cn-hotel-gz",
-          "what": "Hôtel Guangzhou, nuits du 23 et 24",
+          "what": "Hôtel Guangzhou (Haizhu Square / Beijing Road), nuits du 24 et 25",
           "when": "Quelques semaines avant",
           "where": "Trip.com / Booking"
         },
         {
           "id": "cn-hotel-sz",
-          "what": "Hôtel Shenzhen (Futian), nuit du 25",
+          "what": "Hôtel Shenzhen (Futian), nuit du 23",
           "when": "Quelques semaines avant",
           "where": "Trip.com / Booking"
         },
         {
-          "id": "cn-sz-train",
-          "what": "Train Guangzhou → Shenzhen (jeu. 25)",
+          "id": "cn-gz-train-sz",
+          "what": "Train Shenzhen → Guangzhou (mer. 24, début d'après-midi)",
           "when": "Quelques jours avant",
           "where": "Trip.com / 12306"
         }
@@ -1945,15 +1882,15 @@ window.TRIP = {
           "key": "J20",
           "date": "2027-03-26",
           "title": "Arrivée à Hong Kong : Kowloon et Star Ferry",
-          "summary": "TGV de Futian à West Kowloon (~15-20 min), promenade de Tsim Sha Tsui, Star Ferry, marché de nuit de Temple Street.",
+          "summary": "TGV direct de Guangzhou Sud à West Kowloon (~50 min-1h15), promenade de Tsim Sha Tsui, Star Ferry, marché de nuit de Temple Street.",
           "sleep": "Hong Kong",
           "color": "#b91c1c",
           "stops": [
             {
               "order": 1,
-              "name": "TGV Shenzhen Futian → West Kowloon",
+              "name": "TGV Guangzhou Sud → Hong Kong West Kowloon",
               "time": "Matin",
-              "info": "~15-20 min. Contrôles chinois et hongkongais au même endroit à West Kowloon. Alternative : MTR via les postes frontières de Futian / Lok Ma Chau.",
+              "info": "Direct, ~50 min à 1h15 selon les arrêts. Contrôles chinois et hongkongais au même endroit à West Kowloon. Arriver 45 min avant.",
               "address": "西九龍站, 香港",
               "lat": 22.304,
               "lng": 114.166
@@ -2096,11 +2033,23 @@ window.TRIP = {
         {
           "day": "J20",
           "optional": false,
-          "label": "TGV Shenzhen Futian → Hong Kong West Kowloon",
+          "label": "TGV Guangzhou Sud → Hong Kong West Kowloon",
           "mode": "hsr",
-          "info": "~15-20 min, contrôles à l'arrivée.",
-          "gmaps": "https://www.trip.com/trains/china/route/shenzhen-to-hong-kong/",
+          "info": "Direct, ~50 min-1h15, contrôles à West Kowloon.",
+          "gmaps": "https://www.trip.com/trains/china/route/guangzhou-to-hong-kong/",
           "path": [
+            [
+              22.989,
+              113.269
+            ],
+            [
+              22.84,
+              113.67
+            ],
+            [
+              22.6095,
+              114.029
+            ],
             [
               22.539,
               114.056
@@ -2155,7 +2104,7 @@ window.TRIP = {
       "bookings": [
         {
           "id": "hk-train",
-          "what": "TGV Shenzhen Futian → Hong Kong West Kowloon (ven. 26)",
+          "what": "TGV Guangzhou Sud → Hong Kong West Kowloon (ven. 26)",
           "when": "Quelques jours avant",
           "where": "Trip.com / 12306"
         },
