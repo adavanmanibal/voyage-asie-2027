@@ -3,7 +3,7 @@ window.TRIP = {
   "subtitle": "Taïwan · Chine · Hong Kong",
   "departure": "2027-03-06",
   "returnDate": "2027-03-29",
-  "note": "Vols : Paris → Taipei EVA Air BR88 (sam. 6 mars 11h20 → dim. 7 mars 7h20). Taipei → Chengdu EVA Air lun. 15 mars 14h20 (à confirmer). Hong Kong → Paris EVA Air dim. 28 mars 19h. Vol Lijiang → Shenzhen le 23 mars. Horaires de trains et de vols chinois tirés des grilles 2024-2025 : à revérifier à l'ouverture des ventes. Conseils Yunnan : truechinatravel.com. Tout se modifie dans trip.js.",
+  "note": "Vols : Paris → Taipei EVA Air BR88 (sam. 6 mars 11h20 → dim. 7 mars 7h20). Taipei → Chengdu EVA Air lun. 15 mars 14h20 (à confirmer). Hong Kong → Paris EVA Air dim. 28 mars 19h. Vol Kunming → Shenzhen le 23 mars. Horaires de trains et de vols chinois tirés des grilles 2024-2025 : à revérifier à l'ouverture des ventes. Conseils Yunnan : truechinatravel.com. Tout se modifie dans trip.js.",
   "countries": [
     {
       "id": "tw",
@@ -983,7 +983,7 @@ window.TRIP = {
       "status": "planned",
       "from": "2027-03-15",
       "to": "2027-03-26",
-      "summary": "Chengdu, Leshan, Dali, Lijiang, Shenzhen, Guangzhou : en train, avec un vol Lijiang → Shenzhen.",
+      "summary": "Chengdu, Leshan, Lijiang, Dali, Shenzhen, Guangzhou : en train, avec un vol Kunming → Shenzhen.",
       "days": [
         {
           "key": "J9",
@@ -1177,19 +1177,133 @@ window.TRIP = {
         {
           "key": "J13",
           "date": "2027-03-19",
-          "title": "Kunming → Dali, vieille ville et Trois Pagodes",
-          "summary": "Arrivée à Kunming à 8h15, TGV pour Dali (~2h), installation dans la vieille ville et premières balades.",
+          "title": "Kunming → Lijiang, vieille ville naxi",
+          "summary": "Arrivée du train de nuit à Kunming à 8h15, train direct pour Lijiang depuis la même gare (~3h30-4h). Vieille ville, palais Mu et Black Dragon Pool face au Dragon de Jade au coucher du soleil.",
+          "sleep": "Lijiang",
+          "color": "#7c3aed",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Train Kunming → Lijiang",
+              "time": "~9h → ~13h",
+              "info": "Les trains pour Lijiang partent de la gare principale de Kunming, celle où arrive le train de nuit : pas de changement de gare. ~3h30 à 4h, ~¥180-230 en 2e classe. Gare de Lijiang → vieille ville : taxi/DiDi ~25 min, ~¥40. Conseils Yunnan : https://truechinatravel.com/destinations/yunnan/yunnan-3-day-itinerary/",
+              "address": "昆明站",
+              "lat": 25.017,
+              "lng": 102.7208
+            },
+            {
+              "order": 2,
+              "name": "Vieille ville de Lijiang (Dayan)",
+              "time": "Après-midi",
+              "info": "Canaux, ponts de pierre et maisons naxi. Taxe d'entretien de ¥80 parfois demandée (à certains sites). Se perdre dans les ruelles hors de la rue principale.",
+              "address": "丽江古城",
+              "lat": 26.8721,
+              "lng": 100.234
+            },
+            {
+              "order": 3,
+              "name": "Palais Mu",
+              "time": "Fin d'après-midi",
+              "info": "¥40, compter 1h30. Ancien palais des chefs naxi, adossé à la colline du Lion (tour Wangu : vue sur les toits).",
+              "address": "木府, 丽江古城",
+              "lat": 26.868,
+              "lng": 100.2335
+            },
+            {
+              "order": 4,
+              "name": "Black Dragon Pool",
+              "time": "Coucher de soleil",
+              "info": "Entrée gratuite (taxe de la vieille ville parfois contrôlée ici). La photo classique : le pont de marbre et le Dragon de Jade dans le reflet.",
+              "address": "黑龙潭公园, 丽江市",
+              "lat": 26.8834,
+              "lng": 100.234
+            }
+          ],
+          "options": [
+            {
+              "order": 0,
+              "name": "Concert de musique ancienne naxi",
+              "time": "Option soir",
+              "info": "¥120-160, ~1h30, salle de concert naxi rue Xinhua.",
+              "address": "纳西古乐会, 丽江古城",
+              "lat": 26.8735,
+              "lng": 100.2365
+            }
+          ]
+        },
+        {
+          "key": "J14",
+          "date": "2027-03-20",
+          "title": "Dragon de Jade, Baisha et Shuhe",
+          "summary": "Samedi : téléphérique du glacier tôt le matin (jusqu'à 4 506 m), Blue Moon Valley, village de Baisha l'après-midi, dîner à Shuhe.",
+          "sleep": "Lijiang",
+          "color": "#4f46e5",
+          "stops": [
+            {
+              "order": 1,
+              "name": "Montagne du Dragon de Jade : téléphérique du glacier",
+              "time": "Matin tôt",
+              "info": "C'est un samedi : plus de monde qu'en semaine, mais mi-mars reste hors saison. Le téléphérique du glacier a un quota (~10 000 billets/jour) : réserver entrée + téléphérique « Glacier Park » (pas « Spruce ») sur Trip.com dès l'ouverture, créneau le plus tôt. Être sur place avant 8h30 : le vent de l'après-midi fait souvent fermer le téléphérique. Taxi/DiDi ~30 min, ¥40-60. De 3 300 à 4 506 m (~15 min), point de vue à 4 680 m : marcher lentement, oxygène en vente sur place. Plan B météo : y retourner dimanche matin avant le train pour Dali.",
+              "address": "玉龙雪山冰川公园索道",
+              "lat": 27.104,
+              "lng": 100.198
+            },
+            {
+              "order": 2,
+              "name": "Blue Moon Valley",
+              "time": "Midi",
+              "info": "Navette ¥20. Lacs turquoise en terrasses au pied de la montagne.",
+              "address": "蓝月谷, 玉龙雪山",
+              "lat": 27.115,
+              "lng": 100.24
+            },
+            {
+              "order": 3,
+              "name": "Village de Baisha",
+              "time": "Après-midi",
+              "info": "Ancien centre naxi, fresques murales des Ming, beaucoup plus calme que Lijiang. Sur le chemin du retour.",
+              "address": "白沙古镇, 丽江市",
+              "lat": 26.959,
+              "lng": 100.214
+            },
+            {
+              "order": 4,
+              "name": "Dîner à Shuhe",
+              "time": "Soir",
+              "info": "Petite vieille ville au nord de Lijiang, plus calme que Dayan. Sur le chemin du retour de Baisha.",
+              "address": "束河古镇, 丽江市",
+              "lat": 26.922,
+              "lng": 100.205
+            }
+          ],
+          "options": [
+            {
+              "order": 0,
+              "name": "Spectacle Impression Lijiang",
+              "time": "Option 9h, 11h ou 14h",
+              "info": "¥190, ~75 min, en plein air au pied de la montagne. À réserver sur Trip.com 1-2 jours avant.",
+              "address": "印象丽江, 玉龙雪山",
+              "lat": 27.0855,
+              "lng": 100.2295
+            }
+          ]
+        },
+        {
+          "key": "J15",
+          "date": "2027-03-21",
+          "title": "Lijiang → Dali, vieille ville et Trois Pagodes",
+          "summary": "Train pour Dali (~1h40), installation dans la vieille ville, Trois Pagodes l'après-midi, soirée sur les remparts.",
           "sleep": "Dali",
           "color": "#0369a1",
           "stops": [
             {
               "order": 1,
-              "name": "TGV Kunming → Dali",
-              "time": "~9h → 11h",
-              "info": "Environ 2h, ¥80-145. Prendre une place côté droit pour voir les monts Cangshan. Ne pas rester à Kunming. Conseils Yunnan : https://truechinatravel.com/destinations/yunnan/yunnan-3-day-itinerary/",
-              "address": "昆明站",
-              "lat": 25.017,
-              "lng": 102.7208
+              "name": "Train Lijiang → Dali",
+              "time": "Matin",
+              "info": "~1h40, ¥50-80, une douzaine de trains par jour (le dernier vers 19h : si le Dragon de Jade a fermé samedi, on y retourne le matin et on part l'après-midi). Gare de Dali → vieille ville : taxi/DiDi ~20 min, ¥20-30.",
+              "address": "丽江站",
+              "lat": 26.809,
+              "lng": 100.262
             },
             {
               "order": 2,
@@ -1222,8 +1336,8 @@ window.TRIP = {
           "options": []
         },
         {
-          "key": "J14",
-          "date": "2027-03-20",
+          "key": "J16",
+          "date": "2027-03-22",
           "title": "Tour du lac Erhai et Xizhou",
           "summary": "Scooter électrique ou vélo le long du lac Erhai par la rive ouest, village bai de Xizhou, téléphérique de Cangshan en option.",
           "sleep": "Dali",
@@ -1288,150 +1402,36 @@ window.TRIP = {
           ]
         },
         {
-          "key": "J15",
-          "date": "2027-03-21",
-          "title": "Dali → Lijiang, vieille ville naxi",
-          "summary": "TGV pour Lijiang (~1h30), palais Mu, vue depuis la colline du Lion, Black Dragon Pool face au Dragon de Jade.",
-          "sleep": "Lijiang",
-          "color": "#7c3aed",
-          "stops": [
-            {
-              "order": 1,
-              "name": "TGV Dali → Lijiang",
-              "time": "Matin",
-              "info": "~1h30, ¥50-80. Gare de Lijiang → vieille ville : taxi/DiDi ~15 min, ¥15-25.",
-              "address": "丽江站",
-              "lat": 26.809,
-              "lng": 100.262
-            },
-            {
-              "order": 2,
-              "name": "Vieille ville de Lijiang (Dayan)",
-              "time": "Midi",
-              "info": "Canaux, ponts de pierre et maisons naxi. Taxe d'entretien de ¥80 parfois demandée (à certains sites). Se perdre dans les ruelles hors de la rue principale.",
-              "address": "丽江古城",
-              "lat": 26.8721,
-              "lng": 100.234
-            },
-            {
-              "order": 3,
-              "name": "Palais Mu",
-              "time": "Après-midi",
-              "info": "¥40, compter 1h30. Ancien palais des chefs naxi, adossé à la colline du Lion (tour Wangu : vue sur les toits).",
-              "address": "木府, 丽江古城",
-              "lat": 26.868,
-              "lng": 100.2335
-            },
-            {
-              "order": 4,
-              "name": "Black Dragon Pool",
-              "time": "Coucher de soleil",
-              "info": "Entrée gratuite (taxe de la vieille ville parfois contrôlée ici). La photo classique : le pont de marbre et le Dragon de Jade dans le reflet.",
-              "address": "黑龙潭公园, 丽江市",
-              "lat": 26.8834,
-              "lng": 100.234
-            }
-          ],
-          "options": [
-            {
-              "order": 0,
-              "name": "Concert de musique ancienne naxi",
-              "time": "Option soir",
-              "info": "¥120-160, ~1h30, salle de concert naxi rue Xinhua.",
-              "address": "纳西古乐会, 丽江古城",
-              "lat": 26.8735,
-              "lng": 100.2365
-            }
-          ]
-        },
-        {
-          "key": "J16",
-          "date": "2027-03-22",
-          "title": "Dragon de Jade, Baisha et Shuhe",
-          "summary": "Téléphérique du glacier jusqu'à 4 506 m, Blue Moon Valley, village de Baisha l'après-midi, dîner à Shuhe. Deuxième nuit à Lijiang.",
-          "sleep": "Lijiang",
-          "color": "#4f46e5",
-          "stops": [
-            {
-              "order": 1,
-              "name": "Montagne du Dragon de Jade : téléphérique du glacier",
-              "time": "Matin tôt",
-              "info": "Taxi/DiDi ~30 min, ¥40-60. Téléphérique Glacier Park de 3 300 à 4 506 m (~15 min), point de vue à 4 680 m : marcher lentement, bouteilles d'oxygène en vente sur place. Billet + créneau à réserver sur Trip.com, au moins 1-2 jours avant, ça part vite.",
-              "address": "玉龙雪山冰川公园索道",
-              "lat": 27.104,
-              "lng": 100.198
-            },
-            {
-              "order": 2,
-              "name": "Blue Moon Valley",
-              "time": "Midi",
-              "info": "Navette ¥20. Lacs turquoise en terrasses au pied de la montagne.",
-              "address": "蓝月谷, 玉龙雪山",
-              "lat": 27.115,
-              "lng": 100.24
-            },
-            {
-              "order": 3,
-              "name": "Village de Baisha",
-              "time": "Après-midi",
-              "info": "Ancien centre naxi, fresques murales des Ming, beaucoup plus calme que Lijiang. Sur le chemin du retour.",
-              "address": "白沙古镇, 丽江市",
-              "lat": 26.959,
-              "lng": 100.214
-            },
-            {
-              "order": 4,
-              "name": "Dîner à Shuhe",
-              "time": "Soir",
-              "info": "Petite vieille ville au nord de Lijiang, plus calme que Dayan. Sur le chemin du retour de Baisha.",
-              "address": "束河古镇, 丽江市",
-              "lat": 26.922,
-              "lng": 100.205
-            }
-          ],
-          "options": [
-            {
-              "order": 0,
-              "name": "Spectacle Impression Lijiang",
-              "time": "Option 9h, 11h ou 14h",
-              "info": "¥190, ~75 min, en plein air au pied de la montagne. À réserver sur Trip.com 1-2 jours avant.",
-              "address": "印象丽江, 玉龙雪山",
-              "lat": 27.0855,
-              "lng": 100.2295
-            }
-          ]
-        },
-        {
           "key": "J17",
           "date": "2027-03-23",
-          "title": "Vol Lijiang → Shenzhen, la baie au coucher du soleil",
-          "summary": "Matinée tranquille à Lijiang, vol de midi pour Shenzhen (~2h35). Hôtel à Futian, coucher de soleil sur la baie de Shenzhen et skyline illuminée.",
+          "title": "Dali → Kunming en train, vol pour Shenzhen",
+          "summary": "Train tôt pour Kunming (~2h), vol Kunming → Shenzhen vers midi (~2h30), hôtel à Futian, coucher de soleil sur la baie et skyline illuminée.",
           "sleep": "Shenzhen",
           "color": "#0f766e",
           "stops": [
             {
               "order": 1,
-              "name": "Matinée à Lijiang",
-              "time": "Matin",
-              "info": "Dernière balade dans la vieille ville au calme, avant l'arrivée des groupes : colline du Lion ou petit-déjeuner naxi (galette baba de Lijiang).",
-              "address": "丽江古城",
-              "lat": 26.8721,
-              "lng": 100.234
+              "name": "Train Dali → Kunming",
+              "time": "~8h → ~10h",
+              "info": "~2h, plus de 100 trains par jour. Viser l'arrivée à la gare principale de Kunming, la plus proche de l'aéroport par la route.",
+              "address": "大理站",
+              "lat": 25.598,
+              "lng": 100.245
             },
             {
               "order": 2,
-              "name": "Aéroport de Lijiang Sanyi",
-              "time": "~10h15",
-              "info": "À ~30 km au sud de la vieille ville : taxi/DiDi ~40 min. Être à l'aéroport 1h30 avant pour un vol intérieur, passeport demandé.",
-              "address": "丽江三义国际机场",
-              "lat": 26.6797,
-              "lng": 100.2457
+              "name": "Aéroport de Kunming Changshui",
+              "time": "~11h",
+              "info": "Taxi/DiDi ~40 min depuis la gare. Être à l'aéroport 1h30 avant le vol, passeport demandé.",
+              "address": "昆明长水国际机场",
+              "lat": 25.1019,
+              "lng": 102.9292
             },
             {
               "order": 3,
-              "name": "Vol Lijiang → Shenzhen",
-              "time": "12h15 → ~14h50",
-              "info": "Par exemple China Southern CZ8582 (horaire 2026, à revérifier pour mars 2027). Autres compagnies : Shenzhen Airlines, Juneyao. Éviter le dernier vol du soir : les retards sont fréquents en Chine.",
+              "name": "Vol Kunming → Shenzhen",
+              "time": "~12h30 → ~15h",
+              "info": "~2h30. Très nombreux vols, souvent sous 80 € : Shenzhen Airlines et China Southern en priorité (les tarifs les plus bas sont souvent des compagnies low cost). Vérifier la franchise bagage.",
               "address": "深圳宝安国际机场",
               "lat": 22.6393,
               "lng": 113.8107
@@ -1652,10 +1652,10 @@ window.TRIP = {
         {
           "day": "J13",
           "optional": false,
-          "label": "TGV Kunming → Dali",
+          "label": "Train Kunming → Lijiang",
           "mode": "hsr",
-          "info": "~2h, ¥80-145, côté droit pour les Cangshan.",
-          "gmaps": "https://www.trip.com/trains/china/route/kunming-to-dali/",
+          "info": "~3h30-4h, depuis la gare principale de Kunming.",
+          "gmaps": "https://www.trip.com/trains/china/route/kunming-to-lijiang/",
           "path": [
             [
               25.017,
@@ -1669,20 +1669,6 @@ window.TRIP = {
               25.47,
               100.56
             ],
-            [
-              25.598,
-              100.245
-            ]
-          ]
-        },
-        {
-          "day": "J15",
-          "optional": false,
-          "label": "TGV Dali → Lijiang",
-          "mode": "hsr",
-          "info": "~1h30, ¥50-80.",
-          "gmaps": "https://www.trip.com/trains/china/route/dali-to-lijiang/",
-          "path": [
             [
               25.598,
               100.245
@@ -1706,16 +1692,72 @@ window.TRIP = {
           ]
         },
         {
+          "day": "J15",
+          "optional": false,
+          "label": "Train Lijiang → Dali",
+          "mode": "hsr",
+          "info": "~1h40, ¥50-80.",
+          "gmaps": "https://www.trip.com/trains/china/route/lijiang-to-dali/",
+          "path": [
+            [
+              26.809,
+              100.262
+            ],
+            [
+              26.56,
+              100.2
+            ],
+            [
+              26.11,
+              100.1
+            ],
+            [
+              25.85,
+              100.25
+            ],
+            [
+              25.598,
+              100.245
+            ]
+          ]
+        },
+        {
           "day": "J17",
           "optional": false,
-          "label": "Vol Lijiang → Shenzhen",
+          "label": "Train Dali → Kunming",
+          "mode": "hsr",
+          "info": "~2h, très fréquent.",
+          "gmaps": "https://www.trip.com/trains/china/route/dali-to-kunming/",
+          "path": [
+            [
+              25.598,
+              100.245
+            ],
+            [
+              25.47,
+              100.56
+            ],
+            [
+              25.03,
+              101.53
+            ],
+            [
+              25.017,
+              102.7208
+            ]
+          ]
+        },
+        {
+          "day": "J17",
+          "optional": false,
+          "label": "Vol Kunming → Shenzhen",
           "mode": "plane",
-          "info": "~2h35, vol de midi (ex. CZ8582 12h15, horaire 2026).",
+          "info": "~2h30, vol vers midi.",
           "gmaps": "",
           "path": [
             [
-              26.6797,
-              100.2457
+              25.1019,
+              102.9292
             ],
             [
               22.6393,
@@ -1760,11 +1802,11 @@ window.TRIP = {
           1
         ],
         [
-          "Dali",
+          "Lijiang",
           2
         ],
         [
-          "Lijiang",
+          "Dali",
           2
         ],
         [
@@ -1808,52 +1850,52 @@ window.TRIP = {
           "where": "Trip.com / 12306"
         },
         {
-          "id": "cn-dali-train",
-          "what": "TGV Kunming → Dali (ven. 19, ~9h)",
+          "id": "cn-lijiang-train",
+          "what": "Train Kunming → Lijiang (ven. 19, ~9h, gare principale de Kunming)",
           "when": "Ouverture ~15 j avant (vers le 5 mars)",
           "where": "Trip.com / 12306"
         },
         {
-          "id": "cn-hotel-dali",
-          "what": "Hôtel dans la vieille ville de Dali, nuits du 19 et 20",
-          "when": "Tôt, surtout le samedi",
-          "where": "Trip.com / Booking"
-        },
-        {
-          "id": "cn-lijiang-train",
-          "what": "TGV Dali → Lijiang (dim. 21, matin)",
-          "when": "Ouverture ~15 j avant (vers le 7 mars)",
-          "where": "Trip.com / 12306"
-        },
-        {
           "id": "cn-hotel-lijiang",
-          "what": "Hôtel dans la vieille ville de Lijiang, nuits du 21 et 22",
+          "what": "Hôtel dans la vieille ville de Lijiang, nuits du 19 et 20",
           "when": "Tôt",
           "where": "Trip.com / Booking"
         },
         {
           "id": "cn-jade",
-          "what": "Montagne du Dragon de Jade : entrée + téléphérique du glacier (lun. 22), créneau du matin",
-          "when": "Au moins 1-2 jours avant, ça part vite (dès que la vente ouvre)",
+          "what": "Dragon de Jade : entrée + téléphérique « Glacier Park » (sam. 20, créneau du matin)",
+          "when": "Dès l'ouverture de la vente : c'est un samedi, le quota part vite",
           "where": "Trip.com"
         },
         {
           "id": "cn-impression",
-          "what": "Option : spectacle Impression Lijiang (lun. 22, ¥190)",
+          "what": "Option : spectacle Impression Lijiang (sam. 20, ¥190)",
           "when": "1-2 jours avant",
           "where": "Trip.com"
         },
         {
-          "id": "cn-flight-ljg-szx",
-          "what": "Vol Lijiang → Shenzhen (mar. 23, vers midi), vérifier la franchise bagage",
-          "when": "Dès que les horaires de mars sont publiés",
-          "where": "Trip.com / compagnie"
+          "id": "cn-dali-train",
+          "what": "Train Lijiang → Dali (dim. 21, matin)",
+          "when": "Ouverture ~15 j avant (vers le 7 mars)",
+          "where": "Trip.com / 12306"
         },
         {
-          "id": "cn-hotel-gz",
-          "what": "Hôtel Guangzhou (Haizhu Square / Beijing Road), nuits du 24 et 25",
-          "when": "Quelques semaines avant",
+          "id": "cn-hotel-dali",
+          "what": "Hôtel dans la vieille ville de Dali, nuits du 21 et 22",
+          "when": "Tôt, surtout le samedi",
           "where": "Trip.com / Booking"
+        },
+        {
+          "id": "cn-dali-kmg-train",
+          "what": "Train Dali → Kunming (mar. 23, ~8h)",
+          "when": "Ouverture ~15 j avant (vers le 9 mars)",
+          "where": "Trip.com / 12306"
+        },
+        {
+          "id": "cn-flight-kmg-szx",
+          "what": "Vol Kunming → Shenzhen (mar. 23, vers midi), Shenzhen Airlines ou China Southern, vérifier la franchise bagage",
+          "when": "Dès que les horaires de mars sont publiés",
+          "where": "Trip.com / compagnie"
         },
         {
           "id": "cn-hotel-sz",
@@ -1866,6 +1908,12 @@ window.TRIP = {
           "what": "Train Shenzhen → Guangzhou (mer. 24, début d'après-midi)",
           "when": "Quelques jours avant",
           "where": "Trip.com / 12306"
+        },
+        {
+          "id": "cn-hotel-gz",
+          "what": "Hôtel Guangzhou (Haizhu Square / Beijing Road), nuits du 24 et 25",
+          "when": "Quelques semaines avant",
+          "where": "Trip.com / Booking"
         }
       ]
     },
